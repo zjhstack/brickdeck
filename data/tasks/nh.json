@@ -1,0 +1,79 @@
+{
+  "game_code": "nh",
+  "game_name": "逆水寒",
+  "version": "黄金服 / 畅玩服（自由交易）",
+  "as_of": "2026-09-28",
+  "data_maturity": "low",
+  "summary": "网易出品。黄金服/畅玩服开放玩家间自由交易，官方寄售行与公示期机制；线下交易与工作室脚本受打击。本文件只建「官方确认存在的常驻玩法」条目，全部 rewards 留空数组，一条收益都不预置。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "nh_d_daily",
+        "name": "黄金服日常玩法（每日）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://n.163.com/"],
+        "last_verified": "2026-09-28",
+        "note": "★ 官方确认存在的每日日常玩法。★ 具体奖励与刷新时刻官方未统一公布 → rewards 留空，宁缺毋编。★ 黄金服定位为自由交易怀旧服，交易行/寄售行为官方渠道。"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "nh_w_weekly",
+        "name": "周常（每周重置）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://n.163.com/"],
+        "last_verified": "2026-09-28",
+        "note": "★ 官方确认存在的每周重置内容。★ 刷新时刻与具体奖励官方未统一公布，故 reset_at 留空、rewards 留空。"
+      }
+    ],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "nh_golden_launch",
+      "name": "黄金服（自由交易怀旧服）上线",
+      "type": "launch",
+      "date": "2024",
+      "confidence": "confirmed",
+      "source": "https://n.163.com/",
+      "note": "官方站点确认在运营；具体开服日期以官方公告为准。"
+    }
+  ],
+  "rules": {
+    "operator": {
+      "developer": "网易",
+      "operator": "网易",
+      "confidence": "confirmed",
+      "source": "https://n.163.com/"
+    },
+    "trade": {
+      "confidence": "confirmed",
+      "content": "黄金服/畅玩服开放玩家间自由交易，官方寄售行与公示期机制；线下交易与工作室脚本受打击"
+    }
+  },
+  "task_policy": "partial_preset",
+  "task_policy_note": "只建「官方确认存在的常驻玩法」（日常每日 / 周常每周）。**只有条目、没有数值**：具体奖励与刷新时刻官方未统一公布，rewards 一律留空数组。其余玩法由用户按游戏内面板手工录入。"
+}

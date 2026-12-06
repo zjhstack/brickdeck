@@ -1,0 +1,424 @@
+{
+  "game_code": "bdo",
+  "game_name": "黑色沙漠",
+  "version": "现行版本 · 任务系统以官方指南（2024-07~09）为准",
+  "as_of": "2026-10-16",
+  "data_maturity": "low",
+  "task_policy": "partial_preset",
+  "task_policy_note": "只建「官方指南原文点过名」的内容，且**只认腾讯官方站（bd.qq.com 冒险家指南 / 更新公告）**。★ 广为流传的「每日任务 7 个、每周任务 7 个、周一重置」出自百度百科与各类手游站，官方站从头到尾没有这句话——按纪律一律不采信，故本文件一条「每日任务×N」都没有。官方确认的只有四类：**反复任务（含卡尔佩恩首都每日 1 次）**、**世界王每周委托（周四 00:00 重置）**、**周常公会战**、以及没有公布周期的**挑战任务（Y 键）**（后者因周期不明，不建模板，写进 rules）。",
+  "summary": "黑色沙漠（Pearl Abyss 研发、腾讯发行，2024-10-24 国服全面公测）的官方站有一个「冒险家指南」知识库（bd.qq.com，按 新手指南 / 游戏资料 / 游戏功能 / 生活 / 战斗 / 社群 分栏），内容由腾讯官方运营账号发布，可逐篇溯源。其中《任务》篇给的是**任务系统的界面与分类**（主要 / 采集 / 反复 / 分支 / 公会任务），《世界王出现地点与时刻》篇给了**唯一一份官方明文周期**：世界王相关每周委托周四 00:00 重置、卡莫斯每周任务 3 次（一幅画·卡莫斯 I / II / III 三条）、晨曦之国 4 首领每周各 1 次讨伐奖励。本文件只建这部分，共 9 条（每日 1 / 每周 8）。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "bdo_d_repeat_quest",
+        "name": "反复任务（卡尔佩恩首都等每日反覆委托）",
+        "cycle": "daily",
+        "category": "field",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "note",
+            "detail": "角色 20 级以上可在任务视窗（快捷键 O）下方按类型筛选想看的任务；想接「像每日任务这种反覆性的任务」选「反复」图标即可",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "每个反复任务",
+            "confidence": "confirmed",
+            "note": "官方《新手基本指南》原文：「反覆任务每天都可以解1次，所以能每天重覆拿到经验值」，并点名 GM 推荐「卡尔佩恩首都」的反复任务（同时给大量贡献经验值）。★ 官方说的是**每个**反复任务每天 1 次，不是「每天总共只能做几件」——总数取决于跑多少路线，官方未给，故本条不设总数上限。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18462673",
+            "type": "official_guide",
+            "note": "腾讯官方《新手基本指南》2024-07-18 · 「卡尔佩恩首都的反覆任务每天都可以解1次」"
+          },
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18491209",
+            "type": "official_guide",
+            "note": "腾讯官方《任务》2024-09-04 · 任务分类：主要 / 采集 / 反覆 / 分支；「如果想接像每日任务这种反覆性的任务，选择『反复』图标即可」"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "bdo_w_kamodis_1",
+        "name": "一幅画·卡莫斯 I",
+        "cycle": "weekly",
+        "category": "field",
+        "reset_at": "周四 00:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "npc",
+            "detail": "在卡莫斯的巢穴 ·「<探险据点管理>不祥的祭坛」附近的 NPC「[不知天高地厚的]酷卡欧」处接取",
+            "confidence": "confirmed"
+          },
+          {
+            "type": "note",
+            "detail": "序列第一阶段。I 完成后才可依序接取 II → III（官方原文：I 完成后才可依序接）。",
+            "confidence": "confirmed"
+          },
+          {
+            "type": "note",
+            "detail": "完成条件：在卡莫斯的巢穴击杀卡莫斯并获得战利品「英雄赞歌」",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "「一幅画·卡莫斯 I」每周完成次数",
+            "confidence": "confirmed",
+            "note": "官方原文：「进行头目击杀每周任务(每周可进行3次)」+「※ 每周任务于每周四00点重置」。官方点名的就是 I / II / III 三条独立任务名，三条各 1 次、合计每周 3 次，故每条单独建一条模板、各记 1 次；本条为序列第一阶段，无需前置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18489994",
+            "type": "official_guide",
+            "note": "腾讯官方《世界王出现地点与时刻》2024-09-02 · 卡莫斯每周任务 I/II/III + 每周四 00 点重置 + 奖励包（卡莫斯的心脏 / 角）与贡献度经验值 300"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "bdo_w_kamodis_2",
+        "name": "一幅画·卡莫斯 II",
+        "cycle": "weekly",
+        "category": "field",
+        "reset_at": "周四 00:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "npc",
+            "detail": "在卡莫斯的巢穴 ·「<探险据点管理>不祥的祭坛」附近的 NPC「[不知天高地厚的]酷卡欧」处接取",
+            "confidence": "confirmed"
+          },
+          {
+            "type": "note",
+            "detail": "序列第二阶段，须先完成 I 才能接取。",
+            "confidence": "confirmed"
+          },
+          {
+            "type": "note",
+            "detail": "完成条件：在卡莫斯的巢穴击杀卡莫斯并获得战利品「英雄赞歌」",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "「一幅画·卡莫斯 II」每周完成次数",
+            "confidence": "confirmed",
+            "note": "官方原文：「进行头目击杀每周任务(每周可进行3次)」+「※ 每周任务于每周四00点重置」。官方点名的就是 I / II / III 三条独立任务名，三条各 1 次、合计每周 3 次，故每条单独建一条模板、各记 1 次；须先完成「一幅画·卡莫斯 I」。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18489994",
+            "type": "official_guide",
+            "note": "腾讯官方《世界王出现地点与时刻》2024-09-02 · 卡莫斯每周任务 I/II/III + 每周四 00 点重置 + 奖励包（卡莫斯的心脏 / 角）与贡献度经验值 300"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "bdo_w_kamodis_3",
+        "name": "一幅画·卡莫斯 III",
+        "cycle": "weekly",
+        "category": "field",
+        "reset_at": "周四 00:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "npc",
+            "detail": "在卡莫斯的巢穴 ·「<探险据点管理>不祥的祭坛」附近的 NPC「[不知天高地厚的]酷卡欧」处接取",
+            "confidence": "confirmed"
+          },
+          {
+            "type": "note",
+            "detail": "序列第三阶段，须先完成 II 才能接取。",
+            "confidence": "confirmed"
+          },
+          {
+            "type": "note",
+            "detail": "完成条件：在卡莫斯的巢穴击杀卡莫斯并获得战利品「英雄赞歌」",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "「一幅画·卡莫斯 III」每周完成次数",
+            "confidence": "confirmed",
+            "note": "官方原文：「进行头目击杀每周任务(每周可进行3次)」+「※ 每周任务于每周四00点重置」。官方点名的就是 I / II / III 三条独立任务名，三条各 1 次、合计每周 3 次，故每条单独建一条模板、各记 1 次；须先完成「一幅画·卡莫斯 II」。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18489994",
+            "type": "official_guide",
+            "note": "腾讯官方《世界王出现地点与时刻》2024-09-02 · 卡莫斯每周任务 I/II/III + 每周四 00 点重置 + 奖励包（卡莫斯的心脏 / 角）与贡献度经验值 300"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "bdo_w_dawn_shanjun",
+        "name": "晨曦之国首领每周讨伐委托 · 山君",
+        "cycle": "weekly",
+        "category": "field",
+        "reset_at": "周四 00:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "note",
+            "detail": "「山君」是晨曦之国地区出现的 4 种世界首领之一（与世界王 13 种名单中的其余条目分属不同列表），需在晨曦之国击杀",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "山君 每周讨伐奖励次数",
+            "confidence": "confirmed",
+            "note": "官方原文：「在晨曦之国出现的4种世界首领中，每个首领每周最多可获得1次讨伐奖励……每种每周会出现11~12只。只要每种各击败1只，就能获得本周的全部奖励。」→ 「山君」每周 1 次，4 种首领各 1 次合计 4 次，故每种单独建一条模板。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18489994",
+            "type": "official_guide",
+            "note": "腾讯官方《世界王出现地点与时刻》2024-09-02 · 每周委托每周四凌晨 0 点刷新 / 晨曦之国每首领每周 1 次讨伐奖励"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "bdo_w_dawn_jinzhuwang",
+        "name": "晨曦之国首领每周讨伐委托 · 金猪王",
+        "cycle": "weekly",
+        "category": "field",
+        "reset_at": "周四 00:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "note",
+            "detail": "「金猪王」是晨曦之国地区出现的 4 种世界首领之一（与世界王 13 种名单中的其余条目分属不同列表），需在晨曦之国击杀",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "金猪王 每周讨伐奖励次数",
+            "confidence": "confirmed",
+            "note": "官方原文：「在晨曦之国出现的4种世界首领中，每个首领每周最多可获得1次讨伐奖励……每种每周会出现11~12只。只要每种各击败1只，就能获得本周的全部奖励。」→ 「金猪王」每周 1 次，4 种首领各 1 次合计 4 次，故每种单独建一条模板。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18489994",
+            "type": "official_guide",
+            "note": "腾讯官方《世界王出现地点与时刻》2024-09-02 · 每周委托每周四凌晨 0 点刷新 / 晨曦之国每首领每周 1 次讨伐奖励"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "bdo_w_dawn_bujiashali",
+        "name": "晨曦之国首领每周讨伐委托 · 不伽舍利",
+        "cycle": "weekly",
+        "category": "field",
+        "reset_at": "周四 00:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "note",
+            "detail": "「不伽舍利」是晨曦之国地区出现的 4 种世界首领之一（与世界王 13 种名单中的其余条目分属不同列表），需在晨曦之国击杀",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "不伽舍利 每周讨伐奖励次数",
+            "confidence": "confirmed",
+            "note": "官方原文：「在晨曦之国出现的4种世界首领中，每个首领每周最多可获得1次讨伐奖励……每种每周会出现11~12只。只要每种各击败1只，就能获得本周的全部奖励。」→ 「不伽舍利」每周 1 次，4 种首领各 1 次合计 4 次，故每种单独建一条模板。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18489994",
+            "type": "official_guide",
+            "note": "腾讯官方《世界王出现地点与时刻》2024-09-02 · 每周委托每周四凌晨 0 点刷新 / 晨曦之国每首领每周 1 次讨伐奖励"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "bdo_w_dawn_wutuli",
+        "name": "晨曦之国首领每周讨伐委托 · 乌图里",
+        "cycle": "weekly",
+        "category": "field",
+        "reset_at": "周四 00:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "note",
+            "detail": "「乌图里」是晨曦之国地区出现的 4 种世界首领之一（与世界王 13 种名单中的其余条目分属不同列表），需在晨曦之国击杀",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "乌图里 每周讨伐奖励次数",
+            "confidence": "confirmed",
+            "note": "官方原文：「在晨曦之国出现的4种世界首领中，每个首领每周最多可获得1次讨伐奖励……每种每周会出现11~12只。只要每种各击败1只，就能获得本周的全部奖励。」→ 「乌图里」每周 1 次，4 种首领各 1 次合计 4 次，故每种单独建一条模板。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18489994",
+            "type": "official_guide",
+            "note": "腾讯官方《世界王出现地点与时刻》2024-09-02 · 每周委托每周四凌晨 0 点刷新 / 晨曦之国每首领每周 1 次讨伐奖励"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "bdo_w_siege",
+        "name": "据点战与占领战（公会战）",
+        "cycle": "weekly",
+        "category": "guild",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "note",
+            "detail": "公会战内容，需加入公会参与",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "guild",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方《高级导览》原文只有一句：「据点战与占领战是每周进行的公会战重点」——确认了**周期是每周**，但没给场次上限与具体重置时点，故两项都留空。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://bd.qq.com/cp/a20240715gwyqyy/newsdetail.shtml?newsid=18462665",
+            "type": "official_guide",
+            "note": "腾讯官方《高级导览》2024-07-18 · 「据点战与占领战是每周进行的公会战重点」"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      }
+    ],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [],
+  "rules": {
+    "media_claim_rejected": {
+      "confidence": "confirmed",
+      "content": "⚠️ 不采信清单：百度百科 / 327G / 87G / 7723 等站给出的「每日任务共 7 个（完成第 3、5、7 个额外给黑珍珠）」「每周任务从周一开始分配、共 7 个」在腾讯官方站（bd.qq.com 冒险家指南、更新公告、任务系统页）**找不到任何对应原文**。官方《任务》篇给的任务分类只有：主要任务 / 采集任务 / 反复任务 / 分支任务 / 公会任务（外加黑精灵、目标物、道具接取）。两套说法对不上，按纪律只留官方那一套。"
+    },
+    "challenge_task_undated": {
+      "confidence": "confirmed",
+      "content": "「挑战任务（快捷键 Y）」是官方确认存在的系统（《新手基本指南》：「按下Y开启挑战任务，领取BUFF与经验值咒文书」；《赛季毕业后?》：「通过挑战任务（Y键），可直接在四个内容中选择其一」含肆(IV) 黑冥星武器箱）。但官方**没有给它的周期与次数**，故不建模板，等官方给口径再入。"
+    },
+    "world_boss_shared": {
+      "confidence": "confirmed",
+      "content": "官方《世界王出现地点与时刻》：除奥尔比亚服务器、（赛季）阿勒沙服务器外，目前 13 种世界王登场（柯扎卡 / 卡岚达 / 穆拉卡 / 肯恩特 / 罗裴勒 / 库屯 / 奥平 / 卡莫斯 / 帷鳄 / 山君 / 金猪王 / 不伽舍利 / 乌图里）。所有服务器共享世界王生命力，任意服务器都可参加；战利品获得权按**伤害量**排序；出现后 30 分钟内未击杀则消失（肯恩特、穆拉卡为 15 分钟）。"
+    },
+    "server_switch_free": {
+      "confidence": "confirmed",
+      "content": "官方《新手基本指南》：「黑色沙漠的服务器是可以自由切换的，账号并不会绑定服务器」；赛季服务器为新手 / 回归首选（仅限赛季角色进入）。故「区服」对本作不是固定约束，排任务时不需要按服分开记。"
+    },
+    "family_scope": {
+      "confidence": "confirmed",
+      "content": "多条官方路线（冒险日志书柜、伍(V) 头目装备制作、玛格努斯奖励、晨曦之国主线）都写明**以家门（账号）为单位、每家门 1 次 / 2 次**。这类内容不是角色周常，不能按角色数量累加，故全部不建模板。"
+    },
+    "split_one_action_per_row": {
+      "confidence": "confirmed",
+      "content": "★ 为什么世界王部分是 7 条而不是 2 条：项目判据是「一条任务模板 = 一个可独立勾选完成的动作」，模板名里出现并列（A / B / C）会让打卡矩阵无法分别勾选。官方《世界王出现地点与时刻》点名了「一幅画·卡莫斯 I / II / III」三条独立任务名（各 1 次、须依序完成）与晨曦之国「山君 / 金猪王 / 不伽舍利 / 乌图里」四个独立首领（各每周 1 次讨伐奖励），两者都是官方逐个点名的，因此逐个建模板，而不是合成一条「每周 3 次 / 每周 4 次」。"
+    }
+  },
+  "data_note": "★ 官方站是 Vue + gicp 架构：页面 HTML 是空壳，正文走 apps.game.qq.com/wmp/v3.1/public/searchNews.php（gameID p0=458）与 searchNewsKeywordsList 标签列表接口。本轮按标签逐个枚举（新手指南 134633 / 游戏资料基础 134646 / 世界王狩猎 134639 / 最新公告 135005 / 游戏指南 134657 等）后逐篇抓取原文核对，抓到的官方原文全部落在 rules 与 notes 里。★ 官方指南本身带免责句：「游戏导引内容可能会随着改版与更新，和实际上在游戏中的内容有可能不一样」——本文件的所有条目都应视为「官方最后一次书面表述」。"
+}

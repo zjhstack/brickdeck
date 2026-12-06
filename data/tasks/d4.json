@@ -1,0 +1,79 @@
+{
+  "game_code": "d4",
+  "game_name": "暗黑破坏神4",
+  "version": "S6 起开放更自由玩家间交易",
+  "as_of": "2026-09-28",
+  "data_maturity": "low",
+  "summary": "暴雪出品。S6 起开放更自由的玩家间交易（含装备/材料），官方交易频道；RMT 违反 ToS。本文件只建「官方确认存在的常驻玩法」条目，全部 rewards 留空数组，一条收益都不预置。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "d4_d_whisper",
+        "name": "低语古树（每日）",
+        "cycle": "daily",
+        "category": "field",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://www.diablo4.com/"],
+        "last_verified": "2026-09-28",
+        "note": "★ 官方确认存在的每日玩法（Whispers of the Dead / 低语古树），奖励包含金币与 crafting 材料。★ 具体奖励随赛季变动，官方未提供统一清单 → rewards 留空，宁缺毋编。"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "d4_w_helltide",
+        "name": "炼狱潮（每周重置）",
+        "cycle": "weekly",
+        "category": "season",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://www.diablo4.com/"],
+        "last_verified": "2026-09-28",
+        "note": "★ 官方确认存在的每周/赛季重置内容（炼狱潮等）。★ 刷新时刻与具体奖励随赛季变动，官方未统一公布，故 reset_at 留空、rewards 留空。"
+      }
+    ],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "d4_s6_trade",
+      "name": "S6 开放更自由玩家间交易",
+      "type": "announcement",
+      "date": "2024",
+      "confidence": "confirmed",
+      "source": "https://www.diablo4.com/",
+      "note": "具体赛季开始日期以官方公告为准；官方站点确认在运营。"
+    }
+  ],
+  "rules": {
+    "operator": {
+      "developer": "Blizzard Entertainment",
+      "operator": "暴雪",
+      "confidence": "confirmed",
+      "source": "https://www.diablo4.com/"
+    },
+    "trade": {
+      "confidence": "confirmed",
+      "content": "S6 起开放更自由的玩家间交易（含装备/材料），官方交易频道；RMT 违反 ToS"
+    }
+  },
+  "task_policy": "partial_preset",
+  "task_policy_note": "只建「官方确认存在的常驻玩法」（低语古树每日 / 炼狱潮每周）。**只有条目、没有数值**：具体奖励随赛季与服务器变动、官方未提供统一清单，rewards 一律留空数组。其余玩法由用户按游戏内面板手工录入。"
+}

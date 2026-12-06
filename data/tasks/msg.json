@@ -1,0 +1,44 @@
+{
+  "game_code": "msg",
+  "game_name": "冒险岛国际服",
+  "version": "GMS 长期运营 + Classic World（pre-Big Bang 重制，2026-10-21 上线）",
+  "as_of": "2026-10-18",
+  "data_maturity": "none",
+  "task_policy": "placeholder_only",
+  "task_policy_note": "2026-10-18 核查：本游戏（Maplestory GMS / 冒险岛国际服，Nexon America）官方信息发布面即已注册的官方新闻源 nexon.com/maplestory/news —— 该源是**新闻 / 版本公告 / 活动** feed，不提供「每日 / 每周可搬任务清单 + 重置时点 + 次数上限」的结构化数据（日常 / 周常玩法散落在历年 patch notes 与活动公告中，没有一份权威的、可逐项入库的任务清单）。与此同时，本项目对 msg 的定位是「用户练号后自行补充」（seed_accounts.sql 明确标注「用户实际：待练号后补充」），当前真库 0 账号。两项叠加 => 不预置任何任务、不预置任何产出，走制度化占位。待用户实际练号、官方公布玩法细则或更新公告后，再按 task_policy 从 placeholder_only 改为 partial_preset 并逐条补 cycles。",
+  "summary": "冒险岛国际服（Maplestory GMS，Nexon America）是 MapleStory 的北美 / 国际服，长期运营；2026-10-21 起追加 Classic World（pre-Big Bang 重制）模式。规则严格度：Nexon ToS 严禁 VPN 绕过地区限制（本地服含中 / 台 / 韩不可注 GMS，违者永久封禁）；无官方人民币出口通道。官方信息以新闻公告为主，未结构化公开日常 / 周常任务清单，且本项目对其定位为「用户自有练号数据」，故本文件为纯占位。",
+  "cycles": {
+    "daily": [],
+    "weekly": [],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "msg_classic_world_launch",
+      "name": "Classic World（pre-Big Bang 重制）模式上线",
+      "type": "launch",
+      "datetime": "2026-10-21",
+      "confidence": "confirmed",
+      "source": "scripts/seed_accounts.sql (g-msg 备注)",
+      "note": "GMS 长期运营，2026-10-21 起追加 Classic World（pre-Big Bang 重制）模式。本文件只记录「官方在该时点追加此模式」，不据此预置任何任务模板。"
+    }
+  ],
+  "rules": {
+    "official_source_nature": {
+      "confidence": "confirmed",
+      "content": "已注册的官方源 nexon.com/maplestory/news 是新闻 / 公告 feed，不提供结构化的「每日 / 每周可搬任务清单 + 重置时点 + 次数上限」。本项目绝不抓取第三方攻略站的任务清单当官方数据。"
+    },
+    "tos_red_line": {
+      "confidence": "confirmed",
+      "content": "Nexon ToS 严禁用 VPN 绕过地区限制注册 / 登录（本地服地区含中 / 台 / 韩不可注 GMS，违者永久封禁）；无官方人民币出口通道。产品定位 = 行情与额度管理，不鼓励违规 RMT。"
+    },
+    "user_owned_data": {
+      "confidence": "confirmed",
+      "content": "seed_accounts.sql 对 msg 标注「用户实际：待练号后补充」；当前真库 0 账号。模板应由用户实际练号后的自有 routine 决定，而非预置一份通用清单。"
+    }
+  },
+  "data_note": "本文件是**有据可查的留白**，不是漏填。官方公布玩法结构或用户练号后，请按 task_policy 从 placeholder_only 改为 partial_preset 并逐条补 cycles；在那之前任何人（包括 AI）填进来的任务清单都只能是推测。"
+}

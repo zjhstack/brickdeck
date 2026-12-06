@@ -1,0 +1,83 @@
+{
+  "game_code": "wowf",
+  "game_name": "魔兽世界:无限",
+  "version": "国服 Beta（2026-11-05 全球同步上线前）",
+  "as_of": "2026-10-30",
+  "data_maturity": "none",
+  "task_policy": "placeholder_only",
+  "task_policy_note": "wowf 的 15 条任务模板 + 7 条攻略**不再由本生成器产出**，改由 seed 阶段的 scripts/seed_templates_batch5_wowf_20261030.sql 提供（在 seed_verified_content() 末尾、所有 is_empty 门控之后幂等灌入，全部带 WHERE NOT EXISTS）。迁移 migrations/0063_wowf_templates.sql 自 v4.140.0 起已封存为 tombstone（纯注释、零 SQL）：迁移跑在 seed 之前，把 games 行/攻略塞进去会打乱自增 id 并让基线攻略门控静默跳过（详见 DEVLOG v4.140.0）。本 JSON 仅保留 KB 元数据（confirmed_facts / events / rules / summary）；cycles 故意留空，使生成器 seed_task_templates.sql 不再含 tt-wowf-* 行——这是根治「两套 uuid 前缀不同导致双插重复」的根因修复。数据纪律不变：不写收益/金价数字、reset_at 一律 NULL、confidence 全 unconfirmed、sources_json 只引官方站（wow.blizzard.cn）。",
+  "summary": "《魔兽世界：「无限」》是暴雪与网易合作回归后的第三条产品线（与正式服、经典怀旧服并行），2004 年 11 月时间点分叉的平行世界线；2026-11-05 全球同步上线，国服 Beta 于 2026-10 期间进行（删档）。确认的产品事实：60 级上限、新种族「天裔」（泽风岛 1-12 级，部落塑风者/联盟高阶会各自可选职业不同）、九座全新地下城、1000+ 全新任务、传承系统（专业/冒险/充裕三类，账号共享点数）、无飞行坐骑、取消传统独立服务器（普通/PvP/角色扮演规则集）、荣誉与专业技能全面翻新、全新露营系统、27 棵天赋树重新设计。本文件的 cycles 为**有意留空**：wowf 的 15 条任务模板 + 7 条攻略由 seed 阶段的批5 脚本（scripts/seed_templates_batch5_wowf_20261030.sql）提供，不再经本生成器产出——这是根治模板重复的根因修复；0063 迁移自 v4.140.0 起封存为 tombstone，不再承载任何业务数据。本文件保留 confirmed_facts / events / rules 作为 KB 元数据。",
+  "confirmed_facts": {
+    "launch": {
+      "global": "2026-11-04（国际服） / 2026-11-05（国服同步）",
+      "confidence": "confirmed",
+      "source": "https://wow.blizzard.cn/forever/"
+    },
+    "level_cap": { "value": 60, "confidence": "confirmed", "source": "https://wow.blizzard.cn/forever/" },
+    "no_flying_mount": { "confidence": "confirmed", "source": "https://wow.blizzard.cn/forever/" },
+    "no_level_scaling": { "confidence": "confirmed", "source": "https://wow.blizzard.cn/forever/" },
+    "new_race_tianyi": {
+      "name": "天裔",
+      "start_zone": "泽风岛",
+      "level_range": "1-12",
+      "faction_specific_classes": {
+        "部落（塑风者天裔）": ["德鲁伊", "猎人", "潜行者", "萨满祭司", "战士"],
+        "联盟（高阶会天裔）": ["德鲁伊", "猎人", "法师", "潜行者", "战士"]
+      },
+      "racials_clan": "踏空而行 / 天穹视界(+10%移速) / 风灵护佑(急速+1%) / 元素洞察(对元素生物伤害+5%)",
+      "confidence": "confirmed",
+      "source": "https://wow.blizzard.cn/news/24302071"
+    },
+    "dungeons_9": [
+      "领主大厅", "洛丹伦废墟", "维尔加挖掘场", "达拉然城", "黑喉要塞",
+      "沉没之城", "克罗多克要塞", "奥卡兹监狱", "塑造者之台"
+    ],
+    "zones": ["泽风岛", "海加尔山", "辛德拉", "河林", "东部王国（重塑）", "卡利姆多（重塑）"],
+    "legacy_system": "传承天赋树三类：专业 / 冒险 / 充裕；账号下所有角色共享传承点数",
+    "rule_sets": "普通 / PvP / 角色扮演；专家模式上线后一段时间开放",
+    "new_systems": "荣誉系统翻新、专业技能翻新、全新露营系统、27 棵天赋树重设计 + 第16点关键天赋"
+  },
+  "cycles": {
+    "daily": [],
+    "weekly": [],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "wowf_global_launch",
+      "name": "《魔兽世界：“无限”》全球同步上线（国服同步）",
+      "type": "milestone",
+      "datetime": "2026-11-05",
+      "confidence": "confirmed",
+      "source": "https://wow.blizzard.cn/forever/",
+      "note": "上线后应以官方玩法说明逐条复核本文件的 cycles 并把确认项升 confirmed、落真实重置时刻。"
+    },
+    {
+      "event_id": "wowf_beta_start",
+      "name": "国服 Beta 测试（删档）",
+      "type": "test",
+      "datetime": "2026-10-06",
+      "confidence": "confirmed",
+      "source": "https://wow.blizzard.cn/news/24304160/index.html",
+      "note": "测试开始时等级上限 20 级、Beta 后期提高至 30 级；第 1 周开放新种族天裔、泽风岛、领主大厅（13–18 级）、洛丹伦废墟（15–20 级）。"
+    }
+  ],
+  "rules": {
+    "official_facts_only": {
+      "confidence": "confirmed",
+      "content": "确认的产品事实：60 级上限；新种族「天裔」与泽风岛；账号共享传承天赋点（专业/冒险/充裕三类）；无飞行坐骑；取消传统独立服务器，按普通/PvP/角色扮演规则集游玩，专家模式正式上线后一段时间开放；荣誉系统与专业技能全面翻新、全新露营系统；九座全新地下城；1000+ 全新任务。"
+    },
+    "prefill_framework": {
+      "confidence": "unconfirmed",
+      "content": "预填的日常/周常/无限 循环为通用魔兽框架，并非「无限」官方逐条公布的清单。重置时刻各服不一、官方未公布 → reset_at 一律留空，以游戏内日历/团队界面为准；上线后复核。"
+    },
+    "no_rmt": {
+      "confidence": "confirmed",
+      "content": "本工具只做本地台账，绝不向游戏发输入、不读内存、不注入；金币现金交易（RMT）违反官方用户协议，合规性自行判断。第三方脚本/自动辅助/按键宏官方明确打击，切勿用于「无限」。"
+    }
+  },
+  "data_note": "本文件的 cycles 自 v4.139.0 起**有意留空**：wowf 的 15 条任务模板 + 7 条攻略由 seed 阶段的批5 脚本 scripts/seed_templates_batch5_wowf_20261030.sql 提供（v4.140.0 归位；此前 v4.139.0 曾误放进迁移 0063，已在全新库上引发门控污染与 games 自增 id 错位，故 0063 封存为 tombstone）。此前的重复根因是「批5 用 wowf-tpl-* 前缀、canonical 生成器用 tt-wowf-* 前缀，两套 INSERT OR IGNORE 互不拦截 → 双插」，根治办法就是让生成器彻底不产 wowf（cycles 留空），内容只由批5 脚本这一真源提供。本文件保留 confirmed_facts / events / rules 作为 KB 元数据；cycles 留空是有据可查的决定，不是漏填。"
+}

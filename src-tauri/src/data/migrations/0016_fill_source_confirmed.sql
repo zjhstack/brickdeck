@@ -1,0 +1,36 @@
+-- T-TASK-10 取值来源与置信度的取值域扩充（**无表结构变更，仅登记口径**）
+--
+-- 为什么要有这条空的 migration：
+--   task_templates / task_completions 上都没有 CHECK 约束，列值域是靠注释约定的。
+--   0002 的注释写的是「fill_source: user_rolling_avg|user_custom|template_estimate|manual」，
+--   而 T-TASK-10 新增了两个取值。已合入的 migration 不得修改，所以在这里补登记。
+--
+-- 背景（一个把用户数据整条吞掉的 bug）：
+--   auto_fill 原先只认 rewards_json 里 `confidence == "estimate"` 的产出，
+--   把 `confidence == "confirmed"` 且写了明确数量的（诛仙「大型银两袋 ×1」、
+--   DNF「金币 40-50 万」）一并判成"无数据"。
+--   症状：数据入了库、界面不报错、打卡记录照写，只有收益栏恒为空。
+--
+-- 扩充后的完整取值域：
+--
+-- task_completions.fill_source
+--   user_rolling_avg      用户自己打出来的滚动均值
+--   user_custom           用户手动校准过的值
+--   template_confirmed    ★新增：模板里已核实的固定产出（官方公告 / 用户实测后写死）
+--   template_estimate     模板内置估算
+--   manual                无数据，用户手填
+--
+-- task_completions.fill_confidence
+--   observed    实测均值          可直接入账
+--   confirmed   ★新增：已核实    可直接入账
+--   custom      自定义            可直接入账
+--   estimate    估算              需确认
+--   stale       估算已过期        需确认
+--   unknown     无数据            禁止自动填入
+--
+-- 注意：`confirmed` 与 `estimate` 的区别不在"数值准不准"，而在"要不要随时间降级"。
+--   已核实是确定值，不做过期降级；"该不该重新核实"由数据体检（staleness）负责。
+--   两件事混在一起做，就会把官方公告确认过的数字也标成「估算·已过期」。
+
+-- 无结构变更，占位以记录口径。
+SELECT 1;

@@ -1,0 +1,235 @@
+{
+  "game_code": "aion2g",
+  "game_name": "永恒之塔2（Steam 全球版）",
+  "version": "全球版（NC / NCSoft 直营，Steam + PURPLE，2026-10-05 上线）",
+  "as_of": "2026-10-01",
+  "data_maturity": "low",
+  "summary": "★ 与仓库里已有的 aion2（国服 · 盛趣，公测未定）是**两个互不通用**的产品：运营商、服务器、货币、交易规则、收费模式全部不同，数据不可互相外推，故单独立 code。全球版 2026-10-05 上线 Steam（AppID 3393110），2026-09-30 起 Founder's Pack 抢先体验 5 天；服务器分北美/南美/欧洲/日本，支持简体中文。★ 本文件只建**官方确认存在的常驻玩法**条目，全部 rewards 留空数组；截至 2026-10-01（正式上线前），官方**未公布**任何日常/周常的“每日 N 次”与重置时刻，故一律按常驻（unlimited）登记并在 note 里写明“待游戏内核实”，绝不编造次数。",
+  "cycles": {
+    "daily": [],
+    "weekly": [],
+    "monthly": [],
+    "seasonal": [
+      {
+        "task_id": "aion2g_s_daeva_pass",
+        "name": "Daeva Pass（角色通行证）",
+        "cycle": "seasonal",
+        "category": "season",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://www.nc.com/newsroom/news/articles/?articleId=69e774d0d518ed36f2b2b539&boardLanguage=en", "https://aion2.plaync.com/en-us"],
+        "last_verified": "2026-10-01",
+        "note": "★ 官方商业模式说明里的常驻系统：分免费档与「Quna（付费货币）购买的进阶档」。★ 具体赛季时长与重置日官方未公布 → 不预置，等开服后在游戏内通行证界面确认。"
+      }
+    ],
+    "unlimited": [
+      {
+        "task_id": "aion2g_u_expedition_krao",
+        "name": "远征 · 克劳洞窟（5 人地下城）",
+        "cycle": "unlimited",
+        "category": "dungeon_normal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://aion2.ncsoft.jp/"],
+        "last_verified": "2026-10-01",
+        "note": "★ 官方站点「远征」栏目明确列出的 5 人地下城之一（原 Lepharists 实验室，BOSS 为 Berk）。★ 官方未公布每日/每周进入次数与重置时刻 → 不预置，请进游戏后在远征面板核实。"
+      },
+      {
+        "task_id": "aion2g_u_expedition_urugugu",
+        "name": "远征 · 乌鲁古峡谷（5 人地下城）",
+        "cycle": "unlimited",
+        "category": "dungeon_normal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://aion2.ncsoft.jp/"],
+        "last_verified": "2026-10-01",
+        "note": "★ 官方站点「远征」栏目明确列出的 5 人地下城之一（托巴斯森林深处神域，BOSS 为神鸟 Auldor）。★ 次数与重置同上，官方未公布。"
+      },
+      {
+        "task_id": "aion2g_u_expedition_fire_temple",
+        "name": "远征 · 火焰神殿（5 人地下城）",
+        "cycle": "unlimited",
+        "category": "dungeon_normal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://aion2.ncsoft.jp/"],
+        "last_verified": "2026-10-01",
+        "note": "★ 官方站点「远征」栏目明确列出的 5 人地下城之一（熔岩洞窟深处的神殿）。★ 次数与重置同上，官方未公布。"
+      },
+      {
+        "task_id": "aion2g_u_expedition_draupnir",
+        "name": "远征 · 德拉普尼尔（5 人地下城）",
+        "cycle": "unlimited",
+        "category": "dungeon_normal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://aion2.ncsoft.jp/"],
+        "last_verified": "2026-10-01",
+        "note": "★ 官方站点「远征」栏目明确列出的 5 人地下城之一（深渊吞噬后的德拉普尼尔洞窟，BOSS 为超越者 Bakarma）。★ 次数与重置同上，官方未公布。"
+      },
+      {
+        "task_id": "aion2g_u_raid8",
+        "name": "团队副本（8 人 Raid）",
+        "cycle": "unlimited",
+        "category": "dungeon_raid",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://www.nc.com/newsroom/news/articles/?articleId=69e774d0d518ed36f2b2b539&boardLanguage=en"],
+        "last_verified": "2026-10-01",
+        "note": "★ NC 官宣原文：PvE 内容涵盖「单人、4 人地下城到 8 人团队副本」。★ 具体副本清单、进入次数、重置周期官方均未公布 → 不预置。"
+      },
+      {
+        "task_id": "aion2g_u_arena",
+        "name": "竞技场（多模式对战）",
+        "cycle": "unlimited",
+        "category": "field",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://www.nc.com/newsroom/news/articles/?articleId=69e774d0d518ed36f2b2b539&boardLanguage=en"],
+        "last_verified": "2026-10-01",
+        "note": "★ NC 官宣原文列出「1v1 与 4v4 竞技场」，实为 PvP；分类白名单中无 pvp 项，暂归入 field，勿据此当成野外玩法。★ 奖励结构与每日次数官方未公布 → 不预置。"
+      },
+      {
+        "task_id": "aion2g_u_rvr_abyss",
+        "name": "跨服阵营战与深渊战场",
+        "cycle": "unlimited",
+        "category": "field",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://www.nc.com/newsroom/news/articles/?articleId=69e774d0d518ed36f2b2b539&boardLanguage=en"],
+        "last_verified": "2026-10-01",
+        "note": "★ NC 官宣原文：大规模跨服 RvR（阵营对阵营），并回归初代的「深渊（Abyss）」体系，实为 PvP；分类白名单中无 pvp 项，暂归入 field。★ 开放时段与结算周期官方未公布 → 不预置。"
+      },
+      {
+        "task_id": "aion2g_u_gather_craft",
+        "name": "采集与制作（可交易材料）",
+        "cycle": "unlimited",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://aion2.plaync.com/en-us"],
+        "last_verified": "2026-10-01",
+        "note": "★ 官方市场规则：Market 只收「材料、未装备的装备、消耗品」，已装备即绑定、绑定基纳与绑定物永不进 Market → 采集/制作材料是可上架的主要来源。★ 体力/次数类限制官方未公布 → 不预置。⚠️ 上架与购买均需有效的会员（Membership）。"
+      }
+    ],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "aion2g_global_launch",
+      "name": "全球版正式上线（Steam + PURPLE）",
+      "type": "launch",
+      "date": "2026-10-05",
+      "confidence": "confirmed",
+      "source": "https://aion2.ncsoft.jp/",
+      "note": "官方站与 Steam 页面一致：2026-10-05 上线；NC America 于 2026-04-21 官宣全球版登 Steam 与 PURPLE，服务器落地北美/南美/欧洲/日本，游戏内 10 种语言含简体中文。"
+    },
+    {
+      "event_id": "aion2g_advanced_access",
+      "name": "Founder's Pack 抢先体验（提前 5 天）",
+      "type": "activity",
+      "date": "2026-09-30",
+      "end": "2026-10-04",
+      "confidence": "confirmed",
+      "source": "https://aion2.plaync.com/en-us",
+      "note": "购买 Founder's Pack 可提前 5 天进入（含 30 天会员）。★ 官方明确：抢先体验服的 Market 与正式服互相隔离，避免 5 天额外产出影响开服日物价。"
+    }
+  ],
+  "rules": {
+    "operator": "NC / NCSoft（直营）",
+    "platform": "PC（Steam AppID 3393110 + PURPLE）",
+    "currencies": {
+      "kina": {
+        "kind": "currency",
+        "confidence": "confirmed",
+        "note": "游戏内产出货币，Market（拍卖行）与装备强化均以其计价。"
+      },
+      "quna": {
+        "kind": "premium",
+        "confidence": "confirmed",
+        "note": "付费货币：氪金购买，或从「Kina↔Quna 交易所（Exchange）」向其他玩家买入。"
+      }
+    },
+    "market": {
+      "confidence": "confirmed",
+      "note": "★ 官方（Steam 新闻《Launch Scale Test Comes to a Close》，2026-09-19）原文：「作为反机器人措施，直接玩家对玩家交易已关闭，Market 仍是玩家间交易的中心枢纽。」→ 交易只能走 Market（集中挂单板），不能面对面交易。分「本服 Market」（开服即有）与「跨服 Market」（上线后待各服进度接近再开）。已装备的物品即绑定、绑定基纳与绑定物永不进 Market。"
+    },
+    "membership_gate": {
+      "confidence": "confirmed",
+      "note": "★ 官方商业模式说明：Market 的**买入**、Kina↔Quna Exchange 均需有效会员（Special Quai Membership，30 天制）。无会员只能挂单、不能买入，也不能用交易所。这是全球版最大的一道门槛，投入前必须先算这笔月费。"
+    },
+    "rmt_policy": {
+      "confidence": "confirmed",
+      "note": "NC 对真金交易（RMT）与外挂持零容忍态度（官方以反机器人为由关闭面对面交易）。★ 本工具不做、不推荐任何第三方变现。"
+    },
+    "cny_withdraw": {
+      "confidence": "confirmed",
+      "note": "⚠️ 诚实结论：全球版**不存在官方人民币提现通道**。基纳只能在游戏内循环；Quna 是单向付费货币，官方未提供 Quna→人民币的路径。→ 本项目将其变现类型登记为「无官方人民币通道」，不做任何收益预期。"
+    }
+  },
+  "task_policy": "official_constant_only",
+  "task_policy_note": "只建官方明确列出或官宣存在的常驻玩法（4 个 5 人远征副本 / 8 人团本 / 竞技场 / RvR 深渊 / 采集制作 / Daeva Pass），全部 rewards 留空。截至 2026-10-01 官方未公布任何日常·周常次数与重置时刻 → 一律按常驻登记并注明待核实，等开服进游戏核实后再补。"
+}

@@ -1,0 +1,14 @@
+-- Phase 3：收益报表分组与逐项溯源
+--
+-- 本 migration 不改动任何表结构：取证所需的全部字段在 0002 已经建好
+-- （task_completions.id / completed_at / account_id / character_id /
+--  fill_source / fill_confidence / outputs_json）。此处只登记"溯源取值口径"，
+-- 供前端 earning_evidence 与 earnings_summary 的 provenance 字段对齐。
+--
+-- 取值口径（已合入的 migration 不得修改；本文件为新增）：
+--   * EarningLine.sample_count      = 该行由多少条「完整体记账」（qty>0）聚合而来
+--   * EarningLine.confidence        = measured / mixed / estimate（按样本最保守一项取）
+--   * EarningLine.as_of_ms          = 样本里最新的 completed_at
+--   * EarningLine.last_completion_id = 最早一条 completion 的 id（溯源锚点）
+--   * earning_evidence 按 completed_at 倒序返回明细样本；无匹配返回空数组，绝不返回假数据
+--   * summarize / earning_evidence 均改为按时间区间过滤，period 必填、无默认

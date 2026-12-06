@@ -1,0 +1,340 @@
+{
+  "game_code": "la",
+  "game_name": "命运方舟",
+  "version": "2026-01-28 里程碑任务系统",
+  "as_of": "2026-10-16",
+  "data_maturity": "medium",
+  "task_policy": "partial_preset",
+  "task_policy_note": "只建「官方原文点过名、且周期/次数/重置时间官方有明文」的日常与周常；官方没给数字的一律留空（不编）。2026-01-28 更新公告是最重要的口径分界：里程碑任务系统上线后，每周艾芙娜委托、每周远征队任务、伟大旅程、修行之屋、崛起任务**五个老系统被移除**——任何仍按这些系统排的日程都是过期信息，故本文件一条都不收录。魔方 / 高塔 / 混沌之门 / 生活 6 类 / 铂金领域 / 野外领主属于「门票制、定时制或不限次」内容，不属于日常周常循环，写进 rules 而不建模板。",
+  "summary": "命运方舟（腾讯代理 SmileGate LOST ARK）的日常周常是官方明文最多的几款之一：2023-04-07《游戏特色玩法介绍》按「每天 / 每周 / 门票 / 玩法 / 定时活动 / 生活」六类给出了分类表，2023-07-30《方舟必修课：战斗玩法介绍》给出了混沌地牢 / 星辰护卫 / 深渊地牢的次数与共鸣气息口径，2026-01-28《1月28日更新公告丨系统优化篇》给出了里程碑任务系统（成长任务 + 周常任务）的重置与积分上限。三篇均为腾讯官方域名（fz.qq.com / lostark.qq.com）原文，可逐条溯源。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "la_d_chaos_dungeon",
+        "name": "混沌地牢",
+        "cycle": "daily",
+        "category": "dungeon_normal",
+        "reset_at": "06:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "world_quest",
+            "detail": "完成贝隆城堡的【裂隙残影】与【伊达林的请求】（玩法分类页原文写作「伊达林的请求」，必修课页写作「完成地区世界任务」）",
+            "confidence": "confirmed"
+          },
+          { "type": "item_level", "value": 250, "confidence": "confirmed" },
+          { "type": "battle_level", "value": 50, "confidence": "confirmed" }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 2,
+            "unit": "全额奖励次数",
+            "confidence": "confirmed",
+            "note": "官方《方舟必修课》：「混沌地牢每日可获得两次奖励」；玩法分类页：「气息消耗完以后再次进入只会获得兑换物品，可在NPC处兑换奖励（周限）」——即每日 2 次全额奖励，气息耗尽后仍可进但只拿兑换物。"
+          },
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 100,
+            "unit": "共鸣气息",
+            "confidence": "confirmed",
+            "note": "官方原文：「每次进入都会消耗50点共鸣气息（每日6:00恢复100点共鸣气息）」。即每日 100 点气息对应 2 次进入；6:00 恢复到最大值，故本条的重置时间与本任务一致。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://fz.qq.com/cp/a20230331info/index.html?docid=17574133063506133046",
+            "type": "official_guide",
+            "note": "腾讯官方《游戏特色玩法介绍》2023-04-07 · 每天/每周分类表 + 混沌地牢入场条件与共鸣气息限制"
+          },
+          {
+            "url": "https://lostark.qq.com/web202304/m_detail.html?docid=9510092126047599246",
+            "type": "official_guide",
+            "note": "腾讯官方《方舟必修课：战斗玩法介绍》2023-07-30 · 「混沌地牢每日可获得两次奖励，消耗50点共鸣气息可进入，每天会恢复100点共鸣气息」"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "la_d_guardian",
+        "name": "讨伐星辰护卫",
+        "cycle": "daily",
+        "category": "dungeon_normal",
+        "reset_at": "06:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "guide_quest",
+            "detail": "完成指引任务「讨伐星辰护卫资格证明」",
+            "confidence": "confirmed"
+          },
+          { "type": "item_level", "value": 302, "confidence": "confirmed" },
+          { "type": "battle_level", "value": 50, "confidence": "confirmed" }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 2,
+            "unit": "星辰护卫意志（奖励次数）",
+            "confidence": "confirmed",
+            "note": "官方原文：「每天可以反复进入讨伐星辰护卫副本，但只允许获得两次星辰护卫意志从而获得讨伐奖励……讨伐星辰护卫的意志会在每天早上 6:00 恢复次数」；入口次数不限（可无限进入），只有 2 次**奖励**是限的。"
+          },
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 20,
+            "unit": "休息奖励点数",
+            "confidence": "confirmed",
+            "note": "官方原文：「如果玩家前一天未进行挑战则会获得休息奖励，在消耗20点休息奖励后可以获得双倍奖励」。官方未说明休息奖励点数上限与累积规则，故本条只记录官方给的数字 20，不做推断。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://fz.qq.com/cp/a20230331info/index.html?docid=17574133063506133046",
+            "type": "official_guide",
+            "note": "腾讯官方《游戏特色玩法介绍》2023-04-07 · 讨伐星辰护卫每日 2 次意志 / 6:00 恢复 / 休息奖励 20 点双倍"
+          },
+          {
+            "url": "https://lostark.qq.com/web202304/m_detail.html?docid=9510092126047599246",
+            "type": "official_guide",
+            "note": "腾讯官方《方舟必修课》2023-07-30 · 「星辰护卫每日可获得两次奖励，每日6点初始化的副本」"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "la_d_ephona",
+        "name": "艾芙娜委托（每日委托）",
+        "cycle": "daily",
+        "category": "field",
+        "reset_at": "06:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "note",
+            "detail": "玩法分类页把「委托任务(每日)」列为每天类目，说明为「委托任务【Alt+J】列表中的每日任务选项卡」；同一页的「艾芙娜委托」条目写明「每日委托为每天6:00重置，且一天只能做三次」。二者为同一系统（Alt+J 委托界面即艾芙娜委托），故合并为一条。",
+            "confidence": "unconfirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 3,
+            "unit": "每日委托次数",
+            "confidence": "confirmed",
+            "note": "官方原文：「其中每日委托为每天6:00重置，且一天只能做三次（可使用道具增加次数），一次每日委托增加艾芙娜2点点数」。★ 2026-01-28 更新公告明确「每日艾芙娜委托不受影响，仍可通过原【艾芙娜委托】界面正常参与」——被移除的是**每周**艾芙娜委托，不是每日的。"
+          },
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 6,
+            "unit": "艾芙娜点数",
+            "confidence": "confirmed",
+            "note": "每次 +2 点 × 每日 3 次 = 6 点（官方原文只给「一次每日委托增加艾芙娜2点点数」，6 点是**按官方数字推算**的每日可得上限，不是官方原文）。艾芙娜信物可在各主城金币商店 NPC 兑换金币箱子。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://fz.qq.com/cp/a20230331info/index.html?docid=17574133063506133046",
+            "type": "official_guide",
+            "note": "腾讯官方《游戏特色玩法介绍》2023-04-07 · 1.7 艾芙娜委托：每日委托 6:00 重置 / 一天三次 / 每次 +2 点"
+          },
+          {
+            "url": "https://fz.qq.com/web202302/detail.html?docid=15362720665548337720",
+            "type": "official_news",
+            "note": "腾讯官方《1月28日更新公告丨系统优化篇》2026-01-27 · 确认每日艾芙娜委托不受里程碑系统影响"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "la_w_abyss_dungeon",
+        "name": "深渊地牢",
+        "cycle": "weekly",
+        "category": "dungeon_weekly",
+        "reset_at": "周三 06:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          { "type": "item_level", "value": 340, "confidence": "confirmed" },
+          { "type": "battle_level", "value": 50, "confidence": "confirmed" },
+          {
+            "type": "guide_quest",
+            "detail": "完成地区世界任务且解锁相应指南任务；副本药水不可用（F1）、战斗物品与技能不可更改",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "每个地牢每角色",
+            "confidence": "confirmed",
+            "note": "官方玩法分类页原文：「每周一个角色限一次；每周入场限制和奖励将在每周三6:00重置」。★ 同一页面提到「每个深渊地牢都有任务达成条件和物品等级限制」——即**每个地牢各算一次**，不是整类只打一次；本条按「每个地牢」记，实际有几个地牢能打取决于角色装等。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://fz.qq.com/cp/a20230331info/index.html?docid=17574133063506133046",
+            "type": "official_guide",
+            "note": "腾讯官方《游戏特色玩法介绍》2023-04-07 · 深渊地牢每周每角色一次、周三 6:00 重置"
+          },
+          {
+            "url": "https://lostark.qq.com/web202304/m_detail.html?docid=9510092126047599246",
+            "type": "official_guide",
+            "note": "腾讯官方《方舟必修课》2023-07-30 · 「深渊地牢是每周初始化奖励次数并且规定挑战人数的副本」"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "la_w_milestone_weekly",
+        "name": "里程碑任务 · 周常任务",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": "周三 06:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "world_quest",
+            "detail": "完成贝隆北部世界任务【艾达琳的礼物】即可解锁里程碑任务",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 300,
+            "unit": "周常积分（每周获取上限）",
+            "confidence": "confirmed",
+            "note": "官方原文：「周常积分每周获取上限为300分」——即**每周新获得**的积分封顶 300。"
+          },
+          {
+            "scope": "character",
+            "period": "total",
+            "max": 1000,
+            "unit": "周常积分（每角色持有上限）",
+            "confidence": "confirmed",
+            "note": "官方原文：「每个角色累计持有上限为1000分……若周常积分已达1000分上限，即使完成任务也无法再获得积分」。积分可在里程碑任务界面从 4 种助力成长奖励中任选 1 种兑换。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://fz.qq.com/web202302/detail.html?docid=15362720665548337720",
+            "type": "official_news",
+            "note": "腾讯官方《1月28日更新公告丨系统优化篇》2026-01-27 · 里程碑任务系统：周常任务每周三凌晨 6 点重置 / 积分周上限 300 / 角色持有上限 1000"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      },
+      {
+        "task_id": "la_w_guild_quest",
+        "name": "艾芙娜委托 · 公会委托",
+        "cycle": "weekly",
+        "category": "guild",
+        "reset_at": "周三 06:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "note",
+            "detail": "需要公会会长发布；分为三个等阶，玩家按实力接取",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "unit": "公会委托次数",
+            "confidence": "unconfirmed",
+            "note": "官方玩法分类页原文：「公会委托为每周三6:00重置，该任务需要公会会长发布，分为三个等阶……公会委托不增加点数」。官方**没给次数上限**，故留空不填。★ 时效提示：该描述出自 2023-04 官方资料，2026-01-28 更新公告只提到移除**每周艾芙娜委托／每周远征队任务**，未提及公会委托变更；是否仍如此以游戏内为准。"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [
+          {
+            "url": "https://fz.qq.com/cp/a20230331info/index.html?docid=17574133063506133046",
+            "type": "official_guide",
+            "note": "腾讯官方《游戏特色玩法介绍》2023-04-07 · 1.7 艾芙娜委托：公会委托周三 6:00 重置、会长发布、三等阶、不计点数"
+          }
+        ],
+        "last_verified": "2026-10-16"
+      }
+    ],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "la_milestone_system",
+      "name": "里程碑任务系统上线（含每周艾芙娜委托等 5 个老系统下架）",
+      "type": "milestone",
+      "datetime": "2026-01-28T04:00+08:00",
+      "confidence": "confirmed",
+      "source": "腾讯官方《1月28日更新公告丨系统优化篇》",
+      "note": "全区停机维护 1月28日 4:00~10:00 后上线。同批被移除：每周艾芙娜委托、每周远征队任务、伟大旅程、修行之屋、崛起任务系统。之前在每周远征队任务投放的绑定金币改到混沌之门发放。"
+    }
+  ],
+  "rules": {
+    "milestone_growth_task": {
+      "confidence": "confirmed",
+      "content": "里程碑任务系统 = 成长任务 + 周常任务，以**角色**为单位独立参与。成长任务共 8 阶段，按角色装等区间推进，每阶段含循环任务（最多重复完成 7 次）与一次性任务；装等上限 1700，达 1700 后不再更新，已达成者可直接领 1~8 阶段全部奖励。成长任务属于**养成推进**而非每周循环，故不建周常模板。"
+    },
+    "removed_systems_warning": {
+      "confidence": "confirmed",
+      "content": "⚠️ 2026-01-28 起以下系统**已不存在**：每周艾芙娜委托、每周远征队任务、伟大旅程、修行之屋、崛起任务系统。老攻略里按这些系统排的周程一律作废；每日艾芙娜委托、公会委托不受影响。"
+    },
+    "ticket_and_timed_content": {
+      "confidence": "confirmed",
+      "content": "以下为门票制 / 定时制 / 不限次内容，**不建日常周常模板**：魔方（需「魔方」入场券，从混沌地牢二阶段首领概率掉落，可三倍消耗）、高塔（单人、不限次数与时间、远征队限领一次）、混沌之门（定时，物品等级 302+，最多 30 人，奖励秘密地图 / 裂缝碎片）、铂金领域（需门票，2×2 或最多 4 人）、生活 6 类（伐木 / 采矿 / 植物采集 / 狩猎 / 钓鱼 / 考古，消耗生命气息与工具耐久）、野外领主（两天出现一次，掉落首饰与刻印书）。"
+    },
+    "weekly_reset_anchor": {
+      "confidence": "confirmed",
+      "content": "国服的「每周重置」锚点是**周三 06:00**，不是周一：深渊地牢入场与奖励、里程碑周常任务进度、技能推荐列表（周三早上 6:00 更新）全部对齐同一时点。按周一重置的习惯排周程会错两天。"
+    },
+    "no_official_quantity": {
+      "confidence": "confirmed",
+      "content": "官方三篇文档都**没有给出任何副本产出数量**与金价，只有次数 / 重置 / 装等门槛。因此本文件所有 rewards 都是空的——空是照抄官方的口径，不是漏填。"
+    }
+  },
+  "data_note": "★ 三篇官方原文均通过腾讯官方 CMS 接口抓取核对（apps.game.qq.com/cmc/complexDetail，docid=17574133063506133046 / 9510092126047599246 / 15362720665548337720），页面在 fz.qq.com 与 lostark.qq.com 上为 JS 渲染，直接抓 HTML 只能拿到空壳——这一层的坑已记在 DEVLOG。★ 玩法分类页与必修课页均为 2023 年资料，2026-01-28 公告是最新的系统口径；两者冲突时以 2026 公告为准（本文件已按此处理：不收录每周艾芙娜委托）。"
+}

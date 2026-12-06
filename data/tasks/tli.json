@@ -1,0 +1,109 @@
+{
+  "game_code": "tli",
+  "game_name": "火炬之光：无限",
+  "version": "SS13 守夜人/余光",
+  "as_of": "2026-09-28",
+  "data_maturity": "low_medium",
+  "summary": "赛季上线时间确定；赛季长度与当前税率未公布/存在官方页面冲突，不得入库。",
+  "cycles": {
+    "daily": [],
+    "weekly": [],
+    "monthly": [],
+    "seasonal": [
+      {
+        "task_id": "tli_s_nightwatch",
+        "name": "守夜人",
+        "cycle": "seasonal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "★ 只建条目、不预置任何产出与门槛：等级要求、单次产出、每日/每周可完成次数官方均未公布。归入「赛季」是因为它属于 SS13 赛季玩法、随赛季重置，并不代表官方确认了刷新粒度 —— reset_confidence 仍是 unconfirmed，界面不会显示倒计时。rewards 刻意留空数组：写上任何物品名都等于暗示「会掉这个」，那是编造。"
+      },
+      {
+        "task_id": "tli_s_special_coffin",
+        "name": "特殊棺椁",
+        "cycle": "seasonal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "★ 同上：官方只确认玩法存在，未公布触发条件、等级门槛与产出。归入赛季为暂放，待官方页面给出刷新规则后改正。rewards 留空。"
+      },
+      {
+        "task_id": "tli_s_three_min_ladder",
+        "name": "三分钟限时升神长阶",
+        "cycle": "seasonal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": 3,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "耗时 3 分钟来自玩法名里的「三分钟限时」，是名称自带的信息，不是估算 —— 所以这里可以直接写。其余（等级门槛、可完成次数、产出）未确认，rewards 留空。"
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "tli_ss13_start",
+      "name": "SS13 Afterlight 全球上线",
+      "type": "season_start",
+      "date": "2026-07-17",
+      "confidence": "confirmed",
+      "note": "太平洋时区上线为 2026-07-16 19:00 PDT；入库应同时保存 UTC 与展示时区",
+      "sources": [
+        "心动全球站",
+        "官方新闻稿"
+      ]
+    },
+    {
+      "event_id": "tli_ss13_end",
+      "name": "SS13 结束",
+      "type": "season_end",
+      "date": null,
+      "confidence": "unconfirmed",
+      "note": "官方未公布赛季固定周期与结束日，不得据上一赛季外推"
+    }
+  ],
+  "rules": {
+    "modes": [
+      "SSF",
+      "Hardcore",
+      "交易行"
+    ],
+    "modes_confidence": "confirmed",
+    "tax_rule": {
+      "confidence": "conflict",
+      "warning": "中文官网页面标题写 SS13 但正文沿用旧赛季「破灭的黑帆」内容，交易税段落属旧赛季规则",
+      "action": "1/8 税率、初火前200个免税、100张免税券等数值均不得写入 SS13 字段",
+      "status": "rule_conflict=true, applies_to_season=unknown",
+      "evidence_url": "cn/news/single?id=22932"
+    },
+    "season_reset": {
+      "confidence": "unconfirmed",
+      "note": "赛季结束后角色/仓库/装备/通货是否合并、迁移、转为只读或删除均未披露"
+    }
+  },
+  "task_policy": "partial_preset",
+  "task_policy_note": "守夜人、特殊棺椁、三分钟限时升神长阶已建为任务条目（见 cycles.seasonal），但**只有条目**：等级门槛、可完成次数、产出全部未确认，因此 rewards 一律留空数组、不计任何收益。这不是漏填 —— 待官方公布后再逐项补数值。"
+}

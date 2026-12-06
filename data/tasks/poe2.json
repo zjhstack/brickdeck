@@ -1,0 +1,278 @@
+{
+  "game_code": "poe2",
+  "game_name": "流放之路2",
+  "version": "0.5.5 禁祀",
+  "as_of": "2026-09-17",
+  "data_maturity": "medium",
+  "summary": "赛季结构与事件时间确定；官方未公布任何掉落数量，通货比值必须按联赛分表采样。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "poe2_d_atlas",
+        "name": "清空当日可承受强度的 Atlas 地图簇",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "story_complete",
+            "confidence": "confirmed"
+          },
+          {
+            "type": "atlas_unlock",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "混沌石等值通货",
+            "min_qty": 10,
+            "max_qty": 60,
+            "unit": "chaos",
+            "currency_code": "chaos",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "按地图等级与BD强度差异极大，赛季初/中/末相差数倍。已开好位置，请按实际修正"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": false,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "官方无每日任务清单，此为按玩法效率生成的推荐循环",
+        "estimate_filled_at": "2026-09-17"
+      },
+      {
+        "task_id": "poe2_d_story",
+        "name": "推进剧情",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "Ritual tribute",
+            "unit": "point",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「推进剧情/Atlas 的 Ritual 节点」拆分继承；数量/单价未单独核实，故留空"
+          },
+          {
+            "item": "制作通货",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「推进剧情/Atlas 的 Ritual 节点」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": false,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「推进剧情/Atlas 的 Ritual 节点」拆分而来 —— 原模板把 2 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "poe2_d_ritual_node",
+        "name": "Atlas Ritual 节点",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "Ritual tribute",
+            "unit": "point",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「推进剧情/Atlas 的 Ritual 节点」拆分继承；数量/单价未单独核实，故留空"
+          },
+          {
+            "item": "制作通货",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「推进剧情/Atlas 的 Ritual 节点」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": false,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「推进剧情/Atlas 的 Ritual 节点」拆分而来 —— 原模板把 2 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "poe2_d_wildwood",
+        "name": "运行 Wildwood 风险增幅地图",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "has_sacred_bloom",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [
+          {
+            "item": "Sacred Bloom",
+            "min_qty": 1,
+            "max_qty": 1,
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "Wisps",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "confidence": "unconfirmed",
+            "priceable": false
+          },
+          {
+            "item": "地图掉落",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "confidence": "unconfirmed",
+            "priceable": true
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": false,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "官方未给 Wisp 数量与最终通货数的精确映射",
+        "estimate_filled_at": "2026-09-17"
+      }
+    ],
+    "weekly": [],
+    "monthly": [],
+    "seasonal": [
+      {
+        "task_id": "poe2_s_challenges",
+        "name": "完成禁祀挑战",
+        "cycle": "seasonal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "account",
+            "period": "seasonal",
+            "max": 8,
+            "confidence": "confirmed"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "Locust Footprints",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": null,
+            "confidence": "confirmed",
+            "priceable": false,
+            "note": "2个挑战解锁"
+          },
+          {
+            "item": "Locust Swarm Rare Finisher Effect",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": null,
+            "confidence": "confirmed",
+            "priceable": false,
+            "note": "4个挑战"
+          },
+          {
+            "item": "Wildwood Guardian Pet",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": null,
+            "confidence": "confirmed",
+            "priceable": false,
+            "note": "6个挑战"
+          },
+          {
+            "item": "Wildwood Affliction 升级特效",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": null,
+            "confidence": "confirmed",
+            "priceable": false,
+            "note": "8个挑战"
+          },
+          {
+            "item": "Forbidden Rites Totem 装饰部件",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": null,
+            "confidence": "confirmed",
+            "priceable": false,
+            "note": "每个挑战可得"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17"
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "poe2_league_start",
+      "name": "禁祀联赛上线",
+      "type": "league_start",
+      "datetime": "2026-09-05T04:00+08:00",
+      "confidence": "confirmed",
+      "source": "GGG 官方 FAQ",
+      "note": "独立经济体，需新建角色"
+    },
+    {
+      "event_id": "poe2_v1_release",
+      "name": "1.0 正式版（计划）",
+      "type": "milestone",
+      "datetime": "2026-12-11",
+      "confidence": "confirmed",
+      "note": "已宣布计划日期，作为倒计时锚点，不视为永久保证"
+    },
+    {
+      "event_id": "poe2_maint",
+      "name": "维护",
+      "type": "maintenance",
+      "confidence": "unconfirmed",
+      "note": "官方未公布固定维护周表，社区所称周期不得入库"
+    }
+  ],
+  "rules": {
+    "league_isolation": {
+      "confidence": "confirmed",
+      "content": "禁祀为 fresh economy，与符文之杜尔并行；同名通货不可跨联赛相加，价格表必须按 league_id 分表"
+    },
+    "currency_ratio": {
+      "confidence": "unconfirmed",
+      "note": "混沌石/神圣石比值随赛季、服务器、时段剧烈变化，官方无恒定比率；任何比值只能保存为带时间戳的采样记录"
+    },
+    "trade_fee": {
+      "confidence": "unconfirmed",
+      "note": "官方存在 Currency Exchange UI，但未给出全部固定费率"
+    }
+  },
+  "data_note": "⚠ 联赛经济隔离：同名通货不可跨联赛相加，价格表必须按 league_id 分表。数值为估算，已开好位置。"
+}

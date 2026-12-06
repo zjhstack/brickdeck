@@ -1,0 +1,250 @@
+{
+  "game_code": "tx3",
+  "game_name": "天下3",
+  "version": "山海经玄幻国风（网易自研 3D MMORPG）",
+  "as_of": "2026-09-30",
+  "data_maturity": "low",
+  "summary": "网易自研 3D 国风 MMO（2007 年至今，运营近 20 年）。官方交易平台为「藏宝阁」，支持跨服购物。本文件只建「官方确认存在的常驻玩法」条目，全部 rewards 留空数组，一条收益金额都不预置；周常名称直接取自官方玩家手册的「周常任务」目录。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "tx3_d_huoyue",
+        "name": "日常活跃（种树与活跃度宝箱）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/20230112/15441_1062935.html", "https://tx3.163.com/news/20250624/9399_1242797.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方搬砖指南明确「种树」为日常、日常活跃 100 的宝箱产出饷银与神祝材料；官方更新公告亦提到「30 点与 60 点活跃度宝箱」。★ 具体产出为官方描述的类型，金额留空。"
+      },
+      {
+        "task_id": "tx3_d_shimen",
+        "name": "师门任务",
+        "cycle": "daily",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/20230112/15441_1062935.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方搬砖指南确认存在「师门任务材料本」。★ 产出为材料（可换月钻等），金额留空。"
+      },
+      {
+        "task_id": "tx3_d_baojian",
+        "name": "宝鉴任务",
+        "cycle": "daily",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/guide/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 取自官方玩家手册「特色任务」目录（宝鉴任务）。★ 官方仅列玩法、未给统一奖励金额 → rewards 留空。"
+      },
+      {
+        "task_id": "tx3_d_xiaoyao",
+        "name": "逍遥任务",
+        "cycle": "daily",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/guide/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 取自官方玩家手册「特色任务」目录（逍遥任务）。★ 奖励金额留空。"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "tx3_w_sanxian",
+        "name": "三仙六魔（周常）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "confidence": "confirmed",
+            "note": "官方更新公告（tx3.163.com/news/2019/10/16/9383_840981）原文：「三仙六魔周常任务每周自动重置功能现已实装上线」「无论上周停留在何处，下周重置后一律都将从起点开始」"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/guide/", "https://tx3.163.com/news/2019/10/16/9383_840981.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认：三仙六魔为周常任务，且每周自动重置（未完成可从起点重接）。★ 官方未给奖励金额 → rewards 留空。"
+      },
+      {
+        "task_id": "tx3_w_tongqu",
+        "name": "童趣任务（周常）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/guide/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 取自官方玩家手册「周常任务」目录（童趣任务）。★ 官方未给奖励金额 → rewards 留空。"
+      },
+      {
+        "task_id": "tx3_w_qifu",
+        "name": "祈福补天（周常）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/guide/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 取自官方玩家手册「周常任务」目录（祈福补天）。★ 官方未给奖励金额 → rewards 留空。"
+      },
+      {
+        "task_id": "tx3_w_shiyujiu",
+        "name": "诗与酒（周常）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/guide/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 取自官方玩家手册「周常任务」目录（诗与酒）。★ 官方未给奖励金额 → rewards 留空。"
+      },
+      {
+        "task_id": "tx3_w_yanwu",
+        "name": "大荒演武堂（周常）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/guide/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 取自官方玩家手册「周常任务」目录（大荒演武堂）。★ 官方未给奖励金额 → rewards 留空。"
+      },
+      {
+        "task_id": "tx3_w_tuimo",
+        "name": "退魔任务（每周刷新 2 次）",
+        "cycle": "weekly",
+        "category": "field",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 2,
+            "confidence": "confirmed",
+            "note": "官方搬砖指南（tx3.163.com/20230112/15441_1062935）原文：「戮力同心必做搬砖任务！每周刷新 2 次」"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://tx3.163.com/20230112/15441_1062935.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认：退魔任务每周刷新 2 次，产出「退魔之证」声望，可在军备/势力商店换材料。★ 声望非通货 → 不参与折汇；金额留空。"
+      }
+    ],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "tx3_cbg_crossserver",
+      "name": "藏宝阁跨服购物全服开放（跨服信息费规则）",
+      "type": "patch",
+      "date": "2019-10-16",
+      "confidence": "confirmed",
+      "source": "https://tx3.163.com/news/2019/10/16/9383_840981.html",
+      "note": "官方公告：跨服交易买方需在商品价基础上另付（交易额×10% + 100 元），最低 200 元、最高 3000 元；系统再按交易金额×5%（上限 1000 元）扣信息费后为卖家实收。"
+    },
+    {
+      "event_id": "tx3_cbg_lottery",
+      "name": "藏宝阁新增 15 分钟抽签期",
+      "type": "patch",
+      "date": "2025-10-14",
+      "confidence": "confirmed",
+      "source": "https://tx3.163.com/m/20251014/31385_1264728.html",
+      "note": "官方公告：商品交易保护期结束后或重新上架后进入 15 分钟抽签期，从所有成功支付玩家中随机抽取一名获得；生效商品类型含天下3（角色、太初翅膀）。"
+    }
+  ],
+  "rules": {
+    "operator": {
+      "developer": "网易",
+      "operator": "网易",
+      "confidence": "confirmed",
+      "source": "https://tx3.163.com/"
+    },
+    "trade": {
+      "confidence": "confirmed",
+      "content": "「藏宝阁」为官方交易平台，支持跨服购物；跨服交易买方另付（交易额×10% + 100 元，最低 200 / 最高 3000），卖方按交易额×5%（上限 1000）扣信息费；角色与太初翅膀交易新增 15 分钟抽签期",
+      "source": "https://tx3.163.com/news/2019/10/16/9383_840981.html",
+      "note": "本工具定位=行情与额度管理，不鼓励任何违规 RMT；交易走官方藏宝阁"
+    }
+  },
+  "task_policy": "partial_preset",
+  "task_policy_note": "只建「官方确认存在的常驻玩法」（日常每日 / 周常每周）：周常名称直接取自官方玩家手册「周常任务」目录（三仙六魔/童趣任务/祈福补天/诗与酒/大荒演武堂），退魔任务次数取自官方搬砖指南。**只有条目、没有数值**：官方不公布统一奖励金额、物价随版本浮动，因此 rewards 一律留空数组、不计任何收益。其余玩法由用户按游戏内面板手工录入。"
+}

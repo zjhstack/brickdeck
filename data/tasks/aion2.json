@@ -1,0 +1,110 @@
+{
+  "game_code": "aion2",
+  "game_name": "永恒之塔2",
+  "version": "国服未上线（仅官宣 + CJ 线下试玩）",
+  "as_of": "2026-09-28",
+  "data_maturity": "none",
+  "summary": "国服仅完成合作官宣（2026-07-30 盛趣 × NC）并在 ChinaJoy 开放首次国内线下试玩；公测日期、任务、通货、交易规则全部未确认。海外已可核实的信息（八大职业、UE5、地图规格、空战）已逐项入库，但**国服口径一概不预置任何任务与产出**。",
+  "cycles": {
+    "daily": [],
+    "weekly": [],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "aion2_cn_announce",
+      "name": "盛趣游戏与 NC 达成战略合作，推动国服上线运营",
+      "type": "announcement",
+      "date": "2026-07-30",
+      "confidence": "confirmed",
+      "source": "https://aion2.sdo.com/",
+      "note": "2026-07-30 于上海举办「翼启」新品发布会正式官宣。★ 这是**合作意向与运营权**的官宣，官方原文不含任何开服日期。"
+    },
+    {
+      "event_id": "aion2_cn_cj_playtest",
+      "name": "ChinaJoy 首次面向国内玩家开放线下试玩",
+      "type": "activity",
+      "date": "2026-07-31",
+      "end": "2026-08-03",
+      "confidence": "confirmed",
+      "source": "https://aion2.sdo.com/",
+      "note": "第 23 届 ChinaJoy，世纪华通展台。★ 线下试玩 ≠ 公测，试玩进度不作数。"
+    },
+    {
+      "event_id": "aion2_cn_obt",
+      "name": "国服公测",
+      "type": "launch",
+      "date": null,
+      "confidence": "unconfirmed",
+      "note": "截至 2026-09-28 官方未公布。★ 网上所有「国服 X 月 X 日开服」的说法均无官方出处，一律不采。"
+    },
+    {
+      "event_id": "aion2_kr_tw_launch",
+      "name": "韩服 / 台服上线",
+      "type": "launch",
+      "date": "2025-11-19",
+      "confidence": "confirmed",
+      "note": "海外版本已运营；国服与海外版数据、活动、收费体系相互独立，海外口径不能当国服基线。"
+    }
+  ],
+  "rules": {
+    "operator": "盛趣游戏",
+    "partner": "NC",
+    "confidence": "confirmed",
+    "cocontent": {
+      "confidence": "confirmed",
+      "note": "2026-07-30 官宣为「共同推动在中国大陆地区上线运营」；初代《永恒之塔》2009 年由盛趣（原盛大游戏）引入中国，双方合作已 17 年。"
+    },
+    "platform": {
+      "confidence": "unconfirmed",
+      "note": "国服公告未点明 PC / 移动端发行平台，不得据海外版外推。"
+    },
+    "payment_model": {
+      "confidence": "unconfirmed",
+      "note": "国服收费模式（时长/道具/会员）未公布。"
+    },
+    "trade_rules": {
+      "confidence": "unconfirmed",
+      "note": "会员制交易权限等规则未公布。国服交易体系与本项目其它游戏的「手续费 %」口径不可混用。"
+    },
+    "overseas_confirmed": {
+      "confidence": "confirmed",
+      "scope": "海外版本（韩服 / 台服 / 全球版）已可核对的产品事实，仅供了解，**不可作为国服数值依据**",
+      "engine": "Unreal Engine 5",
+      "map_scale": "地图面积为初代《永恒之塔》的 36 倍，无缝衔接",
+      "flight": "全区域自由飞行，空中 / 地面 / 水下三维战斗",
+      "classes": [
+        "剑星",
+        "守护星",
+        "杀星",
+        "弓星",
+        "魔道星",
+        "精灵星",
+        "治愈星",
+        "护法星"
+      ],
+      "classes_note": "首发八大经典职业；拳星不在首发阵容，后续版本追加。",
+      "combat": "动作 + 锁定目标混合机制，无自动战斗",
+      "sources": [
+        "https://news.17173.com/content/09252026/084045895.shtml",
+        "https://gl.ali213.net/html/2025-11/1717329.html",
+        "https://baike.baidu.com/item/%E6%B0%B8%E6%81%92%E4%B9%8B%E5%A1%942/63080462"
+      ]
+    },
+    "pc_requirements_reference": {
+      "confidence": "unconfirmed",
+      "note": "🔵 媒体口径（17173，2026-09-25）：最低 GTX1660 + 16GB 内存 + 预留 100GB 存储、建议 SSD。★ 非官方系统需求页面，装机前请自行以官网/Steam 页为准。",
+      "source": "https://news.17173.com/content/09252026/084045895.shtml"
+    },
+    "monetization_risk": {
+      "confidence": "unconfirmed",
+      "note": "🔵 媒体口径（17173，2026-09-25）称「不充钱无法搬砖」。★ 这是**媒体的一次评测判断，不是官方规则**，且针对海外版本。国服收费模式未公布前，本项目**不据此做任何收益预期或投入建议**。",
+      "source": "https://news.17173.com/content/09252026/084045895.shtml"
+    }
+  },
+  "task_policy": "placeholder_only",
+  "task_policy_note": "国服未上线 → 不预置任何任务、不预置任何产出。已核实的是**产品事实**（八大职业 / UE5 / 地图规格 / 空战 / 海外上线状态），不是可排期的日常周常。等官方公布玩法与开服日期后逐项入库；在此之前任何人（包括 AI）填进来的任务清单都只能是推测。"
+}

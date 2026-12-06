@@ -1,0 +1,48 @@
+{
+  "game_code": "ro3",
+  "game_name": "仙境传说3",
+  "version": "国服预约 / 测试阶段（公测档期未官宣）",
+  "as_of": "2026-10-16",
+  "data_maturity": "none",
+  "task_policy": "placeholder_only",
+  "task_policy_note": "2026-10-16 核查：B站官方页（game.bilibili.com/ro3，Gravity × 欢乐互娱研发、bilibili 游戏发行）页面 meta 仍写明「现已开启国服预约」，关键词含「测试招募、重逢首测」——国服处于**预约 / 测试阶段，公测档期未官宣**。官方站没有发布任何日常 / 周常任务清单、重置时间或次数上限。第三方站（ro3.gamewayz.com 之类攻略站、九游、biubiu、996）流传的「每日副本×3 / 高倍挂机 60 分钟 / 活力值 / 嘉奖宝库 / 裂隙危机 / 精灵之塔 / 呆呆的委托 / 公会篝火」彼此连命名都对不齐（同一玩法有的叫「裂隙」有的叫「裂隙危机」），且全部无官方直源——按纪律一条都不采。等官方公布公测期玩法说明后再逐项入库。",
+  "summary": "仙境传说3（RO 全球正统续作）国服由 bilibili 游戏独家代理，2026-08-27 起进行过「重逢测试」（不计费删档限号、仅 PC），公测档期未官宣。官方站是 Nuxt 渲染的单页站点，新闻列表走客户端接口，但已确认的官方公开信息只有预约 / 测试公告与核心体验描述（自由交易、自由摆摊、MVP 挑战、公会攻城）。测试期数据结构随时可能推倒，故本文件为纯占位。",
+  "cycles": {
+    "daily": [],
+    "weekly": [],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "ro3_reunion_test",
+      "name": "重逢测试开启（不计费删档限号，仅 PC 端）",
+      "type": "test",
+      "datetime": "2026-08-27",
+      "confidence": "confirmed",
+      "source": "https://game.bilibili.com/ro3/",
+      "note": "官方招募 2026-07-21 ~ 08-21，测试 2026-08-27 起。测试期数据不代表公测口径，故不据此建任何模板。"
+    }
+  ],
+  "rules": {
+    "official_confirmed_mechanics": {
+      "confidence": "confirmed",
+      "content": "官方明示的只有**机制存在**：经典世界观、俯视视角风格化美术、职业成长、MVP 挑战、自由交易、自由摆摊、公会攻城、PC 原生 + 多端互通。机制存在 ≠ 可以排出日常周常，也 ≠ 算得出收益。"
+    },
+    "no_official_task_data": {
+      "confidence": "confirmed",
+      "content": "国服预约阶段，官方未发布任何任务系统说明：没有每日 / 每周清单、没有重置时点、没有次数上限、没有活力值上限数字。"
+    },
+    "media_naming_inconsistent": {
+      "confidence": "confirmed",
+      "content": "⚠️ 第三方攻略对同名玩法叫法不一致（裂隙 / 裂隙危机、呆呆的委托 / 委托看板），说明来源是转述而非官方拷贝；这类内容一律不采。"
+    },
+    "governance_risk": {
+      "confidence": "unconfirmed",
+      "content": "RO 系列历史上自由交易与脚本工作室相伴生，官方治理态度（外挂 / 脚本打击公告）往往比机制本身更影响实际收益——属经验提醒，非官方事实，不作为数据。"
+    }
+  },
+  "data_note": "本文件是**有据可查的留白**。公测档期官宣且官方公布玩法结构后，再改 task_policy 并逐条补 cycles。"
+}

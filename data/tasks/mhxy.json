@@ -1,0 +1,629 @@
+{
+  "game_code": "mhxy",
+  "game_name": "梦幻西游PC",
+  "version": "当前版本",
+  "as_of": "2026-09-17",
+  "data_maturity": "medium",
+  "summary": "玩法存在性与活跃窗口确定；每轮/每镖具体币值官方无稳定公开值，一律不预置。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "mhxy_d_shimen",
+        "name": "师门",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "task_unlock",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "costs": [
+          {
+            "item": "体力/活力",
+            "confidence": "unconfirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "梦幻币",
+            "min_qty": 80000,
+            "max_qty": 250000,
+            "unit": "梦幻币",
+            "currency_code": "mhbar",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "按每日20轮估算，受角色等级与服务器物价影响极大。已开好位置，请按实际修正"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "重置时点以游戏内任务面板为准；单轮约3-8分钟为玩家估算",
+        "estimate_filled_at": "2026-09-17"
+      },
+      {
+        "task_id": "mhxy_d_dabaotu",
+        "name": "打宝图",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "task_unlock",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [
+          {
+            "item": "体力活力/耐久/飞行符",
+            "confidence": "unconfirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "宝图",
+            "unit": "张",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「打宝图/强盗宝图」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「打宝图/强盗宝图」拆分而来 —— 原模板把 2 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "mhxy_d_qiangdaotu",
+        "name": "强盗宝图",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "task_unlock",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [
+          {
+            "item": "体力活力/耐久/飞行符",
+            "confidence": "unconfirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "宝图",
+            "unit": "张",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「打宝图/强盗宝图」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「打宝图/强盗宝图」拆分而来 —— 原模板把 2 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "mhxy_d_yabiao",
+        "name": "押镖",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "level",
+            "confidence": "unconfirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "costs": [
+          {
+            "item": "体力/耐久/交通",
+            "confidence": "unconfirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "梦幻币",
+            "min_qty": 30000,
+            "max_qty": 120000,
+            "unit": "梦幻币",
+            "currency_code": "mhbar",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "按每日镖次估算，现金/储备模式差异大。已开好位置，请按实际修正"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "现金/储备模式选择影响收益",
+        "estimate_filled_at": "2026-09-17"
+      },
+      {
+        "task_id": "mhxy_d_zhuagui",
+        "name": "抓鬼",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "team",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "costs": [
+          {
+            "item": "点卡时间/蓝药/耐久/飞行",
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "梦幻币",
+            "min_qty": 100000,
+            "max_qty": 200000,
+            "unit": "梦幻币",
+            "currency_code": "mhbar",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "按一轮10次估算，不含环装/花卉等随机道具价值。已开好位置"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "通常组队；双倍/三倍受系统限制",
+        "estimate_filled_at": "2026-09-17"
+      },
+      {
+        "task_id": "mhxy_d_fengyao",
+        "name": "封妖",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "道具/经验",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-09",
+            "note": "掉率未确认，暂不填数值"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "次数与收益衰减机制以游戏内为准；周末有集中窗口",
+        "estimate_filled_at": "2026-09-17"
+      },
+      {
+        "task_id": "mhxy_d_pengren",
+        "name": "烹饪制造",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "skill_level",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [
+          {
+            "item": "活力/原料",
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "可摆摊物品",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「活力制造（烹饪/炼药/临时符）」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「活力制造（烹饪/炼药/临时符）」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "mhxy_d_lianyao",
+        "name": "炼药制造",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "skill_level",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [
+          {
+            "item": "活力/原料",
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "可摆摊物品",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「活力制造（烹饪/炼药/临时符）」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「活力制造（烹饪/炼药/临时符）」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "mhxy_d_linfushi",
+        "name": "临时符制造",
+        "cycle": "daily",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "skill_level",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [
+          {
+            "item": "活力/原料",
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "可摆摊物品",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「活力制造（烹饪/炼药/临时符）」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「活力制造（烹饪/炼药/临时符）」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "mhxy_w_fuben_putong",
+        "name": "普通副本",
+        "cycle": "weekly",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "level",
+            "confidence": "confirmed"
+          },
+          {
+            "type": "team",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [
+          {
+            "item": "点卡时间/耐久/药品/任务物品",
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "副本积分",
+            "unit": "point",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「普通/侠士副本」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「普通/侠士副本」拆分而来 —— 原模板把 2 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "mhxy_w_fuben_xiashi",
+        "name": "侠士副本",
+        "cycle": "weekly",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "level",
+            "confidence": "confirmed"
+          },
+          {
+            "type": "team",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [
+          {
+            "item": "点卡时间/耐久/药品/任务物品",
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "副本积分",
+            "unit": "point",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「普通/侠士副本」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「普通/侠士副本」拆分而来 —— 原模板把 2 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "mhxy_w_shenqi",
+        "name": "神器任务",
+        "cycle": "weekly",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "神器积分",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "point",
+            "confidence": "confirmed",
+            "priceable": false
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "estimate_filled_at": "2026-09-17"
+      },
+      {
+        "task_id": "mhxy_w_bangpai_rw",
+        "name": "帮派任务",
+        "cycle": "weekly",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "guild_member",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "帮贡",
+            "unit": "point",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「帮派任务/厢房/跑商」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「帮派任务/厢房/跑商」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "mhxy_w_xiangfang",
+        "name": "厢房",
+        "cycle": "weekly",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "guild_member",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "帮贡",
+            "unit": "point",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「帮派任务/厢房/跑商」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「帮派任务/厢房/跑商」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "mhxy_w_paoshang",
+        "name": "跑商",
+        "cycle": "weekly",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "guild_member",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "帮贡",
+            "unit": "point",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「帮派任务/厢房/跑商」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「帮派任务/厢房/跑商」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      }
+    ],
+    "monthly": [],
+    "seasonal": []
+  },
+  "events": [
+    {
+      "event_id": "mhxy_active_window",
+      "name": "每日活跃窗口",
+      "type": "recurring",
+      "windows": [
+        "09:00-11:00"
+      ],
+      "confidence": "confirmed",
+      "note": "官方课程表给出窗口；可完成次数未确认",
+      "source": "官方课程表"
+    },
+    {
+      "event_id": "mhxy_weekend",
+      "name": "周末活动",
+      "type": "recurring",
+      "items": [
+        "慈心渡鬼",
+        "天下美食",
+        "维摩诘",
+        "看戏",
+        "降妖伏魔"
+      ],
+      "day": "周六/周日",
+      "confidence": "confirmed",
+      "note": "时段确定，次数上限未确认"
+    },
+    {
+      "event_id": "mhxy_maint",
+      "name": "每周维护",
+      "type": "maintenance",
+      "confidence": "estimate",
+      "note": "建议按每周维护窗口校准，具体以官方停机公告为准"
+    }
+  ],
+  "rules": {
+    "currencies": [
+      {
+        "name": "梦幻币",
+        "tradeable": true,
+        "confidence": "confirmed",
+        "note": "服务器供需形成浮动成交价"
+      },
+      {
+        "name": "储备金",
+        "tradeable": null,
+        "confidence": "confirmed",
+        "note": "通常用于角色养成，不可按1:1自由兑换"
+      },
+      {
+        "name": "三界功绩",
+        "tradeable": false,
+        "confidence": "confirmed",
+        "note": "用于部分任务领取、购买点卡、藏宝阁上架等资格；完整消耗关系未确认"
+      },
+      {
+        "name": "点卡时间",
+        "tradeable": null,
+        "confidence": "confirmed",
+        "note": "畅玩服与时间服不可直接比较"
+      }
+    ],
+    "cash_vs_reserve": {
+      "confidence": "unconfirmed",
+      "note": "同一玩法可能提供现金/储备模式，转换比例随玩法变化，不可预设"
+    }
+  },
+  "data_note": "⚠ 梦幻币/储备金/三界功绩/点卡时间是四本不同的账，不可混算。以下数值为社区估算，已开好位置，请按实际修正。"
+}

@@ -1,0 +1,341 @@
+{
+  "game_code": "dhxy2",
+  "game_name": "大话西游2",
+  "version": "经典版（网易运营，端游）",
+  "as_of": "2026-09-30",
+  "data_maturity": "low",
+  "summary": "网易自研 2D 回合制老牌端游（2002 年至今）。官方线下交易平台为「藏宝阁」（xy2.163.com/cbg），大话币可自由寄售。本文件只建「官方确认存在的常驻玩法」条目，全部 rewards 留空数组，一条收益金额都不预置；次数口径来自官方活动时间页与 2026 年官方减负公告。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "dhxy2_d_wuhuan",
+        "name": "五环任务",
+        "cycle": "daily",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 2,
+            "confidence": "estimate",
+            "note": "官方「活动时间全攻略」页（xy2.163.com/hdrl2013）口径：2 次/天、≥30 级，奖励为金钱/师贡/药品；该页面为历史官方页，2026 年减负公告未单独改动五环次数 → 当前次数请在游戏内任务面板确认"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/hdrl2013/index.html", "https://xy2.163.com/huijia/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认存在的每日产钱玩法（官方口径「性价比最高、赚钱最稳」）。★ 官方只说产出「金钱/师贡/药品」，未给金额 → rewards 留空，界面不显示任何编造收益。"
+      },
+      {
+        "task_id": "dhxy2_d_kezhan",
+        "name": "客栈任务",
+        "cycle": "daily",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 20,
+            "confidence": "estimate",
+            "note": "官方「活动时间全攻略」页口径：20 次/天、≥30 级；2026 年官方新服指引里客栈任务门槛写作 ≥50 级、时间宠 ≥15 级 → 门槛以游戏内为准"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/hdrl2013/index.html", "https://xy2.163.com/news/news/20260205/15205_1285712.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认存在的每日产钱玩法，产出「金钱/师贡/矿石」。★ 官方称其产钱效率高但活力值要求较高。金额留空。"
+      },
+      {
+        "task_id": "dhxy2_d_xiuluo",
+        "name": "修罗任务（每日前 30 次）",
+        "cycle": "daily",
+        "category": "field",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "account",
+            "period": "daily",
+            "max": 30,
+            "confidence": "confirmed",
+            "note": "官方 2026 减负更新（xy2.163.com/news/news/20260226/15205_1288394）原文：日常小鬼/天庭/鬼王/修罗**每日共享任务次数**，每日前 30 次战胜可获正常奖励及 2 点混沌之气 → 上限 30 次/天"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/news/news/20260226/15205_1288394.html", "https://xy2.163.com/hdrl2013/index.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认：日常小鬼/天庭/鬼王/修罗共享每日次数，前 30 次为正常奖励。★ 产出「经验/物品/天机密令/天罡令/香火」，金额留空。"
+      },
+      {
+        "task_id": "dhxy2_d_lifejob",
+        "name": "六大生活职业",
+        "cycle": "daily",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/hdrl2013/index.html", "https://xy2.163.com/huijia/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方口径「游戏中最主要的产钱玩法」，全天可做、≥50 级，产出金钱。★ 无固定次数上限（按活力/产出节奏）→ limits 留空。金额留空。"
+      },
+      {
+        "task_id": "dhxy2_d_yanta",
+        "name": "大雁塔降妖除魔",
+        "cycle": "daily",
+        "category": "dungeon_normal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/hdrl2013/index.html", "https://xy2.163.com/news/news/20260205/15205_1285712.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认存在的每日副本玩法（官方称「每日必做」）。★ 门槛以官方 2026 新服指引为准：≥80 级、时间宠 ≥12 级。★ 产出结构含「除妖奖章/符咒碎片/神兵碎片」，数量与金额一律留空。"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "dhxy2_w_300huan",
+        "name": "江湖历练（300 环）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "confidence": "confirmed",
+            "note": "官方「活动时间全攻略」页口径：一次/周，奖励经验/师贡/高级奖励，供组不上队的单人玩家升级"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/hdrl2013/index.html", "https://xy2.163.com/huijia/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认的每周单人玩法。★ 官方原文提示「任务消耗 300 点活力」→ 属消耗侧，成本由用户自填；金额留空。"
+      },
+      {
+        "task_id": "dhxy2_w_digong",
+        "name": "地宫挑战",
+        "cycle": "weekly",
+        "category": "dungeon_normal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 2,
+            "confidence": "confirmed",
+            "note": "官方「活动时间全攻略」页口径：2 次/周、≥100 级，官方称「物品奖励是大话所有常规活动中最好的」"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/hdrl2013/index.html", "https://xy2.163.com/news/news/20260205/15205_1285712.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认的每周副本。★ 产出结构含「高级物品/召唤兽技能栏」，可 100% 兑换神兵 → 属高价值产出口，但官方未给金额，留空。"
+      },
+      {
+        "task_id": "dhxy2_w_dingxin",
+        "name": "定心除魔",
+        "cycle": "weekly",
+        "category": "dungeon_normal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 2,
+            "confidence": "confirmed",
+            "note": "官方 2026 减负更新原文：「定心玩法每周调整为 2 次」，固定时间投入减少 60% 以上 → 2 次/周"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/news/news/20260226/15205_1288394.html", "https://xy2.163.com/news/news/20260205/15205_1285712.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认：2026 减负后定为每周 2 次；门槛 ≥1 转 120 级、时间宠 ≥10 级。金额留空。"
+      },
+      {
+        "task_id": "dhxy2_w_guzhu",
+        "name": "孤竹城",
+        "cycle": "weekly",
+        "category": "dungeon_normal",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 5,
+            "confidence": "confirmed",
+            "note": "官方 2026 减负更新原文：「孤竹城从『每日必做』改为『一周五次』」，并由每日两次改为每日一次自选模式（普通/困难）"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/news/news/20260226/15205_1288394.html", "https://xy2.163.com/news/news/20260205/15205_1285712.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认：2026 减负后为 5 次/周；门槛 ≥2 转 140 级、时间宠 ≥10 级。金额留空。"
+      },
+      {
+        "task_id": "dhxy2_w_xinxing",
+        "name": "心性修炼（孩子培养）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 5,
+            "confidence": "confirmed",
+            "note": "官方资料片专题原文：「每个孩子进行心性修炼的次数为 5 次/周」「心性数值每周一凌晨 0:00 清空」"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/2015/ndpd/"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认：5 次/周、每周一 0:00 清空心性。★ 该玩法产出「心性」（培养资源），**不是通货** → 不参与折汇。"
+      },
+      {
+        "task_id": "dhxy2_w_danaotiangong",
+        "name": "大闹天宫（周四限时）",
+        "cycle": "weekly",
+        "category": "season",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "confidence": "confirmed",
+            "note": "官方「活动时间全攻略」页口径：周三/周四 20:00-23:00 开放，门槛低（时间宠 12 级），奖励积分物品/经验"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/hdrl2013/index.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认存在的限时周常。★ 开放时段（官方历史页口径 20:00-23:00）按当周官方公告为准；reset_at 不写死。金额留空。"
+      },
+      {
+        "task_id": "dhxy2_w_longzhan",
+        "name": "龙战戈壁（周日限时）",
+        "cycle": "weekly",
+        "category": "season",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "confidence": "confirmed",
+            "note": "官方「活动时间全攻略」页口径：周日 15:00-16:30，门槛 1 转 100 级，奖励经验/灵宝印"
+          }
+        ],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://xy2.163.com/hdrl2013/index.html"],
+        "last_verified": "2026-09-30",
+        "note": "★ 官方确认存在的限时周常（PK 向）。★ 时段以当周官方公告为准。金额留空。"
+      }
+    ],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "dhxy2_2026_jiarfu",
+      "name": "2026 减负更新（修罗每日前 30 次 / 定心每周 2 次 / 孤竹城每周 5 次）",
+      "type": "patch",
+      "date": "2026-02-26",
+      "confidence": "confirmed",
+      "source": "https://xy2.163.com/news/news/20260226/15205_1288394.html",
+      "note": "官方公告确认对日常与周期玩法做「减负增效」调整：合并日常次数、把产出转移至周常。"
+    }
+  ],
+  "rules": {
+    "operator": {
+      "developer": "网易",
+      "operator": "网易",
+      "confidence": "confirmed",
+      "source": "https://xy2.163.com/"
+    },
+    "trade": {
+      "confidence": "confirmed",
+      "content": "「藏宝阁」为官方线下交易平台；召唤兽/装备/道具公示期 48 小时，大话币无公示期（卖家常需 3 天考察期）；角色寄售需 1 转 70 级以上、距上次交易成功 ≥30 天、单账号同时最多寄售 1 个角色",
+      "source": "https://xy2.163.com/cbg/help/gsq.html",
+      "note": "本工具定位=行情与额度管理，不鼓励任何违规 RMT；交易走官方藏宝阁"
+    }
+  },
+  "task_policy": "partial_preset",
+  "task_policy_note": "只建「官方确认存在的常驻玩法」（日常每日 / 周常每周），次数口径来自官方活动时间页与 2026 年官方减负公告。**只有条目、没有数值**：官方从不公布统一奖励金额、且物价随区随版本浮动，因此 rewards 一律留空数组、不计任何收益。其余玩法由用户按游戏内面板手工录入。"
+}

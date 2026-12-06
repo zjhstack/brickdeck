@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-10-31",
+  "source_ledger": "docs/28_搬砖账号角色数_官方规则核实.md",
+  "honesty_note": "【诚实红线·务必先读】官方几乎从不公布『搬砖该开几个账号/几个角色』。本表的 accounts/characters 是【软件起步占位数量】（统一 1 账号 + 1 角色），不是官方建议规模，也不是搬砖攻略数字。它的唯一作用是：让一款还没有任何数据的游戏打开就有可改名的占位格子，用户去『角色名录』改名/增删即可，无需手动新增默认项。官方真正公布的『容量上限/多开政策/交易红线』记录在 basis 与 source_urls 中，但上限≠建议数，绝不拿来冒充预设规模。count_nature 区分『starter_placeholder（起步占位）』与『official_confirmed（官方可确定数量）』。资料不足一律标『待确认』，不硬找、不编造、不凑数。",
+  "init_rule": "默认初始化：对每个当前【账号数=0 且 角色数=0】的游戏，按 accounts/characters 生成对应数量的中性占位账号与占位角色（uuid 固定、INSERT OR IGNORE 幂等）；已有任何账号或角色的游戏一律跳过，绝不覆盖用户输入。整批种子用 seed_manifest 门控只执行一次，用户之后自由删除的占位不会被重启复活。",
+  "games": [
+    {
+      "code": "zsx", "name_cn": "诛仙世界",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方《关于打击脚本工作室的公告》：使用第三方脚本自动游戏并牟利永久封禁、违规所得交易双方一并处罚。角色位上限官方口径互相冲突（完美客服库称每区服至多4个，官方助手社区另有3个说法），均未复核采信为确定值。官方未公布搬砖建议规模。",
+      "source_urls": ["https://zxsj.wanmei.com/launcher/gamebroadob/20241224/254272.shtml"]
+    },
+    {
+      "code": "dnf", "name_cn": "DNF",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方角色位上限最多40个（角色栏扩展券）；官方『逐勇士工具站』明示支持多开/双开同步。上限是容量非建议数，官方未公布搬砖建议规模。",
+      "source_urls": ["https://dnf.qq.com/cp/a20160616char/", "https://dnf.qq.com/cp/a202609newspeed/page.html"]
+    },
+    {
+      "code": "ms", "name_cn": "冒险岛怀旧服",
+      "accounts": 1, "characters": 1, "count_nature": "official_confirmed_account_only", "confirm_status": "confirmed",
+      "basis": "官方『一人一号』硬规则：同一身份证或手机号关联账号中，仅首位登录账号可登录怀旧服，登记后不可更换、被封也不可改登。账号数=每身份1个，是全表唯一可由官方规则确定的数量。角色数：官方新服FAQ初始4个角色位、最多扩充至54个，属容量上限非建议数，故角色数仍为起步占位。",
+      "source_urls": ["https://mxd.web.sdo.com/web7/news/newsContent.html?ID=350555&CategoryID=275", "https://mxd.web.sdo.com/web7/news/newsContent.html?CategoryID=273&id=373039"]
+    },
+    {
+      "code": "aion2", "name_cn": "永恒之塔2",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "国服规则未定，本期仅资讯与核算；本次未取到国服官方账号/多开/角色位明文 URL。网传『每账号4角色位』来自第三方站与韩服直播，非国服官方，不采信。",
+      "source_urls": []
+    },
+    {
+      "code": "poe2", "name_cn": "流放之路2",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方论坛 GGG 官方人员答复：PoE 系列账户默认24个角色位，可付费购买额外角色位。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://www.pathofexile.com/forum/view-thread/3435992"]
+    },
+    {
+      "code": "tli", "name_cn": "火炬之光：无限",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "赛季制 ARPG，交易行与经济系统；第三方多开挂机教程非官方授权。本次未取到官方角色位/多开/账号明文 URL，官方未公布搬砖建议规模。",
+      "source_urls": []
+    },
+    {
+      "code": "mhxy", "name_cn": "梦幻西游PC",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方客服：同账号同服最多6个角色，且这6个角色『无法同时登录』（同账号同服不可双开）。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://xyq.gm.163.com/user_help.html?paper_id=73", "https://xyq.163.com/introduce/fz013.html"]
+    },
+    {
+      "code": "wow", "name_cn": "魔兽世界",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "正式服单服务器角色上限已移除，账号全角色上限70（经典服50）；多账号同时在线本身不违规，但使用输入广播软件可致永久封号。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://us.support.blizzard.com/article/000011685", "https://worldofwarcraft.blizzard.com/en-us/news/23558957/policy-update-for-input-broadcasting-software"]
+    },
+    {
+      "code": "nh", "name_cn": "逆水寒",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方合服规则：账号下超过6个角色即不能再创建新角色。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://n.163.com/news/hefurule.html"]
+    },
+    {
+      "code": "jx3", "name_cn": "剑网3",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方数据互通规则：每个账号同区服基础最多创建3个角色，合服后可保留至多6个但超过3个即不允许再新建。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://jx3.xoyo.com/zt/2010/01/20/bfgz.shtml"]
+    },
+    {
+      "code": "d4", "name_cn": "暗黑破坏神4",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方 Patch Notes（Vessel of Hatred 2.0）：可用角色位由12增至14；资料片预购另+2。赛季与永恒角色共用同一池。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://news.blizzard.com/en-us/diablo4/24140808"]
+    },
+    {
+      "code": "dhxy2", "name_cn": "大话西游2",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方藏宝阁：每个账号一次性最多同时寄售1个游戏角色，需1转70级以上、密保>90天、距上次交易≥30天。属交易红线非规模建议；官方未公布搬砖建议规模。",
+      "source_urls": ["https://xy2.163.com/cbg/help/gz.html"]
+    },
+    {
+      "code": "tx3", "name_cn": "天下3",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方玩家守则：通行证账号下必须没有超过6个角色（合服FAQ账号合计超6即不能新建）。属容量上限非建议数；社区『一机10开/400账号不封』为自媒体口径，不采信。官方未公布搬砖建议规模。",
+      "source_urls": ["https://tx3.163.com/guide/yxjs/wjsz-2.html"]
+    },
+    {
+      "code": "aion2g", "name_cn": "永恒之塔2(Steam全球版)",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方反机器人措施：直接玩家对玩家交易已关闭，Market 为唯一交易枢纽，买入与 Kina↔Quna 交易需有效会员。本次未取到可访问的独立官方角色位/账号 URL。网传『4角色位』为第三方/韩服直播说法，不采信。",
+      "source_urls": []
+    },
+    {
+      "code": "msg", "name_cn": "冒险岛国际服(GMS)",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方商城更新：每世界(world)最多40个角色位（Extra Character Slot Coupon 扩展）。官方支持页：中国大陆不在 GMS 服务区，用 VPN 绕过地区封锁可被永久封禁。属容量上限/地区红线非规模建议；官方未公布搬砖建议规模。",
+      "source_urls": ["https://www.nexon.com/maplestory/news/sale/14095/updated-cash-shop-update-10-26"]
+    },
+    {
+      "code": "mscw", "name_cn": "冒险岛经典世界(CW)",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "2026-10-21 上线，首发仅4职业≠角色位；本次未取到 CW 专属官方账号/多开/角色位明文 URL（Nexon 账号体系 VPN 禁令可参考 msg 行）。官方未公布搬砖建议规模。",
+      "source_urls": []
+    },
+    {
+      "code": "wowf", "name_cn": "魔兽世界:无限",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "国服《违规行为治理公告》：『同时运行多个客户端进行多开操作』列为违规，处3日以上封禁，正式上线沿用该处罚；与 wow 正式服规则相反，切勿外推。官方未公布角色位上限，也未公布搬砖建议规模。",
+      "source_urls": ["https://wow.blizzard.cn/news/20261009/43836_1316154.html"]
+    },
+    {
+      "code": "ro3", "name_cn": "仙境传说3",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方直源（Gravity 与欢乐互娱联合研发、bilibili 独家发行）明示含『自由交易』『自由摆摊』；重逢测试2026-08-27删档限号，公测未官宣，无账号/角色位/收益数据。官方未公布搬砖建议规模。",
+      "source_urls": []
+    },
+    {
+      "code": "lom", "name_cn": "诡秘之主",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方直源（快手自研 UE5 三端 MMO，2026-08-21 公测、贸易战2026-10-09上线）；搬砖/交易信息媒体说法互相矛盾，全部 ai_unverified，官方未公布基准通货与角色位/账号规则。官方未公布搬砖建议规模。",
+      "source_urls": []
+    },
+    {
+      "code": "bdo", "name_cn": "黑色沙漠",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方更新公告：可扩张的最大角色栏位由41格扩至44格（端游口径；网传『3+11扩到14』是手游）。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://bd.qq.com/cp/a20240520act/newsdetail.shtml?newsid=18707923"]
+    },
+    {
+      "code": "la", "name_cn": "命运方舟",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方版本前瞻：角色栏位上限由24名扩展至30名。属容量上限非建议数；官方论坛『起6连号』为玩家攻略帖，不作预设依据。官方未公布搬砖建议规模。",
+      "source_urls": ["https://fz.qq.com/web202302/detail.html?docid=367128022079432207"]
+    },
+    {
+      "code": "cs2", "name_cn": "反恐精英2(CS2)",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "FPS，官方无『角色位』概念；Steam 客服：使用 bots/自动化刷取会遭永久、不可申诉、物品不可转移的游戏封禁，且不支持家庭共享。本占位格子仅作账号/库存单位的通用标记，不代表游戏内角色。官方未公布搬砖建议规模。",
+      "source_urls": ["https://help.steampowered.com/zh-tw/faqs/view/4E54-0B96-D0A4-1557"]
+    },
+    {
+      "code": "wf", "name_cn": "星际战甲(Warframe)",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方 Wiki：战甲槽初始3个（Update 38.0 由2升3）、武器槽11个，可花白金或午夜电波奖励扩展，无硬上限。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://wiki.warframe.com/w/Slots"]
+    },
+    {
+      "code": "yy16", "name_cn": "燕云十六声",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方1.4版本『单账号多角色』优化公告：当前版本每个账号最多能建立6个角色。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://www.yysls.cn/news/official/20250207/37780_1210604.html"]
+    },
+    {
+      "code": "dnd", "name_cn": "Dark and Darker",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "官方 Epic 商店页（IRONMACE 发布）：免费版1个角色，完整版(Legendary Status) 9个角色位。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://store.epicgames.com/ru/p/dark-and-darker-qa-c1e629"]
+    },
+    {
+      "code": "tlbb", "name_cn": "天龙八部2",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "存在端游/手游歧义，需产品确认指向：端游『新天龙八部』官方合服公告=3个/账号/服；手游『天龙八部2:飞龙战天』官方数据互通公告=4个/账号/服。二者均属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://www.tl.changyou.com/xtl/announce/general/20240711/172569.shtml", "https://www.tianlong2m.com/news/view/20221020/95a24b99.html"]
+    },
+    {
+      "code": "eve", "name_cn": "EVE:晨曦",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "网易官方：阿尔法克隆每个账号可以建立三名角色；CCP 官方 EVE 学院『one main and two alts』。同一时间默认只能训练1个角色（MCT 可多训练）。属容量上限非建议数；官方未公布搬砖建议规模。",
+      "source_urls": ["https://play.163.com/article/157891.html", "https://www.eveonline.com/eve-academy/alt-accounts"]
+    },
+    {
+      "code": "df", "name_cn": "三角洲行动",
+      "accounts": 1, "characters": 1, "count_nature": "starter_placeholder", "confirm_status": "待确认",
+      "basis": "撤离射击，官方未公布 MMO 式角色位上限数字；官方《安全公约 v1.1》禁止脚本自动起号/跑刀/扫货/批量注册账号/自动化多开登录，梯度封号，同实名多账号作弊连坐。本占位格子仅作账号/特勤的通用标记。官方未公布搬砖建议规模。",
+      "source_urls": ["https://df.qq.com/cp/a20240531anticheat"]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "game_code": "ms",
+  "game_name": "冒险岛Online 怀旧服",
+  "version": "001.1.6（2026-09-15 维护后）",
+  "as_of": "2026-09-28",
+  "data_maturity": "low",
+  "summary": "2026-08-03 官方开服（盛趣代理 / NEXON 开发）。职业、地图、组队任务、交易规则、一人一号红线均有官方公告可依；但**官方从未发布统一的日/周任务清单，也未公布任何成体系的产出数值**，因此本文件只建「官方确认存在的玩法」条目，全部 rewards 留空数组，一条收益都不预置。",
+  "cycles": {
+    "daily": [],
+    "weekly": [],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [
+      {
+        "task_id": "ms_u_party_ricecake",
+        "name": "组队任务 · 月妙的年糕",
+        "cycle": "unlimited",
+        "category": "party_quest",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          "https://mxdc.web.sdo.com/web1/news/newsContent.html?CategoryID=8469&id=390654",
+          "https://mxd.web.sdo.com/web8/newsContent.html?id=387086"
+        ],
+        "last_verified": "2026-09-28",
+        "note": "★ 官方确认存在于开服版本的两个经典组队任务之一（🚪 与「第一次同行任务」并列，均见盛趣《冒险岛》怀旧服官宣与定档公告原文）。★ 刻意不写 reset_at / limits：官方只说明「上线之初即开放」，**没有说可重复完成次数或刷新时刻**，因此 reset_confidence 保持 unconfirmed，界面不会显示倒计时。★ rewards 留空数组 —— 官方未公布掉落与产出，写任何物品名都等于暗示「会掉这个」。★ cycle=unlimited：组队任务是不限次数的常驻玩法，不是日/周常。"
+      },
+      {
+        "task_id": "ms_u_party_first_journey",
+        "name": "组队任务 · 第一次同行任务",
+        "cycle": "unlimited",
+        "category": "party_quest",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          "https://mxdc.web.sdo.com/web1/news/newsContent.html?CategoryID=8469&id=390654",
+          "https://mxd.web.sdo.com/web8/newsContent.html?id=387086"
+        ],
+        "last_verified": "2026-09-28",
+        "note": "★ 同「月妙的年糕」：官方原文写的是「上线之初就将开放两个经典组队任务 —— ‘月妙的年糕’和‘第一次同行任务’」。★ 等级门槛、单次产出、可完成次数官方均未公布 → prerequisites/limits/costs/rewards 一律留空，宁缺毋编。★ 据官方口径这两个任务是**协作向**玩法（「没有战力碾压，只有走位与协作」），与单人刷怪搬砖是两条独立线。"
+      }
+    ],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "ms_cn_announce",
+      "name": "国服官宣：NEXON 开发 · 盛趣代理运营（首个官方怀旧服）",
+      "type": "announcement",
+      "date": "2026-04-10",
+      "confidence": "confirmed",
+      "source": "https://mxd.web.sdo.com/web8/newsContent.html?id=387086",
+      "note": "官方原文强调「市面上首个《冒险岛》官方怀旧服」，采用长期永续运营模式。"
+    },
+    {
+      "event_id": "ms_cn_launch_date",
+      "name": "怀旧服正式定档 8 月 3 日",
+      "type": "announcement",
+      "date": "2026-07-11",
+      "confidence": "confirmed",
+      "source": "https://mxdc.web.sdo.com/web1/news/newsContent.html?CategoryID=8469&id=390654"
+    },
+    {
+      "event_id": "ms_cn_launch",
+      "name": "怀旧服正式上线",
+      "type": "launch",
+      "date": "2026-08-03",
+      "confidence": "confirmed",
+      "source": "https://mxdc.web.sdo.com/web1/home"
+    }
+  ],
+  "rules": {
+    "operator": {
+      "developer": "NEXON",
+      "operator": "盛趣游戏",
+      "confidence": "confirmed",
+      "source": "https://mxd.web.sdo.com/web8/newsContent.html?id=387086"
+    },
+    "launch_content": {
+      "confidence": "confirmed",
+      "classes": ["战士", "法师", "弓箭手", "飞侠", "海盗"],
+      "level_cap": 100,
+      "second_job_advancement": true,
+      "regions": ["金银岛", "诺特勒斯", "林中之城"],
+      "social": "自由市场个人商店 + 雇佣商店",
+      "party_quests": ["月妙的年糕", "第一次同行任务"],
+      "source": "https://mxdc.web.sdo.com/web1/news/newsContent.html?CategoryID=8469&id=390654",
+      "note": "以上均为盛趣《冒险岛》怀旧服定档公告原文口径：开服首个版本开放五大职业、等级上限 100 级及二转，金银岛/诺特勒斯/林中之城等经典区域与自由市场个人商店、雇佣商店同步上线。"
+    },
+    "maintenance_pattern": {
+      "confidence": "confirmed",
+      "evidence": "9/10(周三)、9/15(周二)、9/16(周三) 均有停机",
+      "warning": "维护日不固定为每周二或周三，必须按公告流驱动，不可硬编码星期",
+      "source": "https://mxdc.web.sdo.com/web1/home"
+    },
+    "trade_fee": {
+      "rate": 0.05,
+      "confidence": "confirmed",
+      "effective": "开服前测试及正式运营",
+      "note": "由 10% 调整至 5%；拍卖场/摆摊/邮寄规则变化需逐版本核验",
+      "source": "https://mxdc.web.sdo.com/web1/news/newsContent.html?CategoryID=8469&id=390295"
+    },
+    "one_account_policy": {
+      "confidence": "confirmed",
+      "content": "一个用户只能有一个账号登录怀旧服；同身份证或手机号关联账号仅首个成功登录者获得权限；该账号被封后不可改登其他账号",
+      "thresholds": [
+        {
+          "type": "实名认证信息",
+          "limit": 3,
+          "desc": "同一实名用于冒险岛游戏的账号多于3个"
+        },
+        {
+          "type": "IP",
+          "limit": 3,
+          "desc": "同一IP登录账号多于3个"
+        },
+        {
+          "type": "物理地址",
+          "limit": 3,
+          "desc": "同一物理地址登录账号多于3个"
+        },
+        {
+          "type": "连号注册",
+          "limit": 6,
+          "desc": "注册6个以上连号关联账号被关注"
+        }
+      ],
+      "warning": "阈值是风险线不是安全线，官方未表述为「3个以内绝对安全」。产品不得提供3开计时器、批量登录器或以阈值为操作上限的功能",
+      "source": "https://mxdc.web.sdo.com/web1/news/newsContent.html?CategoryID=8469&id=391211"
+    },
+    "penalty": {
+      "max_days": 3650,
+      "confidence": "confirmed",
+      "note": "外挂/严重作弊最高3650天；可连带处罚同实名下所有账号，并附加限制交易、减少收益、回收异常所得",
+      "source": "https://mxdc.web.sdo.com/web1/news/newsContent.html?CategoryID=8469&id=391206"
+    },
+    "classes": {
+      "list": [
+        "战士",
+        "法师",
+        "弓箭手",
+        "飞侠",
+        "海盗"
+      ],
+      "level_cap": 100,
+      "note": "开服版本开放五大职业，等级上限100级并同步开放二转",
+      "confidence": "confirmed"
+    }
+  },
+  "task_policy": "partial_preset",
+  "task_policy_note": "只建「官方公告原文点名存在」的两条组队任务（组队任务 · 月妙的年糕 / 第一次同行任务），category=party_quest、cycle=unlimited。**只有条目、没有数值**：等级门槛、可完成次数、刷新时刻、掉落产出官方全未公布，因此 rewards 一律留空数组、不计任何收益。这不是漏填 —— 官方从未发布统一的日/周任务清单，其余玩法全部由用户按游戏内面板手工录入。待官方公布后再逐项补数值。"
+}

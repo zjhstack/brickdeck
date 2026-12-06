@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "BrickDeck 默认权限集 —— 只放行「本地数据读写 + 全局热键监听」。不含任何进程访问、输入注入、网络写权限。windows 显式列出两个宿主窗口：main（主界面）、hud（T-INFRA-04 只读桌面浮窗，它需要 core:event:allow-listen 才能收到 reminder 事件）。",
+  "windows": ["main", "hud"],
+  "permissions": [
+    "core:default",
+    "global-shortcut:allow-register",
+    "global-shortcut:allow-unregister",
+    "global-shortcut:allow-unregister-all",
+    "global-shortcut:allow-is-registered",
+    "dialog:allow-open"
+  ]
+}

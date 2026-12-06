@@ -1,0 +1,80 @@
+{
+  "game_code": "wow",
+  "game_name": "魔兽世界",
+  "version": "国服回归 · 怀旧服/正式服并存（2024 网易暴雪重合作后）",
+  "as_of": "2026-09-28",
+  "data_maturity": "low",
+  "summary": "国服由暴雪与网易联合运营（2024 年重新达成合作，10 年运营合同）。怀旧服与正式服并存，游戏内拍卖行为官方交易渠道，第三方金币 RMT 违反用户协议。本文件只建「官方确认存在的常驻玩法」条目，全部 rewards 留空数组，一条收益都不预置。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "wow_d_worldquest",
+        "name": "世界任务（每日刷新）",
+        "cycle": "daily",
+        "category": "field",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://wow.blizzard.cn/"],
+        "last_verified": "2026-09-28",
+        "note": "★ 官方确认存在的每日玩法：在世界各地刷新世界任务，奖励包含金币与各类材料。★ 具体奖励池随版本/区域变动，官方未提供统一清单 → rewards 留空数组，界面不会显示任何编造收益。★ 拍卖行是官方交易渠道，第三方 RMT 违反 ToS，本工具不鼓励。"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "wow_w_weekly",
+        "name": "周常任务（每周重置）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://wow.blizzard.cn/"],
+        "last_verified": "2026-09-28",
+        "note": "★ 官方确认存在的每周重置玩法（周常任务/世界 boss 等）。★ 刷新时刻与具体奖励官方未统一公布，故 reset_at 留空、rewards 留空，宁缺毋编。★ cycle=weekly：每周重置的常驻内容。"
+      }
+    ],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "wow_cn_return",
+      "name": "国服回归：网易与暴雪重新达成合作（10 年运营合同）",
+      "type": "announcement",
+      "date": "2024-09-25",
+      "confidence": "confirmed",
+      "source": "https://wow.blizzard.cn/",
+      "note": "官方站点确认国服在运营，怀旧服与正式服并存。"
+    }
+  ],
+  "rules": {
+    "operator": {
+      "developer": "Blizzard Entertainment",
+      "operator": "网易",
+      "confidence": "confirmed",
+      "source": "https://wow.blizzard.cn/"
+    },
+    "trade": {
+      "confidence": "confirmed",
+      "content": "游戏内拍卖行为官方交易渠道；第三方金币 RMT 违反用户协议",
+      "note": "本工具定位=行情与额度管理，不鼓励违规 RMT"
+    }
+  },
+  "task_policy": "partial_preset",
+  "task_policy_note": "只建「官方确认存在的常驻玩法」（世界任务每日 / 周常每周），category 分别为 field 与 daily_life。**只有条目、没有数值**：具体奖励池随版本与区域变动、官方未提供统一清单，因此 rewards 一律留空数组、不计任何收益。其余玩法由用户按游戏内面板手工录入。待官方公布后再逐项补数值。"
+}

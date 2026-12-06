@@ -1,0 +1,3297 @@
+{
+  "game_code": "zsx",
+  "game_name": "诛仙世界",
+  "version": "当前赛季（用户实测 2026-09）",
+  "as_of": "2026-09-23",
+  "data_maturity": "medium",
+  "summary": "★本轮(2026-09-23 v4.0.0)：把副本从「一列塞多个」重构为「**副本 × 难度** 一条动作」——5 人小队本 5 个（幻月归心劫/斩恨踏蜚境/护塔破冥幻/雪岭斩三执/梵境西游录）普通与困难各一条；动态困难（灵尊试道心/幽雀烬云巅）独立分栏；10 人困难（灵尊试道心/幽雀烬云巅/幽劫死灵渊）归入团队副本。新增**跨副本共享**的周限配额池「大型银两袋（1万银两）」= 每周 10 个，打满后其余副本不再产出。「5人噩梦副本」按 S4 官方公告归档（不再开放噩梦难度）。残留冲突：梦幻西游普通本刷新周期（每4天 vs 每周二0点）待实测；灵尊试道心/幽雀烬云巅 10人困难的大型银两袋规格官方未标，留空不填。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "zsx_d_5n_huanyue",
+        "name": "幻月归心劫 · 5人普通",
+        "cycle": "daily",
+        "category": "dungeon_normal",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "confirmed",
+            "note": "官方 7/8 更新公告：「【普通】难度将于 7 月 8 日开启，掉落 515/515 品级装备，**奖励无获取次数限制**」——所以本页只是记录『今天打了没』，不设次数上限。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 10000,
+            "max_qty": 10000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "official_weibo",
+            "sample_size": 0,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）；每次通关得 1 个袋 → 10000 银两"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 1,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://m.weibo.cn/status/5318410472784864",
+            "type": "official_weibo",
+            "note": "掉落清单原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_d_5n_zhanhen",
+        "name": "斩恨踏蜚境 · 5人普通",
+        "cycle": "daily",
+        "category": "dungeon_normal",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "confirmed",
+            "note": "官方 7/8 更新公告：「【普通】难度将于 7 月 8 日开启，掉落 515/515 品级装备，**奖励无获取次数限制**」——所以本页只是记录『今天打了没』，不设次数上限。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 10000,
+            "max_qty": 10000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "official_weibo",
+            "sample_size": 0,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）；每次通关得 1 个袋 → 10000 银两"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 1,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://m.weibo.cn/status/5318410472784864",
+            "type": "official_weibo",
+            "note": "掉落清单原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_d_5n_huta",
+        "name": "护塔破冥幻 · 5人普通",
+        "cycle": "daily",
+        "category": "dungeon_normal",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "confirmed",
+            "note": "官方 7/8 更新公告：「【普通】难度将于 7 月 8 日开启，掉落 515/515 品级装备，**奖励无获取次数限制**」——所以本页只是记录『今天打了没』，不设次数上限。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 10000,
+            "max_qty": 10000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "official_weibo",
+            "sample_size": 0,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）；每次通关得 1 个袋 → 10000 银两"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 1,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://m.weibo.cn/status/5318410472784864",
+            "type": "official_weibo",
+            "note": "掉落清单原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_d_5n_xueling",
+        "name": "雪岭斩三执 · 5人普通",
+        "cycle": "daily",
+        "category": "dungeon_normal",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "confirmed",
+            "note": "官方 7/8 更新公告：「【普通】难度将于 7 月 8 日开启，掉落 515/515 品级装备，**奖励无获取次数限制**」——所以本页只是记录『今天打了没』，不设次数上限。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 10000,
+            "max_qty": 10000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "official_weibo",
+            "sample_size": 0,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）；每次通关得 1 个袋 → 10000 银两"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 1,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://m.weibo.cn/status/5318410472784864",
+            "type": "official_weibo",
+            "note": "掉落清单原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_d_5n_fanjing",
+        "name": "梵境西游录 · 5人普通",
+        "cycle": "daily",
+        "category": "dungeon_normal",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "confirmed",
+            "note": "官方 7/8 更新公告：「【普通】难度将于 7 月 8 日开启，掉落 515/515 品级装备，**奖励无获取次数限制**」——所以本页只是记录『今天打了没』，不设次数上限。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 10000,
+            "max_qty": 10000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "official_weibo",
+            "sample_size": 0,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）；每次通关得 1 个袋 → 10000 银两"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 1,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://m.weibo.cn/status/5318410472784864",
+            "type": "official_weibo",
+            "note": "掉落清单原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_d_canwu",
+        "name": "帮派参悟",
+        "cycle": "daily",
+        "category": "guild",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "官网站内攻略原文：「每日完成｢云间参悟｣｢阵法补灵｣获取帮贡」"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "帮贡",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed",
+            "note": "官网站内攻略未给具体数值"
+          },
+          {
+            "item": "银两",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": false,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20250121/254671.shtml",
+            "type": "official_news",
+            "note": "1月22日例行更新公告 · 星历：「星历-全部活动」增加帮派玩法【云间参悟】完成次数显示；「每日完成云间参悟/阵法补灵获取帮贡」为官网站内攻略口径（原链接已失效，攻略内容保留在 limits note）"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_d_buling",
+        "name": "帮派补灵",
+        "cycle": "daily",
+        "category": "guild",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "每日 9 样至少交 6 样（巴哈姆特/看个号一致）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "帮贡",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed"
+          },
+          {
+            "item": "银两",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": false,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20250121/254671.shtml",
+            "type": "official_news",
+            "note": "1月22日例行更新公告 · 星历：「星历-全部活动」增加帮派玩法【阵法补灵】完成次数显示；「每日完成云间参悟/阵法补灵获取帮贡」为官网站内攻略口径（原链接已失效，攻略内容保留在 limits note）"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_d_xingli_richang",
+        "name": "星历日常",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "活跃度",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": false,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20250121/254671.shtml",
+            "type": "official_news",
+            "note": "1月22日例行更新公告 · 星历：活跃度 500/1000/1500/2000 档位领取修炼奖励、修炼奖励每周三8:00重置 —— 星历系统官方口径（v4.89.3 溯源补引，替代已失效的 aid=2936067）"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_d_xiulian",
+        "name": "每日修炼",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "活跃度",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": false,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20250121/254671.shtml",
+            "type": "official_news",
+            "note": "1月22日例行更新公告 · 星历：「每日修炼」改为「每周修炼」，活跃度 500/1000/1500/2000 档位领取，修炼奖励每周三8:00重置（v4.89.3 溯源补引，替代已失效的 aid=2936067）"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_d_xunzhen",
+        "name": "寻珍（挖宝）· 日常",
+        "cycle": "daily",
+        "category": "field",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "可挖次数受「寻珍玉」存量约束（微芒寻珍玉每周限购 50 个，🔵 媒体口径）；官方未公布每日上限 → 留空不填，按你实际挖的次数与所得记。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "天级挖宝材料",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": true,
+            "as_of": "2026-10",
+            "source_type": "community",
+            "sample_size": 0,
+            "note": "★单价口径 = 40 万银两（用户 2026-10-13 确认，可在「物价台账」改）；数量留空 = 等你打卡时填实际获得数。总价 = 单价 × 数量，走既有 earnings 折汇口径。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": false,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          { "url": "https://news.17173.com/content/07102025/172403866.shtml", "type": "media", "note": "挖宝玩法攻略与避坑（🔵 媒体口径）" },
+          { "url": "https://zxsj.17173.com/news/07272025/224216192.shtml", "type": "media", "note": "S2 赛季新增挖宝 · 寻珍玩法详解（🔵 媒体口径）" }
+        ],
+        "last_verified": "2026-10-13"
+      },
+      {
+        "task_id": "zsx_d_diaoyu",
+        "name": "钓鱼 · 进行 3 次（日常）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三『浮生闲趣』」截图（2026-10-14 重读原图确认）：行首图标是**绿色菱形（日）**而非紫圈「周」—— 这是一条**日常**节点，不是周常。奖励标签「生产财货」，活跃度 **20**，且**只有活跃度、没有元气值**（同屏其它节点都是「活跃度 + 元气值」两个数）。max=1 指这条节点每天只能领一次；「进行 3 次」是它的**完成条件**（截图进度 0/3）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "生产财货",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「生产财货」（截图原文，泛称）。具体产出物与数量未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。v4.73.1 时因「截图只给单一数值 20，分不清活跃度还是元气值」而未建 —— 本轮重读原图解决：行首是「日」图标（日常），20 是活跃度、无元气值。"
+      },
+      {
+        "task_id": "zsx_d_caizhai",
+        "name": "采摘 · 进行 3 次（日常）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三『浮生闲趣』」截图（2026-10-14 重读原图确认）：行首图标是**绿色菱形（日）**而非紫圈「周」—— 这是一条**日常**节点，不是周常。奖励标签「生产财货」，活跃度 **20**，且**只有活跃度、没有元气值**（同屏其它节点都是「活跃度 + 元气值」两个数）。max=1 指这条节点每天只能领一次；「进行 3 次」是它的**完成条件**（截图进度 0/3）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "生产财货",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「生产财货」（截图原文，泛称）。具体产出物与数量未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。v4.73.1 时因「截图只给单一数值 20，分不清活跃度还是元气值」而未建 —— 本轮重读原图解决：行首是「日」图标（日常），20 是活跃度、无元气值。"
+      },
+      {
+        "task_id": "zsx_d_caikuang",
+        "name": "采矿 · 进行 3 次（日常）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三『浮生闲趣』」截图（2026-10-14 重读原图确认）：行首图标是**绿色菱形（日）**而非紫圈「周」—— 这是一条**日常**节点，不是周常。奖励标签「生产财货」，活跃度 **20**，且**只有活跃度、没有元气值**（同屏其它节点都是「活跃度 + 元气值」两个数）。max=1 指这条节点每天只能领一次；「进行 3 次」是它的**完成条件**（截图进度 0/3）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "生产财货",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「生产财货」（截图原文，泛称）。具体产出物与数量未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。v4.73.1 时因「截图只给单一数值 20，分不清活跃度还是元气值」而未建 —— 本轮重读原图解决：行首是「日」图标（日常），20 是活跃度、无元气值。"
+      },
+      {
+        "task_id": "zsx_d_duanzao",
+        "name": "锻造 · 进行 3 次（日常）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三『浮生闲趣』」截图（2026-10-14 重读原图确认）：行首图标是**绿色菱形（日）**而非紫圈「周」—— 这是一条**日常**节点，不是周常。奖励标签「生产财货」，活跃度 **20**，且**只有活跃度、没有元气值**（同屏其它节点都是「活跃度 + 元气值」两个数）。max=1 指这条节点每天只能领一次；「进行 3 次」是它的**完成条件**（截图进度 0/3）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "生产财货",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「生产财货」（截图原文，泛称）。具体产出物与数量未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。v4.73.1 时因「截图只给单一数值 20，分不清活跃度还是元气值」而未建 —— 本轮重读原图解决：行首是「日」图标（日常），20 是活跃度、无元气值。"
+      },
+      {
+        "task_id": "zsx_d_fengren",
+        "name": "缝纫 · 进行 3 次（日常）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三『浮生闲趣』」截图（2026-10-14 重读原图确认）：行首图标是**绿色菱形（日）**而非紫圈「周」—— 这是一条**日常**节点，不是周常。奖励标签「生产财货」，活跃度 **20**，且**只有活跃度、没有元气值**（同屏其它节点都是「活跃度 + 元气值」两个数）。max=1 指这条节点每天只能领一次；「进行 3 次」是它的**完成条件**（截图进度 0/3）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "生产财货",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「生产财货」（截图原文，泛称）。具体产出物与数量未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。v4.73.1 时因「截图只给单一数值 20，分不清活跃度还是元气值」而未建 —— 本轮重读原图解决：行首是「日」图标（日常），20 是活跃度、无元气值。"
+      },
+      {
+        "task_id": "zsx_d_lianyao",
+        "name": "炼药 · 进行 3 次（日常）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三『浮生闲趣』」截图（2026-10-14 重读原图确认）：行首图标是**绿色菱形（日）**而非紫圈「周」—— 这是一条**日常**节点，不是周常。奖励标签「生产财货」，活跃度 **20**，且**只有活跃度、没有元气值**（同屏其它节点都是「活跃度 + 元气值」两个数）。max=1 指这条节点每天只能领一次；「进行 3 次」是它的**完成条件**（截图进度 0/3）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "生产财货",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「生产财货」（截图原文，泛称）。具体产出物与数量未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。v4.73.1 时因「截图只给单一数值 20，分不清活跃度还是元气值」而未建 —— 本轮重读原图解决：行首是「日」图标（日常），20 是活跃度、无元气值。"
+      },
+      {
+        "task_id": "zsx_d_diaoke",
+        "name": "雕刻 · 进行 3 次（日常）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三『浮生闲趣』」截图（2026-10-14 重读原图确认）：行首图标是**绿色菱形（日）**而非紫圈「周」—— 这是一条**日常**节点，不是周常。奖励标签「生产财货」，活跃度 **20**，且**只有活跃度、没有元气值**（同屏其它节点都是「活跃度 + 元气值」两个数）。max=1 指这条节点每天只能领一次；「进行 3 次」是它的**完成条件**（截图进度 0/3）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "生产财货",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「生产财货」（截图原文，泛称）。具体产出物与数量未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。v4.73.1 时因「截图只给单一数值 20，分不清活跃度还是元气值」而未建 —— 本轮重读原图解决：行首是「日」图标（日常），20 是活跃度、无元气值。"
+      },
+      {
+        "task_id": "zsx_d_pengren",
+        "name": "烹饪 · 进行 3 次（日常）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三『浮生闲趣』」截图（2026-10-14 重读原图确认）：行首图标是**绿色菱形（日）**而非紫圈「周」—— 这是一条**日常**节点，不是周常。奖励标签「生产财货」，活跃度 **20**，且**只有活跃度、没有元气值**（同屏其它节点都是「活跃度 + 元气值」两个数）。max=1 指这条节点每天只能领一次；「进行 3 次」是它的**完成条件**（截图进度 0/3）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "生产财货",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「生产财货」（截图原文，泛称）。具体产出物与数量未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。v4.73.1 时因「截图只给单一数值 20，分不清活跃度还是元气值」而未建 —— 本轮重读原图解决：行首是「日」图标（日常），20 是活跃度、无元气值。"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "zsx_w_5r_huanyue",
+        "name": "幻月归心劫 · 5人困难",
+        "cycle": "weekly",
+        "category": "dungeon_hard5",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方 7/8 更新公告：「【困难】难度将于 7 月 15 日开启，掉落 515/530 品级装备，**奖励为周获取限次**」——具体几次官方未公布，故留空不填。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 20000,
+            "max_qty": 20000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "user_report",
+            "sample_size": 0,
+            "note": "用户提供的难度档规则：困难本每次 2 个大型银两袋 → 2 × 10000 = 20000 银两；官方 7/8 微博确认单袋值 10000 银两与周池上限 10 个"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 2,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5318410472784864.html",
+            "type": "official_weibo",
+            "note": "掉落清单转载原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_5r_zhanhen",
+        "name": "斩恨踏蜚境 · 5人困难",
+        "cycle": "weekly",
+        "category": "dungeon_hard5",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方 7/8 更新公告：「【困难】难度将于 7 月 15 日开启，掉落 515/530 品级装备，**奖励为周获取限次**」——具体几次官方未公布，故留空不填。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 20000,
+            "max_qty": 20000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "user_report",
+            "sample_size": 0,
+            "note": "用户提供的难度档规则：困难本每次 2 个大型银两袋 → 2 × 10000 = 20000 银两；官方 7/8 微博确认单袋值 10000 银两与周池上限 10 个"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 2,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5318410472784864.html",
+            "type": "official_weibo",
+            "note": "掉落清单转载原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_5r_huta",
+        "name": "护塔破冥幻 · 5人困难",
+        "cycle": "weekly",
+        "category": "dungeon_hard5",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方 7/8 更新公告：「【困难】难度将于 7 月 15 日开启，掉落 515/530 品级装备，**奖励为周获取限次**」——具体几次官方未公布，故留空不填。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 20000,
+            "max_qty": 20000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "user_report",
+            "sample_size": 0,
+            "note": "用户提供的难度档规则：困难本每次 2 个大型银两袋 → 2 × 10000 = 20000 银两；官方 7/8 微博确认单袋值 10000 银两与周池上限 10 个"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 2,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5318410472784864.html",
+            "type": "official_weibo",
+            "note": "掉落清单转载原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_5r_xueling",
+        "name": "雪岭斩三执 · 5人困难",
+        "cycle": "weekly",
+        "category": "dungeon_hard5",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方 7/8 更新公告：「【困难】难度将于 7 月 15 日开启，掉落 515/530 品级装备，**奖励为周获取限次**」——具体几次官方未公布，故留空不填。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 20000,
+            "max_qty": 20000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "user_report",
+            "sample_size": 0,
+            "note": "用户提供的难度档规则：困难本每次 2 个大型银两袋 → 2 × 10000 = 20000 银两；官方 7/8 微博确认单袋值 10000 银两与周池上限 10 个"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 2,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5318410472784864.html",
+            "type": "official_weibo",
+            "note": "掉落清单转载原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_5r_fanjing",
+        "name": "梵境西游录 · 5人困难",
+        "cycle": "weekly",
+        "category": "dungeon_hard5",
+        "dungeon_kind": "5人小队",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方 7/8 更新公告：「【困难】难度将于 7 月 15 日开启，掉落 515/530 品级装备，**奖励为周获取限次**」——具体几次官方未公布，故留空不填。"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "max": null,
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 20000,
+            "max_qty": 20000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "user_report",
+            "sample_size": 0,
+            "note": "用户提供的难度档规则：困难本每次 2 个大型银两袋 → 2 × 10000 = 20000 银两；官方 7/8 微博确认单袋值 10000 银两与周池上限 10 个"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 2,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 更新公告"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5318410472784864.html",
+            "type": "official_weibo",
+            "note": "掉落清单转载原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_dt_lingzun",
+        "name": "灵尊试道心 · 动态困难",
+        "cycle": "weekly",
+        "category": "dungeon_dynamic",
+        "dungeon_kind": "小型团队（10人）",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方微博：「【灵尊试道心】动态困难难度**周限副本**」——次数未公布，留空"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "max": null,
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 20000,
+            "max_qty": 20000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "official_weibo",
+            "sample_size": 0,
+            "note": "官方公众号（17173 全文转载）：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」；动态困难每次 2 个袋（用户提供的难度档规则）→ 20000 银两"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 2,
+        "sources": [
+          {
+            "url": "https://news.17173.com/content/07172026/192635124.shtml",
+            "type": "official_wechat_repost",
+            "note": "7/22 动态困难开启，掉落清单"
+          },
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 公告：动态困难 7/22 开启"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_dt_youque",
+        "name": "幽雀烬云巅 · 动态困难",
+        "cycle": "weekly",
+        "category": "dungeon_dynamic",
+        "dungeon_kind": "小型团队（10人）",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方公告：【动态困难】难度 8/19 开启；次数未公布，留空"
+          },
+          {
+            "scope": "account",
+            "period": "weekly",
+            "unit": "大型银两袋",
+            "max": null,
+            "confidence": "confirmed",
+            "quota_pool": "zsx_silver_bag_1w",
+            "note": "官方微博（7/8）原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」——『每周 10 次』是**所有产出 1 万银两袋的副本合计**的池上限，不是本副本单独的上限（见 quota_pools.zsx_silver_bag_1w）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 20000,
+            "max_qty": 20000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "official_news",
+            "sample_size": 0,
+            "note": "官方未给本副本动态困难的袋数；按『动态困难每次 2 个袋』的难度档规则估算"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "quota_pool": "zsx_silver_bag_1w",
+        "quota_units_per_run": 2,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 公告：幽雀烬云巅 动态困难 8/19 开启"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_raid_lingzun10",
+        "name": "灵尊试道心 · 10人困难",
+        "cycle": "weekly",
+        "category": "dungeon_raid",
+        "dungeon_kind": "小型团队（10人）",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方微博：「10人困难难度周限副本」——次数未公布，留空"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "大型银两袋",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed",
+            "note": "官方掉落在列，但**未标单袋规格（1万/2万）也未标每周次数** → 留空待核实，不参与配额折算"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          {
+            "url": "http://www.sina.cn/news/detail/5326031146980955.html",
+            "type": "official_weibo",
+            "note": "7/30 10人困难开启，掉落清单"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_raid_youque10",
+        "name": "幽雀烬云巅 · 10人困难",
+        "cycle": "weekly",
+        "category": "dungeon_raid",
+        "dungeon_kind": "小型团队（10人）",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方微博：「10人困难难度**周限副本**」，8/26 18:00 开启——次数未公布，留空"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "大型银两袋",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed",
+            "note": "官方掉落在列，但未标单袋规格与周次数 → 留空待核实"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          {
+            "url": "http://www.sina.cn/news/detail/5334394654954233.html",
+            "type": "official_weibo",
+            "note": "8/26 10人困难开启，掉落清单"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_raid_youjie",
+        "name": "幽劫死灵渊 · 10人困难",
+        "cycle": "weekly",
+        "category": "dungeon_raid",
+        "dungeon_kind": "团队副本（10人）",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed",
+            "note": "官方微博：「除了 10 人团队副本【幽劫死灵渊】为周限副本外，其余小队副本均无次数限制」"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "装备",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed"
+          },
+          {
+            "item": "竞拍银两",
+            "min_qty": null,
+            "max_qty": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          {
+            "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+            "type": "official_news",
+            "note": "7/8 公告：10人困难团本掉落提升"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5318410472784864.html",
+            "type": "official_weibo",
+            "note": "周限说明原文"
+          }
+        ],
+        "last_verified": "2026-09-23"
+      },
+      {
+        "task_id": "zsx_w_huoyue",
+        "name": "星历活跃度 2000 点",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 2000,
+            "confidence": "confirmed",
+            "unit": "活跃度点"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": 60000,
+            "max_qty": 60000,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "media_report",
+            "sample_size": 0,
+            "note": "★核实结果：S2赛季(2025-07)改版后 2000 活跃 = 6万银两。旧版(2025-01)为 10.5万，已砍约一半"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "sources": [
+          "https://zxsj.17173.com/news/07282025/104718047.shtml",
+          "https://news.17173.com/content/08252025/105412029.shtml",
+          "https://zxsj.17173.com/news/01222025/111135136.shtml"
+        ],
+        "last_verified": "2026-09-17",
+        "note": "⚠ 版本差异：2025-01 为 10.5万；2025-07 S2 改版后为 6万。当前按 6万 填，请按游戏内实际核实"
+      },
+      {
+        "task_id": "zsx_w_fengyun",
+        "name": "风云事件",
+        "cycle": "weekly",
+        "category": "field",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 10,
+            "confidence": "confirmed",
+            "unit": "次",
+            "note": "★官方维护公告(2026-09-23)：风云事件每周 10 次"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "成长材料/装备/银两袋",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「风云/邪枭/世界首领」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [
+          "https://news.17173.com/content/09222026/222154018.shtml"
+        ],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「风云/邪枭/世界首领」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。 刷新地点：青云山麓 / 流波 / 蛮荒 / 琅嬛（到达对应地图才会看到）。"
+      },
+      {
+        "task_id": "zsx_w_xiexiao",
+        "name": "邪枭",
+        "cycle": "weekly",
+        "category": "field",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 3,
+            "confidence": "confirmed",
+            "unit": "次",
+            "note": "★官方维护公告(2026-09-23)：邪枭事件每周 3 次"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "成长材料/装备/银两袋",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「风云/邪枭/世界首领」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [
+          "https://news.17173.com/content/09222026/222154018.shtml"
+        ],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「风云/邪枭/世界首领」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。 右上角地图下方会提示事件位置；社区常称「邪枭任务」。"
+      },
+      {
+        "task_id": "zsx_w_shijie",
+        "name": "世界首领",
+        "cycle": "weekly",
+        "category": "field",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "confidence": "confirmed",
+            "unit": "次",
+            "note": "★官方维护公告(2026-09-23)：世界首领每周 1 次（每周仅能领一次奖励）"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "成长材料/装备/银两袋",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「风云/邪枭/世界首领」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [
+          "https://news.17173.com/content/09222026/222154018.shtml"
+        ],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「风云/邪枭/世界首领」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。 官方公告称「世界首领」，社区称「世界boss」。"
+      },
+      {
+        "task_id": "zsx_w_beihuang",
+        "name": "北荒战云",
+        "cycle": "weekly",
+        "category": "field",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 4,
+            "unit": "次",
+            "confidence": "estimate",
+            "note": "★官网站内攻略两处一致：「同步完成北荒战云-一周 4 次-地点：蛮荒左上方，白嫖灵珠袋」「北荒日常技巧：夺旗+清小怪效率最高，每周 4 次完成后获得灵珠袋」。次数来自玩家投稿而非维护公告，故标 estimate"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "灵珠袋",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "estimate",
+            "note": "每周 4 次完成后获得灵珠袋；袋内产出未核实，故数量与单价留空",
+            "as_of": "2026-09",
+            "source_type": "media_report",
+            "sample_size": 0
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "sources": [
+        ],
+        "last_verified": "2026-09-23",
+        "note": "新增：与邪枭任务**同步完成**的周常，一周 4 次，地点在蛮荒左上方。它和邪枭次数不同（4 vs 3），二者不能合成一条。产出数量未核实 → 留空。"
+      },
+      {
+        "task_id": "zsx_w_bangpai_boss",
+        "name": "帮派首领（灵台妖劫）",
+        "cycle": "weekly",
+        "category": "guild",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "estimate",
+            "note": "★多来源一致：「灵台妖劫…类似帮会首领挑战玩法，**每周一次**，时间帮主定」。30 分钟内打过越多只首领奖励越丰厚，普通模式共 5 只。打完**务必手动开宝箱**（忘记开只会在邮件里，仍可领）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "紫色装备/天柱石/星魄精华",
+            "unit": "item",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "17173 与看个号给出的三测掉落互不一致（品级/数量不同），判为过期，一律留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "sources": [
+          "https://news.17173.com/content/11052024/113924012.shtml",
+          "https://www.kangehao.com/news/205230.html"
+        ],
+        "last_verified": "2026-09-23",
+        "note": "新增：帮派周常首领战（官方玩法名「灵台妖劫」），每周 1 次、由帮主开启，传送阵在帮派领地·沐灵台（即云间参悟处）。产出数值各来源冲突且为三测数据 → 留空。"
+      },
+      {
+        "task_id": "zsx_w_diaoyu",
+        "name": "帮派钓鱼（涵虚垂纶）",
+        "cycle": "weekly",
+        "category": "guild",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "guild_member",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "estimate",
+            "note": "★多来源一致：「涵虚垂纶…每周一次，时长 30 分钟，由帮主开启」。在帮派领地涵虚池钓到名称以「涵虚」开头的鱼即算完成（1/1 即可），必须使用仙池鱼饵，否则钓不到活动鱼种。排行榜无额外奖励。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "帮贡",
+            "unit": "point",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「帮派参悟/补灵/钓鱼」拆分继承；数量/单价未单独核实，故留空"
+          },
+          {
+            "item": "银两",
+            "unit": "silver",
+            "currency_code": "silver",
+            "priceable": true,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「帮派参悟/补灵/钓鱼」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "sources": [
+          "https://m.gamer.com.tw/forum/C.php?bsn=29299&snA=642",
+          "https://www.kangehao.com/news/205230.html"
+        ],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「帮派参悟/补灵/钓鱼」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。 原名只写「帮派钓鱼」，官方玩法名为「涵虚垂纶」，已补进名字；活动限时 30 分钟、由帮主开启，钓到 1 条涵虚鱼即可，不必多钓（浪费元气）。"
+      },
+      {
+        "task_id": "zsx_w_5nightmare",
+        "name": "5人噩梦副本（S4 已不开放，保留显示）",
+        "cycle": "weekly",
+        "category": "dungeon_legacy",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "gear_score",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [],
+        "costs": [
+          {
+            "item": "修理/药水/耐久",
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "装备",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "confidence": "confirmed",
+            "priceable": false
+          },
+          {
+            "item": "成长材料",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "confidence": "confirmed",
+            "priceable": true
+          }
+        ],
+        "duration_estimate_min": 30,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-17",
+        "note": "单本约15-45分钟为估算"
+      },
+      {
+        "task_id": "zsx_w_baihua",
+        "name": "百花劫煞 · 周常",
+        "cycle": "weekly",
+        "category": "field",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★用户实测（2026-10-13）：百花劫煞**每周只有一次有效奖励，重复打不给奖励**。官方公告原文亦只承诺「**每周首次通关**可获取高级宝箱」，未承诺后续次数有产出。⚠️ 17173 攻略「每周打 3 次」的说法与实测不符 → 按每周 1 次建模，不按 3 次（按 3 次会让收益虚高 3 倍）。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "净垢花尘",
+            "min_qty": 500,
+            "max_qty": 500,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "estimate",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "media",
+            "sample_size": 0,
+            "note": "官方《每周必做》口径：每周上限最多可获取 500 个。⚠️「500」转引自媒体对官方原文的转述，未见官方原文逐字确认；且每周仅首通有产出 → 标 estimate，待游戏内核实"
+          },
+          {
+            "item": "仙辉灵珠袋",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-10",
+            "source_type": "official",
+            "sample_size": 0,
+            "note": "官方公告在福袋产出清单中标注「可交易」→ 单价可折钱；数量随机 → 留空，按你实际开出的数记"
+          },
+          {
+            "item": "青脉灵蕴",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-10",
+            "source_type": "official",
+            "sample_size": 0,
+            "note": "官方公告标注「可交易」→ 单价可折钱；数量随机 → 留空"
+          },
+          {
+            "item": "月魄残痕",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-10",
+            "source_type": "official",
+            "sample_size": 0,
+            "note": "官方公告标注「可交易」→ 单价可折钱；⚠️ 媒体曾提约 40 万，波动大、无第二来源 → 单价待确认"
+          },
+          {
+            "item": "归藏碎玉",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-10",
+            "source_type": "official",
+            "sample_size": 0,
+            "note": "官方公告标注「可交易」→ 单价可折钱；数量随机 → 留空"
+          },
+          {
+            "item": "方舆灵屑",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-10",
+            "source_type": "official",
+            "sample_size": 0,
+            "note": "官方公告标注「可交易」→ 单价可折钱；数量随机 → 留空"
+          },
+          {
+            "item": "稀世竞技腕饰升级道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "confirmed",
+            "priceable": true,
+            "as_of": "2026-10",
+            "source_type": "official",
+            "sample_size": 0,
+            "note": "官方公告标注「可交易」→ 单价可折钱；数量随机 → 留空"
+          }
+        ],
+        "duration_estimate_min": 35,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          { "url": "https://douliu.wanmei.com/article-detail.html?aid=3292848", "type": "official", "note": "《3月18日例行维护公告》· 百花劫煞玩法与奖励" }
+        ],
+        "last_verified": "2026-10-13",
+        "note": "单局约 33–40 分钟为官方口径的区间估算，取中值 35；每周仅首通有奖励"
+      },
+      {
+        "task_id": "zsx_w_fengxing",
+        "name": "烽行险道 · 阵营押镖",
+        "cycle": "weekly",
+        "category": "field",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          { "type": "level", "value": 70, "confidence": "confirmed", "note": "官方 S4 公告：70 级解锁" },
+          { "type": "faction", "confidence": "confirmed", "note": "需加入天衡 / 逍遥阵营（官方 S4 公告口径）" }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 10,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★官方 S4 公告 + 星历界面实测（2026-10-14 截图）：每周 10 次押镖，**前 3 次有额外奖励**。每日 16:00–22:00 开放（7/29 起改为周三至周六）；三种货物（高 / 中 / 低级）。★用户实测（2026-10-15）：前 3 次有银两奖励、后 7 次没有额外奖励 → 实际每角色只打前 3 次。⚠️ 前 3 次之后开箱价值低于时间成本（v4.73.0 分析：见 DEVLOG）→ 打卡时「本次次数」按实际打的数量记，产出按这几回的合计填。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "unconfirmed",
+            "priceable": true,
+            "as_of": "2026-10",
+            "source_type": "official",
+            "sample_size": 0,
+            "note": "★2026-10-15 用户实测（游戏内道具原图 6 张）奖励结构落库：① 银两袋·百 = 100 银两（绑定、不可售店，烽行险道产出）；② 烽行货物限定礼包 = 8×银两袋·百 + 1×千锤符（绑定），即 800 银两 + 千锤符，周获取限制 72；③ 烽行高级货物奖励礼包 = 20×耀辰星核 + 20×昊天神晶，较低概率玄曜宝匣、极低概率鸿蒙神藏；④ 烽行福利礼包 = 随机（云赏点 10 点 / 云赏点碎片 / 云赏点中袋 / 清辉寻珍玉 ×1~2 / 月魄残痕 / 归墟碎玉 / 方夷灵贝），**周获取限制 3 = 「前 3 次额外奖励」的实体**（来源：暮野封妖 + 烽行险道）；⑤ 鸿蒙神藏 / 玄曜宝匣为随机宝箱（开出物品与数量随机），2026-10-15 交易行参考价分别约 52000 / 4200 银两（用户口述，随行情波动）。单次奖励数量随货物等级与开箱随机性浮动 → 数量仍留空，按实际开出在完成弹窗「＋ 添加产出」补录，不编数值"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [
+          { "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml", "type": "official", "note": "7/8 S4【碧落凡心】更新公告 · 烽行险道玩法" }
+        ],
+        "last_verified": "2026-10-15",
+        "note": "v4.73.0 补建。此前 zsx 周常里**没有**这条模板 —— 用户在游戏内每周有 10 次押镖目标，软件里却连一列都没有（「每周 10 次打卡栏消失」的根因）。另修掉显示层谎言：矩阵单元格此前对「周限 N 次」任务写死显示 1/N，本次加 runs 计数后按实际次数显示 N/10。v4.73.4：奖励结构第一次实测落库（2026-10-15 原图 6 张：银两袋·百 / 烽行货物限定礼包 / 烽行高级货物奖励礼包 / 烽行福利礼包 / 鸿蒙神藏 / 玄曜宝匣）。"
+      },
+      {
+        "task_id": "zsx_w_bangpai_league",
+        "name": "帮派联赛 · 周常",
+        "cycle": "weekly",
+        "category": "guild",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「璇玑修炼」列表截图（2026-10-14）：参与 1 次帮派联赛，周，活跃度 300 / 元气值 450，奖励标签「帮贡」。清单里**单条活跃度最高**的周常（300），缺失会直接影响「星历活跃度 2000 点」的进度追踪。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "帮贡",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "score",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「帮贡」，数量未公布 → 留空；帮贡非交易品（priceable=false），不参与折钱。按实际获得填入后系统沉淀为你的实测样本。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.1 补建。与烽行险道同一类根因：星历截图里明确有这条周常，zsx.json 里却没有 → 打卡矩阵连这一列都没有。活跃度 300 是清单里单条最高的周常。"
+      },
+      {
+        "task_id": "zsx_w_tianxu",
+        "name": "天墟秘境 · 通关任意 1 次（周常）",
+        "cycle": "weekly",
+        "category": "dungeon_weekly",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨一」截图（2026-10-14）：通关任意天墟秘境 1 次，周，活跃度 150 / 元气值 230，奖励标签「银两、副本装备」。⚠️ 天墟秘境是大秘境模式（摘星楼要务「斩恨踏蜚境【天墟秘境】」），与五个 5 人普通本是**不同入口**，不合并。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "银两",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "silver",
+            "currency_code": "silver",
+            "confidence": "unconfirmed",
+            "priceable": true,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签含银两，单次数量未公布 → 留空，按实际开出填。"
+          },
+          {
+            "item": "装备",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签含「副本装备」，泛称不可定价（priceable=false）；具体装备名与数量未核实 → 留空。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.1 补建。星轨一周常「通关任意天墟秘境 1 次」此前未入库。大秘境与 5 人普通本入口不同，单独成列。"
+      },
+      {
+        "task_id": "zsx_w_boguan_solo",
+        "name": "博观洞天 · 单人模式（周常）",
+        "cycle": "weekly",
+        "category": "dungeon_weekly",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨一」截图（2026-10-14）：通关 1 次博观洞天（单人模式），周，活跃度 100 / 元气值 150，奖励标签「炼器道具、副本装备」。与双人模式是**两条独立任务**（截图里分列两行），不能合成一条。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（泛称），具体道具名与数量未核实 → 留空；泛称不可定价。"
+          },
+          {
+            "item": "装备",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签含「副本装备」，泛称不可定价 → 留空。具体装备待游戏内确认后回填。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.1 补建。星轨一列出「博观洞天 单人 / 双人」两条独立周常，此前均未入库。"
+      },
+      {
+        "task_id": "zsx_w_boguan_duo",
+        "name": "博观洞天 · 双人模式（周常）",
+        "cycle": "weekly",
+        "category": "dungeon_weekly",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨一」截图（2026-10-14）：通关 1 次博观洞天（双人模式），周，活跃度 100 / 元气值 150，奖励标签「炼器道具、副本装备」。与单人模式分列两行，各自独立计次。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（泛称），具体道具名与数量未核实 → 留空。"
+          },
+          {
+            "item": "装备",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签含「副本装备」，泛称不可定价 → 留空。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.1 补建。双人模式与单人模式是两条独立周常，分开成列（合成一条会漏记一半）。"
+      },
+      {
+        "task_id": "zsx_w_xunzhen5",
+        "name": "寻珍 · 进行 5 次（周常）",
+        "cycle": "weekly",
+        "category": "field",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三」截图（2026-10-14）：进行 5 次寻珍，周，活跃度 30 / 元气值 50，奖励标签「寻珍道具」。⚠️ 这是**一条**周常任务（完成条件=做满 5 次寻珍），不是「每周可做 5 次」—— limits 的 max=1 指这条任务每周只能领一次奖励；做满 5 次是它的**完成条件**，写在任务名里提醒。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "寻珍道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「寻珍道具」（泛称）。已登记的玉类（微芒 / 清辉 / 长明寻珍玉 = xz_wm / xz_qh / xz_cm）是具体产物，等级未核实 → 此处用泛称入口，priceable=false。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.1 补建。与日版「寻珍（挖宝）· 日常」是两条不同周期的任务（日 3 次 / 周 5 次），此前只有日版入库。"
+      },
+      {
+        "task_id": "zsx_w_muyefengyao",
+        "name": "暮野封妖 · 周常",
+        "cycle": "weekly",
+        "category": "field",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二」截图（2026-10-14）：参与 1 次暮野封妖，周，活跃度 150 / 元气值 230，奖励标签「炼器道具」。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（泛称），具体道具名与数量未核实 → 留空；泛称不可定价。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.1 补建。星轨二周常，此前未入库。"
+      },
+      {
+        "task_id": "zsx_w_luanwu",
+        "name": "乱武纷争 · 参与 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 200 / 元气值 300，奖励标签「武勋币、炼器道具」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "武勋币",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「武勋币」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_hongjun",
+        "name": "鸿钧之战 · 参与 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 150 / 元气值 230，奖励标签「武勋币、炼器道具」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "武勋币",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「武勋币」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_huangchui_join",
+        "name": "荒陲争锋 · 参与 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 30 / 元气值 50，奖励标签「试龙玉、银两」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "试龙玉",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「试龙玉」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "银两",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「银两」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_huangchui_win",
+        "name": "荒陲争锋 · 胜利 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 100 / 元气值 150，奖励标签「试龙玉、银两」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "试龙玉",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「试龙玉」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "银两",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「银两」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_tianxi_bailian",
+        "name": "天玺百炼 · 获取 1 次奖励（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 100 / 元气值 150，奖励标签「磐石、炼器道具」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "磐石",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「磐石」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_zhenying_join",
+        "name": "阵营战场 · 参与 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 50 / 元气值 80，奖励标签「武勋币、炼器道具」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "武勋币",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「武勋币」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_zhenying_win",
+        "name": "阵营战场 · 获胜 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 100 / 元气值 150，奖励标签「武勋币、炼器道具」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "武勋币",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「武勋币」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_longxiang_join",
+        "name": "龙骧竞斗 · 参与 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 18 / 元气值 30，奖励标签「试龙玉、银两」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "试龙玉",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「试龙玉」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "银两",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「银两」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_longxiang_win",
+        "name": "龙骧竞斗 · 胜利 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 60 / 元气值 90，奖励标签「试龙玉、银两」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "试龙玉",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「试龙玉」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "银两",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「银两」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_qiongge_join",
+        "name": "琼阁百战 · 参与 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 18 / 元气值 30，奖励标签「武勋币、炼器道具」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "武勋币",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「武勋币」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_qiongge_win",
+        "name": "琼阁百战 · 胜利 1 次（周常）",
+        "cycle": "weekly",
+        "category": "pvp",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨二「问道试龙」」截图（2026-10-14 重读原图确认）：活跃度 60 / 元气值 90，奖励标签「武勋币、炼器道具」，标注 (次数1)。周重置。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "武勋币",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「武勋币」（截图原文）。数量与单价未核实 → 留空不编。"
+          },
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（截图原文）。数量与单价未核实 → 留空不编。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。原 v4.73.1 因「无竞技栏 + 数值冲突」未建；本轮重读原截图后全部解决：① 新开 pvp（竞技）分栏；② 冲突澄清 —— 曾疑鸿钧之战 150/230 与 200/300 矛盾，实为 OCR 把「灵台妖劫 200/300」误读成鸿钧之战；③ 两处名称订正：「天玺百炼」（非天宝）、「琼阁百战」（非乾闼）。"
+      },
+      {
+        "task_id": "zsx_w_xianfu_income",
+        "name": "仙府演武 · 收取 2 次至少 10 小时收益（周常）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "dungeon_kind": null,
+        "reset_at": "07:30",
+        "reset_confidence": "confirmed",
+        "prerequisites": [],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 1,
+            "unit": "次",
+            "confidence": "confirmed",
+            "note": "★星历「每周修炼 · 星轨三『浮生闲趣』」截图（2026-10-14 重读原图确认）：「收取 2 次至少 10 小时的仙府演武收益」，进度 1/2，活跃度 50 / 元气值 80，奖励标签「炼器道具」，标注 (次数1)。⚠️ 另一张更早的截图写作「收集 1 次至少 10 小时」（上限 1 次）—— 以本次重读为准取 2 次，两者差异在此披露，不做静默覆盖。"
+          }
+        ],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "炼器道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "currency_code": null,
+            "confidence": "unconfirmed",
+            "priceable": false,
+            "as_of": "2026-10",
+            "source_type": "screenshot",
+            "sample_size": 0,
+            "note": "奖励标签写作「炼器道具」（泛称），具体道具名与数量未核实 → 留空；泛称不可定价。"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "quota_pool": null,
+        "quota_units_per_run": null,
+        "sources": [],
+        "last_verified": "2026-10-14",
+        "note": "v4.73.2 补建。仙府演武的**收益收取**节点已可确认故建入；「参与 1 / 3 / 5 次仙府演武挑战」系列仍未建 —— 那是同一活动的累计里程碑还是三条独立任务，截图无法判定，留待游戏内确认（见 not_available_note）。"
+      }
+    ],
+    "monthly": [],
+    "seasonal": [
+      {
+        "task_id": "zsx_s_dungeon",
+        "name": "赛季副本",
+        "cycle": "seasonal",
+        "category": "season",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "赛季进度奖励",
+            "unit": "item",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「赛季副本/新剧情/神兵」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「赛季副本/新剧情/神兵」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "zsx_s_story",
+        "name": "赛季新剧情",
+        "cycle": "seasonal",
+        "category": "season",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "赛季进度奖励",
+            "unit": "item",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「赛季副本/新剧情/神兵」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「赛季副本/新剧情/神兵」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      },
+      {
+        "task_id": "zsx_s_shenbing",
+        "name": "赛季神兵",
+        "cycle": "seasonal",
+        "category": "season",
+        "dungeon_kind": null,
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [
+          {
+            "item": "赛季进度奖励",
+            "unit": "item",
+            "priceable": false,
+            "confidence": "unconfirmed",
+            "note": "由合并模板「赛季副本/新剧情/神兵」拆分继承；数量/单价未单独核实，故留空"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "unconfirmed",
+        "is_official_task": true,
+        "sources": [],
+        "last_verified": "2026-09-23",
+        "note": "由合并模板「赛季副本/新剧情/神兵」拆分而来 —— 原模板把 3 个独立活动挤在同一列，打卡矩阵里只能整体勾选，而这些活动实际不可能同时完成。原模板已归档（原数值仍可追溯）。产出项代码继承自原模板（用于自校准识别），但数量与单价一律留空未核实 —— 缺数据留空、不填 0。做完一次后按实际填入，系统会自动沉淀为你的实测样本。"
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "zsx_maint",
+      "name": "维护",
+      "type": "maintenance",
+      "confidence": "unconfirmed",
+      "note": "按赛季与维护双重校准，具体以官方公告为准"
+    }
+  ],
+  "rules": {
+    "production": [
+      "制造",
+      "采集",
+      "炼丹",
+      "锻造",
+      "雕刻"
+    ],
+    "production_note": "存在性确定；单位利润未确认",
+    "anticheat": "ACE反外挂；明确打击第三方脚本自动游戏并牟利",
+    "silver_bag": {
+      "name": "大型银两袋 每周获取上限",
+      "user_value": {
+        "per_bag": 10000,
+        "weekly_cap": 10,
+        "weekly_total": 100000,
+        "confidence": "confirmed",
+        "source": "user_report",
+        "as_of": "2026-09",
+        "note": "用户提供实测：每个 1万银两，每周上限 10 个 = 10万银两/周/角色"
+      },
+      "conflict": {
+        "detected": true,
+        "description": "★搜索发现其他版本的银两袋数值，与用户数据不一致，需用户确认当前版本",
+        "alternatives": [
+          {
+            "per_bag": 10000,
+            "weekly_cap": 10,
+            "weekly_total": 100000,
+            "period": "用户当前版本（2026-09）",
+            "source": "用户提供实测"
+          },
+          {
+            "per_bag": 10000,
+            "weekly_cap": 10,
+            "weekly_total": 100000,
+            "period": "水麒麟版本",
+            "source": "官方公众号「大型银两袋(开启后获取10000银两，每周可获取10次)」",
+            "url": "https://m.weibo.cn/status/5321653036781593"
+          },
+          {
+            "per_bag": 10000,
+            "weekly_cap": 6,
+            "weekly_total": 60000,
+            "period": "某次调整后",
+            "source": "青云攻略组「银两袋每周上限6个」",
+            "url": "http://mp.weixin.qq.com/s?__biz=Mzg2Mjg0MzU3NQ==&mid=2247491986"
+          },
+          {
+            "per_bag": 20000,
+            "weekly_cap": 6,
+            "weekly_total": 120000,
+            "period": "霜封无垢海版本（较新）",
+            "source": "诛仙世界官方公众号「大型银两袋(开启后获取20000银两，每周可获取6次)」",
+            "url": "http://mp.weixin.qq.com/s?src=11&timestamp=1789661919"
+          }
+        ],
+        "action": "已按用户数据(1万×10个)入库作为默认值，其余版本存为备选。注意：任务奖励已按「每袋 10000 银两」折算成银两记账，袋数上限记在 limits 里。请在设置中确认当前版本，或完成一次后按实际修正",
+        "arithmetic_note": "★ 数据自洽性检查：每日普通副本 1 次/天(7) + 五人困难本 2 + 动态困难本 2 = 11 个/周，超过用户给出的每周上限 10 个。按上限约束，实际每周最多 10 个 = 100000 银两。若你游戏内实际是 11 个都能拿到，或每日副本其实不是每天给袋，请修正 limits 里的 weekly max"
+      }
+    },
+    "activity_points": {
+      "name": "星历活跃度",
+      "weekly_cap": 2000,
+      "confidence": "confirmed",
+      "reward_history": [
+        {
+          "period": "2025-01 版本",
+          "points": 2000,
+          "silver": 105000,
+          "confidence": "media_report",
+          "source": "17173「每周从活跃值中获取的总的银两奖励不变，仍然是10.5万银两」",
+          "url": "https://zxsj.17173.com/news/01222025/111135136.shtml"
+        },
+        {
+          "period": "S2 赛季（2025-07 起）",
+          "points": 2000,
+          "silver": 60000,
+          "confidence": "media_report",
+          "source": "17173「每周活跃度刷满2000点，可以获取6万银两」",
+          "url": "https://zxsj.17173.com/news/07282025/104718047.shtml"
+        },
+        {
+          "period": "2025-08",
+          "points": 2000,
+          "silver": 60000,
+          "confidence": "media_report",
+          "source": "17173「星历2000活跃可得6w」",
+          "url": "https://news.17173.com/content/08252025/105412029.shtml"
+        }
+      ],
+      "current_default": 60000,
+      "default_note": "按 S2 及之后的 6万 填入（较新）。若你游戏内实际是 10.5万，改一次即可，系统会自动记住",
+      "weekly_yuanqi": {
+        "points": 3000,
+        "confidence": "media_report",
+        "note": "元气值每周获取上限 3000 点，为社区表述"
+      }
+    }
+  },
+  "data_note": "副本分类依据官方 7/8【碧落凡心】更新公告（https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml，2026-10-17 复核可达）逐字原文：「副本【斩恨踏蜚境】【护塔破冥幻】【雪岭斩三执】【梵境西游录】的掉落提升……【普通】难度将于 7 月 8 日开启，掉落 515/515 品级装备，奖励无获取次数限制；【困难】难度将于 7 月 15 日开启，掉落 515/530 品级装备，奖励为周获取限次」；「新增小型团队副本【灵尊试道心】。【普通】7月16日，【动态困难】7月22日，【10人困难】7月23日」；「新增小型团队副本【幽雀烬云巅】。【普通】8月12日，【动态困难】8月19日，【10人困难】8月20日」。★「动态困难」是**难度档**，不是独立副本 —— 所以它单独一栏而不是单独一个副本。★ 荣耀难度（无数值奖励，仅外观/称号）与溯影页签（往季副本）本轮**未建模板**，因为官方只公布概念、未给逐项清单；宁可留空不编。",
+
+  "link_audit": {
+    "verified_at": "2026-10-19",
+    "method": "第一轮（2026-10-18）：对 data/tasks/*.json 全部 63 个 source_url 逐一发起请求核验可达性，并对周期重置相关的官方公告抓取正文比对。第二轮（2026-10-19）：三个「本机不可达」链接换网络环境复核（见 unreachable_resolved_2026_10_19），并对 dead_removed 三条死链重新溯源",
+    "replacements": [
+      {
+        "from": "https://zxsj.wanmei.com/zxworld/zxqsj-publish/article-detail.html?aid=26320753",
+        "to": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+        "reason": "原 aid 已失效（落到「诛仙世界助手」落地页）；新地址经正文核实确为 7/8【碧落凡心】更新公告（含全部被引副本名、角色栏 3→6 扩充口径、大型银两袋、7:30 维护、每周三重置）",
+        "status": "replaced_verified"
+      }
+    ],
+    "dead_removed": [
+      {
+        "url": "https://zxsj.wanmei.com/zxworld/zxqsj-publish/article-detail.html?aid=2936067",
+        "claimed_for": "星历系统官方说明（活跃度 / 元气值 / 周常口径）；站内攻略（云间参悟 / 阵法补灵 每日帮贡）",
+        "citations": 33,
+        "action": "已从各任务 sources 移除（界面不渲染失效链接）。v4.89.3（2026-10-19）重新溯源成功：补引 1月22日例行更新公告（news/gamebroad/20250121/254671.shtml，已抓正文核实：每日修炼→每周修炼、活跃度 500/1000/1500/2000 档位、修炼奖励每周三8:00重置、星历-全部活动含云间参悟/阵法补灵）至 zsx_d_canwu / zsx_d_buling / zsx_d_xingli_richang / zsx_d_xiulian 四条 sources；「云间参悟/阵法补灵每日帮贡」攻略口径无官方 URL 可引，保留在 limits note。元气值口径（周上限 3000→灵池）唯一候选 5月7日公告 URL 落到助手落地页、抓不到正文，暂不补引",
+        "status": "replaced_verified"
+      },
+      {
+        "url": "https://zxsj.wanmei.com/zxworld/zxqsj-publish/article-detail.html?aid=26437241",
+        "claimed_for": "烽行险道萌新攻略（完美社区官方帖）",
+        "citations": 1,
+        "action": "已由 7/8 S4【碧落凡心】更新公告（news/gamebroad/20260707/263038.shtml，正文核实含烽行险道玩法）替代引用（cycles.weekly[19] sources）",
+        "status": "replaced_verified"
+      },
+      {
+        "url": "https://zxsj.wanmei.com/zxworld/zxqsj-publish/article-detail.html?aid=3301589",
+        "claimed_for": "《最新每周必做查漏补缺》· 百花劫煞每周 1 次",
+        "citations": 1,
+        "action": "已由 3月18日例行维护公告（article-detail?aid=3292848，已抓正文核实：每周首次通关获取高级宝箱）替代引用（cycles.weekly[18] sources）；9/23 维护公告另证百花劫煞为常驻单人战场",
+        "status": "replaced_verified"
+      }
+    ],
+    "unreachable_from_this_machine": [],
+    "unreachable_resolved_2026_10_19": [
+      { "url": "https://www.jx3.com/", "cited_by": "jx3.json", "old_note": "本机连接超时；未判死", "recheck": "换环境复核：域名已被博彩网站劫持（页面为「尊龙凯时 / 918博天堂」赌博广告），绝非剑网3官网 —— 第一轮「未判死」的判断过于乐观，实为最严重的一类", "resolution": "已替换为西山居官网 https://jx3.xoyo.com/ （jx3.json 4 处全部替换，新址已核实为《剑网3》官网）" },
+      { "url": "https://store.steampowered.com/app/3393110/AION_2/", "cited_by": "aion2g.json", "old_note": "Steam 商店本机不可达；未判死", "recheck": "换环境复核：页面可达但返回「您所在的地区目前不提供此物品」—— 对中国大陆用户永久不可见，Steam 新闻页同样地区锁", "resolution": "已替换为 NCSoft 全球官网 https://aion2.plaync.com/en-us （aion2g.json 3 处全部替换，新址已核实为 AION 2 全球版官网）" },
+      { "url": "https://nh.163.com/", "cited_by": "nh.json", "old_note": "本机连接超时；可能是网络环境限制，未判死", "recheck": "换环境复核：仍连接失败；且 nh.163.com 并非逆水寒官网域名", "resolution": "已替换为逆水寒官网 https://n.163.com/ （nh.json 4 处全部替换，新址已核实，首页标题即「逆水寒官方网站-黄金畅玩服」）" }
+    ],
+    "cycle_reset_evidence": [
+      {
+        "url": "https://zxsj.wanmei.com/news/gamebroad/20260707/263038.shtml",
+        "fact": "7/8（周三）7:30 全服例行停机维护；周常任务每周三维护后刷新",
+        "date": "2026-07-07 发布"
+      },
+      {
+        "url": "https://zxsj.wanmei.com/zxworld/zxqsj-publish/article-detail.html?aid=33236667",
+        "fact": "9/23（周三）7:30 例行维护；奖励找回「每日8时(日常)或周三维护后(周常)」自动检测",
+        "date": "2026-09 发布"
+      },
+      {
+        "url": "https://zxsj.wanmei.com/news/gamebroad/20260922/264266.shtml",
+        "fact": "9/23 维护公告原文（gamebroad 通道）：「将于9月23日7:30进行全服例行停机维护，预计维护时间4.5小时」；「每日8时（日常）或周三维护后（周常）系统自动检测错过的所有可找回奖励」——官方唯一与日常重置时点相关的表述（奖励找回检测语境，非日常任务重置原文）",
+        "date": "2026-09-22 发布"
+      },
+      {
+        "url": "https://zxsj.wanmei.com/news/gamebroad/20260929/264423.shtml",
+        "fact": "9/30（周三）7:30 例行停机维护，预计 4.5 小时",
+        "date": "2026-09-29 发布"
+      },
+      {
+        "url": "https://zxsj.wanmei.com/news/gamebroad/20261006/264470.shtml",
+        "fact": "10/7（周三）7:30 例行停机维护",
+        "date": "2026-10-06 发布"
+      },
+      {
+        "url": "https://zxsj.wanmei.com/news/gamebroad/20261013/264532.shtml",
+        "fact": "10/14（周三）7:30 例行停机维护；S4 赛季（7/8 起）连续 6 个周三 7:30 维护无一例外，未检索到每日/每周重置点变更公告",
+        "date": "2026-10-13 发布"
+      }
+    ]
+  },  "quota_pools": [
+    {
+      "code": "zsx_silver_bag_1w",
+      "name": "大型银两袋（1 万银两）",
+      "unit": "个",
+      "weekly_cap": 10,
+      "reset_weekday": null,
+      "source_url": "https://m.weibo.cn/status/5318410472784864",
+      "source_type": "official_weibo",
+      "verified_at": "2026-09",
+      "confidence": "confirmed",
+      "note": "官方微博 7/8 原文：「大型银两袋（开启后获取 10000 银两，每周可获取 10 次）」。★ 这是**跨副本共享**的池：5 人普通本每次 1 个、5 人困难本每次 2 个、动态困难每次 2 个，合计到 10 个为止，**打满后其余副本不再产出**。reset_weekday 官方未明说，故留空 —— 不硬编码星期。"
+    }
+  ],
+  "retired_tasks": [
+    {
+      "task_id": "zsx_d_putong",
+      "name": "每日普通副本",
+      "reason": "一列代表全部普通本 → 拆成 zsx_d_5n_* 五条（副本 × 难度）",
+      "at": "2026-09-23"
+    },
+    {
+      "task_id": "zsx_w_5ren",
+      "name": "每周五人困难本",
+      "reason": "一列塞 5 个副本 → 拆成 zsx_w_5r_* 五条",
+      "at": "2026-09-23"
+    },
+    {
+      "task_id": "zsx_w_dongtai",
+      "name": "动态困难副本",
+      "reason": "名字是**难度档**不是动作 → 拆成 zsx_w_dt_lingzun / zsx_w_dt_youque",
+      "at": "2026-09-23"
+    },
+    {
+      "task_id": "zsx_w_raid",
+      "name": "10/20人团队副本",
+      "reason": "名字是类别 → 拆成 zsx_w_raid_lingzun10 / _youque10 / _youjie",
+      "at": "2026-09-23"
+    }
+  ],
+  "not_available_note": [
+    {
+      "task_id": "zsx_w_5nightmare",
+      "name": "5人噩梦副本",
+      "reason": "S4 官方公告：不再开放噩梦难度，仅设普通与困难两档",
+      "action": "不归档、不删除；改名为「5人噩梦副本（S4 已不开放，保留显示）」并归入 dungeon_legacy 栏 —— 历史记录与收益口径完全不动",
+      "at": "2026-09-23"
+    },
+    {
+      "task_id": "(未建)",
+      "name": "诛仙镇九霄",
+      "reason": "官方 7/8 公告已预告该小型团队副本，但只写「开放时间敬请期待」",
+      "action": "**不建模板** —— 未开放的内容不该出现在「本周要做的事」里；宁可留空不编",
+      "at": "2026-09-23"
+    },
+    {
+      "task_id": "(未建)",
+      "name": "荣耀难度 / 溯影页签",
+      "reason": "官方只公布「荣耀难度独立页签，不投放数值奖励，仅荣誉性与外观性挑战」与「往季副本保留于溯影页签」，**未给逐项清单**",
+      "action": "本轮不建模板；分类枚举里已预留 dungeon_glory / dungeon_legacy",
+      "at": "2026-09-23"
+    },
+    {
+      "task_id": "(未填)",
+      "name": "灵尊试道心/幽雀烬云巅 · 10人困难 银两袋",
+      "reason": "官方掉落清单里有「大型银两袋」，但**未标单袋规格**（1 万还是 2 万）**也未标每周次数**",
+      "action": "留空不填，也不计入配额折算 —— 宁可留空不编",
+      "at": "2026-09-23"
+    },
+    {
+      "task_id": "(已建 · v4.73.2 结案)",
+      "name": "问道试龙 · 竞技类周常",
+      "reason": "v4.73.1 曾因「① 分类白名单没有竞技栏；② 鸿钧之战数值在两处截图里冲突（150/230 vs 200/300）」两条阻塞而未建。★v4.73.2 重读原图后**两条阻塞都解除**：开 `pvp`（竞技）栏；冲突澄清 —— 那是 OCR 把「灵台妖劫 200/300」误读成了鸿钧之战，鸿钧之战实为 150/230（星轨二原文）。同时订正两处 OCR 名称错误：天玺百炼（非天宝）、琼阁百战（非乾闼）",
+      "action": "已建 11 条：乱武纷争 / 鸿钧之战 / 荒陲争锋（参与·胜利）/ 天玺百炼 / 阵营战场（参与·获胜）/ 龙骧竞斗（参与·胜利）/ 琼阁百战（参与·胜利）。★「排行榜挑战」与「完成 1 次排行榜挑战 80/120」经重读**未在星轨二出现**，不再列入待建（原 OCR 疑为误读）",
+      "at": "2026-10-14"
+    },
+    {
+      "task_id": "(已建 · v4.73.2 结案)",
+      "name": "浮生闲趣 · 生产类任务（钓鱼 / 采摘 / 采矿 / 锻造 / 缝纫 / 炼药 / 雕刻 / 烹饪，各「进行 3 次」）",
+      "reason": "v4.73.1 曾因「截图只给单一数值 20，分不清是活跃度还是元气值；且『进行 3 次』是完成条件还是每周可做 3 次未定」而未建。★v4.73.2 重读原图后两条都解决：这些行的行首图标是**绿色菱形（日）**而不是紫圈「周」→ 是**日常**节点；单数值 20 = 活跃度，**没有元气值**",
+      "action": "已建 8 条，全部 cycle=daily / category=daily_life；max=1/日，「进行 3 次」作为完成条件写在任务名里",
+      "at": "2026-10-14"
+    },
+    {
+      "task_id": "(未建 · 部分结案)",
+      "name": "仙府演武 · 挑战系列（参与 1 次 / 3 次 / 5 次挑战）",
+      "reason": "★截图里「参与1次 / 参与3次 / 参与5次」是**同一活动的累计进度门槛**（显示 1/1、3/3、5/5 且同时标记已完成），还是**三条独立周常任务**，仍无法判定。★已结案的部分：「收取 2 次至少 10 小时的仙府演武收益」（50/80，炼器道具）已确认并建入 `zsx_w_xianfu_income`",
+      "action": "挑战系列仍不建。待确认是「一条任务多个里程碑」还是「多条任务」后再建 —— 若是一条，应建成单条 max=5 的任务而不是三条。⚠️ 收益节点在两张截图里上限分别为 1/1 与 1/2，已按较新的一张取 2 并在模板 note 里披露",
+      "at": "2026-10-14"
+    },
+    {
+      "task_id": "(未建)",
+      "name": "斩妖诛邪 · 按「首领名」列出的节点（击败水麒麟 / 幽姬 / 道玄 · 普通·困难·动态）",
+      "reason": "★星历「斩妖诛邪」星轨按**副本首领名**列节点（如「击败水麒麟·困难 200/300」「击败幽姬·动态 170/260」），而本库的副本模板是按**副本名 × 难度**建的（幻月归心劫 / 斩恨踏蜚境 / 护塔破冥幻 / 雪岭斩三执 / 梵境西游录 + 动态困难两条 + 10 人困难三条）。两者是「同一批内容的两种命名」，直接建会**同一件事出现两列**（正是本轮反复在消灭的毛病）",
+      "action": "本轮不建。需要先在游戏内确认「首领 → 所属副本」的对应表，再决定是并入既有副本模板的 note、还是单列 —— 不确认就建会让用户看到重复的列",
+      "at": "2026-10-14"
+    }
+  ]
+}

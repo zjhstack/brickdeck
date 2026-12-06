@@ -1,0 +1,79 @@
+{
+  "game_code": "jx3",
+  "game_name": "剑网3",
+  "version": "无界跨端版（交易行可交易）",
+  "as_of": "2026-09-28",
+  "data_maturity": "low",
+  "summary": "金山/西山居出品。无界跨端版支持交易行，通宝与金币双轨；工作室与第三方代练受打击。本文件只建「官方确认存在的常驻玩法」条目，全部 rewards 留空数组，一条收益都不预置。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "jx3_d_daily",
+        "name": "日常任务（每日）",
+        "cycle": "daily",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://jx3.xoyo.com/"],
+        "last_verified": "2026-09-28",
+        "note": "★ 官方确认存在的每日日常任务。★ 具体奖励（金币/通宝/材料）与刷新时刻官方未统一公布 → rewards 留空，宁缺毋编。"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "jx3_w_weekly",
+        "name": "周常（每周重置）",
+        "cycle": "weekly",
+        "category": "daily_life",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [],
+        "limits": [],
+        "costs": [],
+        "rewards": [],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": ["https://jx3.xoyo.com/"],
+        "last_verified": "2026-09-28",
+        "note": "★ 官方确认存在的每周重置内容（周常/阵营活动）。★ 刷新时刻与具体奖励官方未统一公布，故 reset_at 留空、rewards 留空。"
+      }
+    ],
+    "monthly": [],
+    "seasonal": [],
+    "unlimited": [],
+    "once": []
+  },
+  "events": [
+    {
+      "event_id": "jx3_wujie",
+      "name": "无界跨端版上线（PC/移动互通）",
+      "type": "launch",
+      "date": "2023",
+      "confidence": "confirmed",
+      "source": "https://jx3.xoyo.com/",
+      "note": "无界跨端版上线时间以官方公告为准；官方站点确认在运营、交易行可交易。"
+    }
+  ],
+  "rules": {
+    "operator": {
+      "developer": "金山/西山居",
+      "operator": "金山/西山居",
+      "confidence": "confirmed",
+      "source": "https://jx3.xoyo.com/"
+    },
+    "trade": {
+      "confidence": "confirmed",
+      "content": "无界跨端版支持交易行，通宝与金币双轨；工作室与第三方代练受打击"
+    }
+  },
+  "task_policy": "partial_preset",
+  "task_policy_note": "只建「官方确认存在的常驻玩法」（日常每日 / 周常每周）。**只有条目、没有数值**：具体奖励与刷新时刻官方未统一公布，rewards 一律留空数组。其余玩法由用户按游戏内面板手工录入。"
+}

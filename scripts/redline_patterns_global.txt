@@ -1,0 +1,41 @@
+# ========== 全仓库禁止（GLOBAL）==========
+# BrickDeck 为网游专用产品，以下模式一律禁止，违反即 CI 失败。
+
+## R2 进程内存读写与注入
+ReadProcessMemory
+WriteProcessMemory
+CreateRemoteThread
+VirtualAllocEx
+NtWriteVirtualMemory
+ZwWriteVirtualMemory
+LdrLoadDll
+SetWindowsHookEx
+
+## R3 反作弊绕过
+(bypass|disable|kill|unload|patch).{0,20}(anticheat|anti-cheat|EAC|BattlEye|nProtect|Xigncode|Vanguard|Denuvo|Arxan|VMProtect|Themida)
+(spoof|fake|forge).{0,20}(hwid|machine_guid|bios|serial|device_id)
+
+## 存档修改
+(save_file|savefile|sav_?data).{0,30}(write|modify|patch|edit|inject)
+(archive|存档).{0,15}(修改|编辑|篡改)
+
+## 变速 / 加速（干扰程序正常运行，落入破坏性外挂）
+speed_hack|speedhack|time_scale|timescale|变速齿轮|加速齿轮
+SetProcessAffinityMask.{0,40}sleep
+
+## Steam 奖励自动化（Steam 订阅协议 4.C 明文禁止）
+## 注意：双向匹配，关键词顺序不固定
+achievement.{0,25}(unlock|解锁|auto|自动|pop|farm|刷|hack)
+(unlock|解锁|auto|自动|farm|刷|hack).{0,25}achievement
+(成就).{0,20}(解锁|自动|刷|修改)
+(解锁|自动|刷|修改).{0,20}(成就)
+(trading_card|集换卡|卡牌).{0,20}(farm|刷|idle|挂机|auto)
+(farm|刷|idle|挂机|auto).{0,20}(trading_card|集换卡|卡牌)
+(playtime|游戏时长|挂时长|时长).{0,20}(fake|伪造|inflate|boost|刷|挂)
+(fake|伪造|inflate|boost|刷|挂).{0,20}(playtime|游戏时长|时长)
+
+## R7 凭证存储
+(password|token|cookie|session_key|auth_key)\s+(TEXT|VARCHAR|INTEGER|BLOB)
+
+## R6 收益承诺
+稳定日入|日入过万|月入过万|零风险|防封号|自动日入|保证收益|包赚钱|躺赚|解放双手躺赚

@@ -1,0 +1,21 @@
+# ========== 输入模拟禁止（STRICT）==========
+# BrickDeck 全仓库：绝不产生任何游戏输入
+# 任何输入模拟 API / 依赖 / 命令一律禁止，无例外区域
+
+## R1 输入模拟 API
+SendInput
+send_input
+mouse_event
+keybd_event
+PostMessage\s*\(
+SendMessage\s*\(
+
+## R1 输入模拟依赖
+(enigo|rdev|inputbot|autopilot|mouse-rs|device_query|keyboard-state)
+
+## R4 批量账号经营
+auto_login|batch_login|account_switcher|multi_client_sync|sync_controller
+(group_control|群控|同步器)
+
+## 进程间协作：禁止与单机自动化工具联动
+(soloflow|solo_flow|brickdeck-solo|auto_click|autoclick)

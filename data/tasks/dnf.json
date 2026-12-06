@@ -1,0 +1,479 @@
+{
+  "game_code": "dnf",
+  "game_name": "DNF",
+  "version": "千海天",
+  "as_of": "2026-09-17",
+  "data_maturity": "medium",
+  "summary": "副本门槛与次数可由官方公告确认；金币产出仅 2026-04 玩家实测估算，随物价/名望/职业剧烈波动。",
+  "cycles": {
+    "daily": [
+      {
+        "task_id": "dnf_d_revelation",
+        "name": "启示：怀纳千海之天",
+        "cycle": "daily",
+        "reset_at": "06:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "level",
+            "value": 115,
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": 2,
+            "confidence": "confirmed"
+          }
+        ],
+        "costs": [
+          {
+            "item": "疲劳",
+            "unit": "点",
+            "per_room": 1,
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "任务材料",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": null,
+            "confidence": "confirmed",
+            "priceable": false,
+            "note": "官方未披露金币"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          "https://dnf.qq.com/webplat/info/news_version3/119/495/14251/m22994/202604/985002.shtml"
+        ],
+        "last_verified": "2026-09-17",
+        "note": "未达115级不出现；每角色限定一个启示任务；最多绑定20个角色"
+      },
+      {
+        "task_id": "dnf_d_life_pilgrimage",
+        "name": "生命巡礼",
+        "cycle": "daily",
+        "reset_at": "06:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "level",
+            "value": 115,
+            "confidence": "confirmed"
+          },
+          {
+            "type": "fame",
+            "mode": "dynamic",
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "costs": [
+          {
+            "item": "疲劳",
+            "unit": "点",
+            "per_room": 1,
+            "confidence": "confirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "金币",
+            "min_qty": 400000,
+            "max_qty": 500000,
+            "unit": "gold",
+            "currency_code": "gold",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "2026-04 玩家实测满疲劳，非官方保底"
+          },
+          {
+            "item": "可交易巡礼之印",
+            "min_qty": 16,
+            "max_qty": 24,
+            "unit": "item",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "社区估算值，已开好位置，请按实际修正后自动回流校准"
+          },
+          {
+            "item": "随机优惠券/变换书",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "confidence": "unconfirmed",
+            "priceable": false
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "sources": [
+          "https://3g.ali213.net/gl/html/1771727.html",
+          "https://new.qq.com/rain/a/20260430A00T3X00"
+        ],
+        "last_verified": "2026-09-17",
+        "note": "无门票；产出可交易巡礼之印；金币为估算，务必按实际修正"
+      },
+      {
+        "task_id": "dnf_d_glory_pilgrimage",
+        "name": "光辉巡礼",
+        "cycle": "daily",
+        "reset_at": "06:00",
+        "reset_confidence": "confirmed",
+        "prerequisites": [
+          {
+            "type": "level",
+            "value": 115,
+            "confidence": "confirmed"
+          },
+          {
+            "type": "fame",
+            "value": 33249,
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "daily",
+            "max": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "costs": [
+          {
+            "item": "疲劳",
+            "unit": "点",
+            "per_room": 1,
+            "confidence": "confirmed"
+          },
+          {
+            "item": "破旧巡礼之证",
+            "unit": "个",
+            "per_run": 1,
+            "confidence": "estimate"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "金币",
+            "min_qty": null,
+            "max_qty": 530000,
+            "unit": "gold",
+            "currency_code": "gold",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "2026-04 玩家实测，未扣门票成本"
+          },
+          {
+            "item": "账绑材料",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "confidence": "estimate",
+            "priceable": false,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "社区估算值，已开好位置，请按实际修正后自动回流校准"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "sources": [
+          "https://dnf.qq.com/webplat/info/news_version3/119/495/14251/m22994/202604/985002.shtml"
+        ],
+        "last_verified": "2026-09-17",
+        "note": "主要掉落账绑材料，不可简单与生命巡礼金币收益比较"
+      }
+    ],
+    "weekly": [
+      {
+        "task_id": "dnf_w_piaomiao",
+        "name": "飘渺殿记录室",
+        "cycle": "weekly",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "level",
+            "value": 115,
+            "confidence": "confirmed"
+          },
+          {
+            "type": "fame",
+            "value": 13632,
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": 7,
+            "confidence": "confirmed"
+          }
+        ],
+        "costs": [
+          {
+            "item": "门票",
+            "unit": "张",
+            "confidence": "confirmed"
+          },
+          {
+            "item": "疲劳",
+            "unit": "点",
+            "per_run": 8,
+            "confidence": "estimate"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "金币",
+            "min_qty": null,
+            "max_qty": 450000,
+            "unit": "gold",
+            "currency_code": "gold",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "2026-04 玩家实测满疲劳"
+          },
+          {
+            "item": "装备",
+            "min_qty": 3,
+            "max_qty": 3,
+            "unit": "item",
+            "confidence": "estimate",
+            "priceable": true,
+            "as_of": "2026-09",
+            "source_type": "player_community_test",
+            "sample_size": 0,
+            "note": "可退图"
+          },
+          {
+            "item": "随机稀有道具",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": "item",
+            "confidence": "unconfirmed",
+            "priceable": true
+          }
+        ],
+        "duration_estimate_min": 0.5,
+        "confidence": "estimate",
+        "is_official_task": true,
+        "sources": [
+          "https://3g.ali213.net/gl/html/1771727.html"
+        ],
+        "last_verified": "2026-09-17",
+        "note": "约30秒/局；核心价值是快速清疲劳而非稳定金币产出"
+      },
+      {
+        "task_id": "dnf_w_abyss_tuner",
+        "name": "深渊：最终调律者",
+        "cycle": "weekly",
+        "reset_at": null,
+        "reset_confidence": "unconfirmed",
+        "prerequisites": [
+          {
+            "type": "level",
+            "value": 115,
+            "confidence": "confirmed"
+          }
+        ],
+        "limits": [
+          {
+            "scope": "character",
+            "period": "weekly",
+            "max": null,
+            "confidence": "unconfirmed"
+          }
+        ],
+        "costs": [
+          {
+            "item": "入场材料",
+            "confidence": "unconfirmed"
+          }
+        ],
+        "rewards": [
+          {
+            "item": "任务材料与奖励包",
+            "min_qty": null,
+            "max_qty": null,
+            "unit": null,
+            "confidence": "confirmed",
+            "priceable": false,
+            "note": "官方未披露金币"
+          }
+        ],
+        "duration_estimate_min": null,
+        "confidence": "confirmed",
+        "is_official_task": true,
+        "sources": [
+          "https://dnf.qq.com/cp/a20260423system"
+        ],
+        "last_verified": "2026-09-17",
+        "note": "2026-04 由「深渊：终末崇拜者」更名而来"
+      }
+    ],
+    "monthly": [],
+    "seasonal": []
+  },
+  "events": [
+    {
+      "event_id": "dnf_maint_weekly",
+      "name": "停机维护",
+      "type": "maintenance",
+      "default_day": "周四",
+      "default_time": "凌晨",
+      "confidence": "estimate",
+      "note": "2026年8-9月官方新闻中心连续出现周四停机公告；突发维护与跨大区开放会改变实际时间，不可硬编码",
+      "sources": [
+        "https://dnf.qq.com/webplat/info/news_version3/119/495/498/m23006/list_1.shtml"
+      ]
+    }
+  ],
+  "rules": {
+    "quota": {
+      "name": "每月非等价交易额度",
+      "scope": "adventure_group",
+      "key_field": "account_highest_fame",
+      "warning": "按【账号最高名望】分档，不是单角色名望，也不是全局固定值",
+      "tiers": [
+        {
+          "fame_min": 80000,
+          "quota_gold": 2000000000,
+          "confidence": "confirmed"
+        },
+        {
+          "fame_min": 75000,
+          "fame_max": 79999,
+          "quota_gold": 1500000000,
+          "confidence": "confirmed"
+        },
+        {
+          "fame_min": 70000,
+          "fame_max": 74999,
+          "quota_gold": 1000000000,
+          "confidence": "confirmed"
+        },
+        {
+          "fame_min": 65000,
+          "fame_max": 69999,
+          "quota_gold": 700000000,
+          "confidence": "confirmed"
+        },
+        {
+          "fame_min": 55000,
+          "fame_max": 64999,
+          "quota_gold": 500000000,
+          "confidence": "confirmed"
+        },
+        {
+          "fame_min": 45000,
+          "fame_max": 54999,
+          "quota_gold": 400000000,
+          "confidence": "confirmed"
+        },
+        {
+          "fame_min": 40000,
+          "fame_max": 44999,
+          "quota_gold": 300000000,
+          "confidence": "confirmed"
+        },
+        {
+          "fame_min": 35000,
+          "fame_max": 39999,
+          "quota_gold": 200000000,
+          "confidence": "confirmed"
+        },
+        {
+          "fame_min": 30000,
+          "fame_max": 34999,
+          "quota_gold": 100000000,
+          "confidence": "confirmed"
+        },
+        {
+          "fame_max": 29999,
+          "quota_gold": 50000000,
+          "confidence": "confirmed"
+        }
+      ],
+      "effective_from": "2025-09-24",
+      "source": "https://dnf.qq.com/webplat/info/news_version3/119/495/498/m21449/202509/975840.shtml",
+      "note": "0925版本起生效；属风控口径而非普通税率。面对面金币交付是否占用同一额度为 unconfirmed"
+    },
+    "consignment_fee": {
+      "name": "金币寄售手续费",
+      "type": "deviation_penalty",
+      "brackets": [
+        {
+          "deviation": "<40% of avg",
+          "action": "无法上架",
+          "confidence": "confirmed"
+        },
+        {
+          "deviation": "40%-150%",
+          "fee_rate": 0.05,
+          "fee_with_coupon": 0.01,
+          "confidence": "confirmed"
+        },
+        {
+          "deviation": "150%-160%",
+          "fee_rate": 0.3,
+          "confidence": "confirmed"
+        },
+        {
+          "deviation": "160%+",
+          "fee_rate": "40%→50%",
+          "confidence": "confirmed"
+        },
+        {
+          "deviation": ">180%",
+          "fee_rate": 0.95,
+          "confidence": "confirmed"
+        }
+      ],
+      "source": "https://dnf.qq.com/act/chapter4.21/page2.shtml",
+      "note": "报价偏离均价越远手续费越高；与道具交易税不是同一机制"
+    },
+    "fatigue": {
+      "reset_at": "06:00",
+      "confidence": "confirmed",
+      "note": "基础/黑钻/网吧档位未确认，fatigue_cap 设为可配置项，不从旧百科推断"
+    },
+    "weekly_reset": {
+      "confidence": "unconfirmed",
+      "note": "历史上不同周本曾分周一/周二/周四/周六重置，不可统一硬编码为周一"
+    }
+  },
+  "data_note": "数值为 2026-04~09 玩家实测区间，已开好位置。请完成一次后按实际修正，系统自动回流校准。"
+}

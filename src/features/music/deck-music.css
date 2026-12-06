@@ -1,0 +1,409 @@
+/* ============================================================
+ * BrickDeck「声场甲板 / SOUND DECK」—— 音乐面板原创主题
+ *
+ * ★ v4.143.0：彻底移除上一版照搬第三方开源播放器的「绿意浅色 + 左侧竖栏」外观。
+ *   本套是 BrickDeck 自己的界面语言：石墨底 + 细网格、青/琥珀双色点缀、
+ *   顶部横向工作条、玻璃质感播放甲板、圆形唱片封面。与主程序深色侧栏同色系。
+ *   只换皮，不动任何播放逻辑与契约守卫字符串。
+ *
+ * 作用域 .dk-deck；少量 !important 用来压过组件内联的通用 token（内联 style
+ * 没有 !important）。文字沿用主程序深色主题的浅色 token，不做整片反色。
+ * ============================================================ */
+
+.dk-deck {
+  --dk-bg: #0e141c;
+  --dk-panel: rgba(22, 31, 43, 0.88);
+  --dk-panel-2: rgba(30, 42, 57, 0.72);
+  --dk-line: rgba(126, 163, 196, 0.18);
+  --dk-line-2: rgba(126, 163, 196, 0.32);
+  --dk-txt: #e3edf6;
+  --dk-dim: #93a7bb;
+  --dk-dim2: #6d8298;
+  --dk-cyan: #4cc9f0;
+  --dk-cyan-d: #2297c4;
+  --dk-amber: #f0a441;
+  --dk-shadow: 0 10px 34px rgba(0, 0, 0, 0.34);
+  background:
+    radial-gradient(900px 420px at 82% -12%, rgba(76, 201, 240, 0.09), transparent 70%),
+    radial-gradient(700px 380px at 6% 108%, rgba(240, 164, 65, 0.07), transparent 70%),
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    var(--dk-bg);
+  background-size: auto, auto, 28px 28px, 28px 28px, auto;
+  color: var(--dk-txt);
+  height: 100%;
+  min-width: 0;
+}
+
+/* ── 顶部横向工作条（原创：不是任何播放器的左侧竖图标栏）── */
+.dk-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  height: 54px;
+  padding: 0 18px;
+  background: rgba(11, 17, 25, 0.94);
+  border-bottom: 1px solid var(--dk-line-2);
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.3);
+  z-index: 3;
+}
+.dk-nav-logo {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  margin-right: 8px;
+  border-radius: 9px;
+  font-size: 16px;
+  color: #0e141c;
+  background: linear-gradient(135deg, var(--dk-amber), #e4763a);
+  box-shadow: 0 0 16px rgba(240, 164, 65, 0.35);
+}
+.dk-nav-title {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  color: var(--dk-dim);
+  white-space: nowrap;
+  margin-right: 14px;
+}
+.dk-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  color: var(--dk-dim);
+  font-size: 12.5px;
+  background: transparent;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.dk-nav-btn .ic {
+  font-size: 14px;
+  line-height: 1;
+  color: var(--dk-cyan);
+  opacity: 0.75;
+}
+.dk-nav-btn:hover {
+  background: var(--dk-panel-2);
+  color: var(--dk-txt);
+  border-color: var(--dk-line);
+}
+.dk-nav-btn.active {
+  color: #0e141c;
+  background: linear-gradient(135deg, var(--dk-cyan), var(--dk-cyan-d));
+  border-color: transparent;
+  font-weight: 700;
+}
+.dk-nav-btn.active .ic { color: #0e141c; opacity: 1; }
+.dk-nav-spacer { flex: 1; }
+.dk-nav-meta {
+  font-size: 11px;
+  color: var(--dk-dim2);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.dk-body { min-width: 0; }
+.dk-main {
+  flex: 1;
+  min-width: 0;
+  overflow-y: auto;
+  /* ★ v4.143.0：内容区滚到底后不要把滚动链传给外层文档。外层一旦滚动，
+     全局 sticky 顶栏（高 112px）就会压住甲板标题（CDP 实测重影）。 */
+  overscroll-behavior: contain;
+  padding: 18px 22px 132px;
+  /* ★ 父容器（App 主区）没有确定高度，`height:100%` 会解析成「内容高度」，
+     整个页面被撑到 7000+ px，播放甲板被推到视口外（v4.143.0 CDP 实测）。
+     这里把内容区钉在视口内，让滚动发生在 dk-main 内部，播放甲板常驻可见。 */
+  max-height: calc(100vh - 300px);
+}
+.dk-main::-webkit-scrollbar { width: 9px; }
+.dk-main::-webkit-scrollbar-thumb { background: rgba(126, 163, 196, 0.28); border-radius: 8px; }
+
+/* ── 卡片：深色玻璃，不再是白底 ── */
+.dk-deck .ui-card {
+  background: var(--dk-panel) !important;
+  border: 1px solid var(--dk-line) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--dk-shadow) !important;
+  backdrop-filter: blur(6px);
+}
+.dk-deck .ui-card * { border-color: var(--dk-line) !important; }
+.dk-deck .ui-sec-t { color: var(--dk-txt) !important; font-weight: 700; letter-spacing: 0.02em; }
+.dk-deck .ui-sec-s,
+.dk-deck .ui-sec-r,
+.dk-deck .ui-empty-d,
+.dk-deck .ui-empty-t { color: var(--dk-dim) !important; }
+
+/* 主按钮：青蓝渐变（不是绿色）；次按钮保持玻璃描边 */
+.dk-deck .ui-btn.primary {
+  background: linear-gradient(135deg, var(--dk-cyan), var(--dk-cyan-d)) !important;
+  border-color: transparent !important;
+  color: #07121a !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+  box-shadow: 0 3px 12px rgba(76, 201, 240, 0.24) !important;
+}
+.dk-deck .ui-btn.primary:hover { filter: brightness(1.08); }
+.dk-deck .ui-btn.ghost,
+.dk-deck .ui-btn.plain {
+  color: var(--dk-dim) !important;
+  background: rgba(255, 255, 255, 0.035) !important;
+  border: 1px solid var(--dk-line) !important;
+  border-radius: 8px !important;
+}
+.dk-deck .ui-btn.ghost:hover,
+.dk-deck .ui-btn.plain:hover { color: var(--dk-txt) !important; border-color: var(--dk-line-2) !important; }
+
+/* 输入框 / 下拉 / 滑块：与深色卡片统一 */
+.dk-deck input,
+.dk-deck select,
+.dk-deck textarea {
+  background: rgba(8, 14, 21, 0.72) !important;
+  border: 1px solid var(--dk-line) !important;
+  color: var(--dk-txt) !important;
+  border-radius: 8px !important;
+}
+.dk-deck input::placeholder { color: var(--dk-dim2) !important; }
+.dk-deck input[type='range'] { accent-color: var(--dk-cyan); }
+.dk-deck input[type='range']:focus { outline: 1px solid var(--dk-cyan); }
+
+/* 顶部检索条 */
+.dk-topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding: 9px 14px;
+  border: 1px solid var(--dk-line);
+  border-radius: 12px;
+  background: var(--dk-panel-2);
+}
+.dk-topbar-label {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--dk-dim2);
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+.dk-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 5px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--dk-line);
+  background: rgba(8, 14, 21, 0.66);
+  color: var(--dk-cyan);
+}
+.dk-search input {
+  flex: 1;
+  min-width: 0;
+  border: none !important;
+  background: transparent !important;
+  outline: none;
+  color: var(--dk-txt) !important;
+  font-size: 13px;
+}
+
+/* 卡片内冗余传输键：播放甲板已有一套，这里隐藏（源码字符串保留，不破契约） */
+.dk-deck .dk-card-transport { display: none !important; }
+.dk-keep { color: var(--dk-amber) !important; }
+.dk-view-title { font-weight: 700; letter-spacing: 0.04em; }
+.dk-star { cursor: pointer; }
+
+/* ── 底部「播放甲板」：原创玻璃横条 ── */
+.dk-player-bar {
+  /* 页面万一仍然滚动，播放控制也必须贴住视口底部（不靠键盘才能找到）。 */
+  position: sticky;
+  bottom: 0;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 86px;
+  padding: 10px 22px;
+  border-top: 1px solid var(--dk-line-2);
+  background: linear-gradient(180deg, rgba(17, 25, 35, 0.97), rgba(9, 14, 21, 0.99));
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.45);
+  z-index: 4;
+}
+.dk-pb-cover {
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 21px;
+  color: var(--dk-cyan);
+  background:
+    radial-gradient(circle, rgba(76, 201, 240, 0.18) 0 22%, transparent 23%),
+    repeating-radial-gradient(circle, rgba(126, 163, 196, 0.14) 0 1px, transparent 1px 4px),
+    #101a25;
+  border: 1px solid var(--dk-line-2);
+}
+.dk-pb-cover.is-playing { animation: dk-spin 9s linear infinite; }
+@keyframes dk-spin { to { transform: rotate(360deg); } }
+.dk-pb-meta { min-width: 172px; max-width: 260px; }
+.dk-pb-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dk-txt);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dk-pb-sub {
+  font-size: 11px;
+  color: var(--dk-dim2);
+  margin-top: 3px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dk-pb-src {
+  font-size: 10.5px;
+  color: var(--dk-amber);
+  margin-top: 3px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dk-pb-transport { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.dk-pb-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--dk-line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--dk-dim);
+  font-size: 13px;
+}
+.dk-pb-btn:hover { color: var(--dk-txt); border-color: var(--dk-cyan); }
+.dk-pb-play {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, var(--dk-cyan), var(--dk-cyan-d));
+  color: #07121a;
+  font-size: 17px;
+  font-weight: 700;
+  box-shadow: 0 0 18px rgba(76, 201, 240, 0.35);
+}
+.dk-pb-play:hover { filter: brightness(1.1); }
+.dk-pb-progress { display: flex; align-items: center; gap: 9px; flex: 1; min-width: 120px; }
+.dk-pb-progress input[type='range'] { flex: 1; min-width: 60px; }
+.dk-pb-time {
+  font-size: 11px;
+  color: var(--dk-dim2);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.dk-pb-vol { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.dk-pb-vol input[type='range'] { width: 92px; }
+.dk-pb-vol-num {
+  font-size: 11px;
+  color: var(--dk-dim);
+  font-variant-numeric: tabular-nums;
+  width: 30px;
+  text-align: right;
+}
+.dk-pb-mute {
+  border: 1px solid var(--dk-line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--dk-dim);
+  border-radius: 8px;
+  padding: 3px 7px;
+  font-size: 12px;
+}
+.dk-pb-mute.is-on { color: var(--dk-amber); border-color: var(--dk-amber); }
+.dk-pb-queue {
+  border: 1px solid var(--dk-line);
+  background: rgba(240, 164, 65, 0.08);
+  color: var(--dk-amber);
+  border-radius: 8px;
+  padding: 4px 9px;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+.dk-pb-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10.5px;
+  color: var(--dk-dim2);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+.dk-pb-status i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--dk-dim2);
+  display: inline-block;
+}
+.dk-pb-status.is-playing i { background: var(--dk-cyan); box-shadow: 0 0 8px var(--dk-cyan); }
+
+/* ── 队列面板 ── */
+.dk-queue { display: flex; flex-direction: column; gap: 4px; }
+.dk-queue-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--dk-line);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.028);
+}
+.dk-queue-row.is-head { border-color: rgba(76, 201, 240, 0.45); background: rgba(76, 201, 240, 0.07); }
+.dk-queue-idx {
+  width: 22px;
+  text-align: right;
+  font-size: 11px;
+  color: var(--dk-dim2);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+.dk-queue-name { flex: 1; min-width: 0; font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dk-queue-badge {
+  font-size: 10px;
+  color: #07121a;
+  background: var(--dk-cyan);
+  border-radius: 5px;
+  padding: 1px 6px;
+  white-space: nowrap;
+}
+.dk-status {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  border: 1px solid var(--dk-line-2);
+  border-radius: 999px;
+  padding: 1px 8px;
+  color: var(--dk-dim);
+  white-space: nowrap;
+}
+.dk-status.is-live { color: var(--dk-amber); border-color: rgba(240, 164, 65, 0.5); }
+.dk-queue-add {
+  flex-shrink: 0;
+  border: 1px solid var(--dk-line);
+  background: rgba(76, 201, 240, 0.07);
+  color: var(--dk-cyan);
+  border-radius: 8px;
+  padding: 3px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.dk-queue-add:hover { border-color: var(--dk-cyan); background: rgba(76, 201, 240, 0.16); }
+.dk-seek { accent-color: var(--dk-cyan); }
+.dk-src { color: var(--dk-dim2); }

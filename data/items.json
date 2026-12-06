@@ -1,0 +1,1410 @@
+{
+  "version": "1.1.0",
+  "updated": "2026-10-20",
+  "note": "全道具唯一编号表（规划里程碑 A1 · v4.25.0）。\n\n★ 为什么要有这张表：\n  gen_task_seed.cjs 的注释写着「item 就是取值引擎的 item_code」——也就是说\n  **中文显示名当前被直接当编号用**。于是同一个东西写成「银两」和「silver」\n  就是两个编号，「活跃度」和「活跃度点」也是两个。通货早在 v2.19.0 用\n  currency_code 兜住了，但**非通货道具一直是碎片化的自由文本**。\n  本表把每一个用到的道具名钉到一个稳定 code 上，并登记它的别名。\n\n★ 铁律：\n  1. code 只是**标识符**，不是事实断言 —— 可以自己定，但要稳定、不随意改；\n  2. priceable（可否折成钱）是**事实断言**，不确定的一律 false + note 写「待核实」，\n     绝不为了「看起来完整」编一个 true 出来；\n  3. 斜杠拼盘（如「体力/活力」「紫色装备/天柱石/星魄精华」）是**泛称/聚合**，\n     不是单个道具 —— 登记为 category=aggregate，不假装它是一个可定价的编号；\n  4. 本表只登记「名字 → 编号」，**不含任何价格、掉率、收益数字**\n     （按 game-content-kb-sourcing 纪律：收益/行情数字一律不采信）。\n\n★ 校验：scripts/check_items.cjs 扫描 data/tasks/*.json，\n  任何一个 item 名在本表查不到就会报错（验收标准：0 个未登记项）。\n\n★ v1.1.0（2026-10-13）：15 款非实玩游戏联网调研落地，补登记 11 项官方公告确认的道具名（v4.69.0）。\n  铁律不变：只登记名称与官方可交易性证据，一律不写单价；单价真源永远是 price_records。\n  本批唯一有官方交易性证据的新项 = nh/承天玉笏（官方原文「非绑」）；dhxy2/碎玉尘为官方明示禁交易。\n",
+  "categories": {
+    "currency": "通货（可直接折汇）",
+    "container": "容器/袋子（开启后得通货）",
+    "material": "材料/道具",
+    "equip": "装备（泛称）",
+    "ticket": "门票/入场券",
+    "resource": "资源（疲劳/活力一类，消耗品不是商品）",
+    "score": "积分/贡献（非交易品）",
+    "cosmetic": "外观/MTX（账号绑定，不可交易）",
+    "aggregate": "聚合/泛称（斜杠拼盘，非单个道具）",
+    "cost": "开销项（修理/药水一类）"
+  },
+  "items": [
+    {
+      "game_code": "zsx",
+      "code": "silver",
+      "name_cn": "银两",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "银两",
+        "silver"
+      ],
+      "note": "诛仙世界基准通货"
+    },
+    {
+      "game_code": "zsx",
+      "code": "silver_bag_1w",
+      "name_cn": "大型银两袋",
+      "category": "container",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "大型银两袋"
+      ],
+      "note": "官方微博（7/8）：开启后获取 10000 银两，每周 10 次；故可折算"
+    },
+    {
+      "game_code": "zsx",
+      "code": "silver_auction",
+      "name_cn": "竞拍银两",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "竞拍银两"
+      ],
+      "note": "竞拍渠道获得的银两，与 silver 同质但来源不同，单独登记便于溯源"
+    },
+    {
+      "game_code": "zsx",
+      "code": "banggong",
+      "name_cn": "帮贡",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "帮贡"
+      ],
+      "note": "帮派贡献，非交易品"
+    },
+    {
+      "game_code": "zsx",
+      "code": "huoyue",
+      "name_cn": "活跃度",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "活跃度",
+        "活跃度点"
+      ],
+      "note": "★ 别名统一：历史上「活跃度」与「活跃度点」是两种写法，实为同一项"
+    },
+    {
+      "game_code": "zsx",
+      "code": "lingzhu_bag",
+      "name_cn": "灵珠袋",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "灵珠袋"
+      ],
+      "note": "是否可交易待核实（A2 定价前需确认）"
+    },
+    {
+      "game_code": "zsx",
+      "code": "growth_material",
+      "name_cn": "成长材料",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "成长材料"
+      ],
+      "note": "泛称，是否可交易待核实"
+    },
+    {
+      "game_code": "zsx",
+      "code": "equip",
+      "name_cn": "装备",
+      "category": "equip",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "装备"
+      ],
+      "note": "泛称（未指明具体装备），不可定价"
+    },
+    {
+      "game_code": "zsx",
+      "code": "growth_bundle",
+      "name_cn": "成长材料/装备/银两袋",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "成长材料/装备/银两袋"
+      ],
+      "note": "斜杠拼盘=聚合泛称，不是单个道具；不假装它是可定价编号"
+    },
+    {
+      "game_code": "zsx",
+      "code": "purple_bundle",
+      "name_cn": "紫色装备/天柱石/星魄精华",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "紫色装备/天柱石/星魄精华"
+      ],
+      "note": "斜杠拼盘=聚合泛称"
+    },
+    {
+      "game_code": "zsx",
+      "code": "season_progress",
+      "name_cn": "赛季进度奖励",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "赛季进度奖励"
+      ],
+      "note": "泛称"
+    },
+    {
+      "game_code": "zsx",
+      "code": "upkeep_cost",
+      "name_cn": "修理/药水/耐久",
+      "category": "cost",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "修理/药水/耐久"
+      ],
+      "note": "开销项（成本侧），不是产出"
+    },
+    {
+      "game_code": "zsx",
+      "code": "bh_jghc",
+      "name_cn": "净垢花尘",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "净垢花尘"
+      ],
+      "note": "百花劫煞玩法代币（每周获取上限官方公布，可交易性未见说明）→ 按铁律 3 登记为不可折钱；待游戏内核实"
+    },
+    {
+      "game_code": "zsx",
+      "code": "bh_xhlzd",
+      "name_cn": "仙辉灵珠袋",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "仙辉灵珠袋"
+      ],
+      "note": "官方公告在福袋产出清单中标注「可交易」→ 可定价；单价随区服/赛季剧烈波动 → 待确认"
+    },
+    {
+      "game_code": "zsx",
+      "code": "bh_qmly",
+      "name_cn": "青脉灵蕴",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "青脉灵蕴"
+      ],
+      "note": "官方公告标注「可交易」→ 可定价；单价待确认"
+    },
+    {
+      "game_code": "zsx",
+      "code": "bh_ypch",
+      "name_cn": "月魄残痕",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "月魄残痕"
+      ],
+      "note": "官方公告标注「可交易」→ 可定价。⚠️ 媒体曾提约 40 万，波动大且无第二来源 → 单价待确认"
+    },
+    {
+      "game_code": "zsx",
+      "code": "bh_gcsy",
+      "name_cn": "归藏碎玉",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "归藏碎玉"
+      ],
+      "note": "官方公告标注「可交易」→ 可定价；单价待确认"
+    },
+    {
+      "game_code": "zsx",
+      "code": "bh_fylx",
+      "name_cn": "方舆灵屑",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "方舆灵屑"
+      ],
+      "note": "官方公告标注「可交易」→ 可定价；单价待确认"
+    },
+    {
+      "game_code": "zsx",
+      "code": "bh_xsjn",
+      "name_cn": "稀世竞技腕饰升级道具",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "稀世竞技腕饰升级道具"
+      ],
+      "note": "官方公告标注「可交易」→ 可定价；单价待确认"
+    },
+    {
+      "game_code": "zsx",
+      "code": "xz_wm",
+      "name_cn": "微芒寻珍玉",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "微芒寻珍玉"
+      ],
+      "note": "寻珍（挖宝）消耗用玉；商店购买 1 万银两/个、每周限购 50（🔵 媒体口径）。⚠️「限购」说明是 NPC 商店，可交易性未证实 → 暂不折钱，待核实"
+    },
+    {
+      "game_code": "zsx",
+      "code": "xz_qh",
+      "name_cn": "清辉寻珍玉",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "清辉寻珍玉"
+      ],
+      "note": "寻珍中档玉，任务产出（🔵 媒体口径）；可交易性未证实 → 暂不折钱"
+    },
+    {
+      "game_code": "zsx",
+      "code": "xz_cm",
+      "name_cn": "长明寻珍玉",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "长明寻珍玉"
+      ],
+      "note": "寻珍高档玉，用于定位天级寻珍点（🔵 媒体口径）；可交易性未证实 → 暂不折钱"
+    },
+    {
+      "game_code": "zsx",
+      "code": "xz_tianji",
+      "name_cn": "天级挖宝材料",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "天级挖宝材料",
+        "天级寻珍材料"
+      ],
+      "default_unit_price": 400000,
+      "note": "★用户口径：单价维持 40 万银两（400000）；数量由界面「天级挖宝材料获得数量」栏录入，总收益 = 单价 × 数量。⚠️ 确切物品名待游戏内确认后回填"
+    },
+    {
+      "game_code": "zsx",
+      "code": "lianqi_material",
+      "name_cn": "炼器道具",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "炼器道具"
+      ],
+      "note": "★v4.73.1 补登记。星历「每周修炼」多条周常的奖励标签写作「炼器道具」（泛称，未指明具体哪一种）；是否可交易、能否折银两均未核实 → priceable=false，不编价。待游戏内确认具体道具名后回填。"
+    },
+    {
+      "game_code": "zsx",
+      "code": "xunzhen_item",
+      "name_cn": "寻珍道具",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "寻珍道具"
+      ],
+      "note": "★v4.73.1 补登记。星历周常「进行 5 次寻珍」的奖励标签写作「寻珍道具」（泛称）。寻珍产出的玉类（微芒 / 清辉 / 长明寻珍玉）已分别登记为 xz_wm / xz_qh / xz_cm；此处是**泛称**入口，等级未核实 → priceable=false。待确认后收敛到具体玉类编号。"
+    },
+    {
+      "game_code": "zsx",
+      "code": "wuxun_coin",
+      "name_cn": "武勋币",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "武勋币"
+      ],
+      "note": "★v4.73.2 补登记。星历「问道试龙」星轨的 PVP 代币（截图实测持有 0/195105，本周可获取上限另计）。与试龙玉同为问道试龙的两种解锁代币之一；能否折银两未核实 → priceable=false，不编价。"
+    },
+    {
+      "game_code": "zsx",
+      "code": "shilong_jade",
+      "name_cn": "试龙玉",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "试龙玉"
+      ],
+      "note": "★v4.73.2 补登记。星历「问道试龙」星轨的 PVP 代币，用于解锁对战装备奖励选项（截图：0/150 试龙玉或 0/1000 武勋币 解锁第一档）。是否可交易未核实 → priceable=false。"
+    },
+    {
+      "game_code": "zsx",
+      "code": "panshi",
+      "name_cn": "磐石",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "磐石"
+      ],
+      "note": "★v4.73.2 补登记。星历周常「获取 1 次天玺百炼奖励」的奖励标签之一（另一为炼器道具）。是养成材料还是可交易材料未核实 → priceable=false，不编价。"
+    },
+    {
+      "game_code": "zsx",
+      "code": "production_goods",
+      "name_cn": "生产财货",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "生产财货"
+      ],
+      "note": "★v4.73.2 补登记。星历「浮生闲趣」星轨里八条生产任务（钓鱼 / 采摘 / 采矿 / 锻造 / 缝纫 / 炼药 / 雕刻 / 烹饪）的奖励标签（泛称）。截图只给活跃度 20、**没有元气值**，产出的是什么未核实 → priceable=false。"
+    },
+    {
+      "game_code": "dnf",
+      "code": "gold",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "gold"
+      ],
+      "note": "★ 别名统一：历史上「金币」与「gold」是两种写法，实为同一项"
+    },
+    {
+      "game_code": "dnf",
+      "code": "fatigue",
+      "name_cn": "疲劳",
+      "category": "resource",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "疲劳"
+      ],
+      "note": "疲劳值，消耗资源不是商品"
+    },
+    {
+      "game_code": "dnf",
+      "code": "pilgrim_seal_tradable",
+      "name_cn": "可交易巡礼之印",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "可交易巡礼之印"
+      ],
+      "note": "名称中已写明「可交易」，故可定价"
+    },
+    {
+      "game_code": "dnf",
+      "code": "pilgrim_token_worn",
+      "name_cn": "破旧巡礼之证",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "破旧巡礼之证"
+      ],
+      "note": "是否可交易待核实（A2 定价前需确认）"
+    },
+    {
+      "game_code": "dnf",
+      "code": "quest_material",
+      "name_cn": "任务材料",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "任务材料"
+      ],
+      "note": "泛称"
+    },
+    {
+      "game_code": "dnf",
+      "code": "account_bound_material",
+      "name_cn": "账绑材料",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "账绑材料"
+      ],
+      "note": "账号绑定 → 不可交易，不可定价"
+    },
+    {
+      "game_code": "dnf",
+      "code": "entry_material",
+      "name_cn": "入场材料",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "入场材料"
+      ],
+      "note": "泛称"
+    },
+    {
+      "game_code": "dnf",
+      "code": "ticket",
+      "name_cn": "门票",
+      "category": "ticket",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "门票"
+      ],
+      "note": "泛称"
+    },
+    {
+      "game_code": "dnf",
+      "code": "equip",
+      "name_cn": "装备",
+      "category": "equip",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "装备"
+      ],
+      "note": "泛称（未指明具体装备）"
+    },
+    {
+      "game_code": "dnf",
+      "code": "random_coupon_bundle",
+      "name_cn": "随机优惠券/变换书",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "随机优惠券/变换书"
+      ],
+      "note": "斜杠拼盘=聚合泛称；且含「随机」，数量不定"
+    },
+    {
+      "game_code": "dnf",
+      "code": "random_rare_bundle",
+      "name_cn": "随机稀有道具",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "随机稀有道具"
+      ],
+      "note": "泛称且随机"
+    },
+    {
+      "game_code": "dnf",
+      "code": "quest_reward_bundle",
+      "name_cn": "任务材料与奖励包",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "任务材料与奖励包"
+      ],
+      "note": "斜杠拼盘=聚合泛称"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "mhbar",
+      "name_cn": "梦幻币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "梦幻币",
+        "mhbar"
+      ],
+      "note": "★ 别名统一：历史上「梦幻币」与「mhbar」是两种写法"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "baotu",
+      "name_cn": "宝图",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "宝图"
+      ],
+      "note": "梦幻西游藏宝图为可交易道具（藏宝阁/摆摊常见成交物），可按物价台账折钱；成交价随区随版本浮动，请实地核实单次成交价"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "banggong",
+      "name_cn": "帮贡",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "帮贡"
+      ],
+      "note": "帮派贡献，非交易品（与 zsx 同名但分属不同游戏，各自登记）"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "dungeon_score",
+      "name_cn": "副本积分",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "副本积分"
+      ],
+      "note": "非交易品"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "artifact_score",
+      "name_cn": "神器积分",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "神器积分"
+      ],
+      "note": "非交易品"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "stallable_goods",
+      "name_cn": "可摆摊物品",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "可摆摊物品"
+      ],
+      "note": "名称含「可摆摊」说明可上架，但本项是**泛称**不是具体道具 → 定价需用户按实际物品录入"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "vitality_material_bundle",
+      "name_cn": "活力/原料",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "活力/原料"
+      ],
+      "note": "斜杠拼盘=聚合泛称"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "stamina_vitality",
+      "name_cn": "体力/活力",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "体力/活力"
+      ],
+      "note": "斜杠拼盘=聚合泛称"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "stamina_bundle",
+      "name_cn": "体力活力/耐久/飞行符",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "体力活力/耐久/飞行符"
+      ],
+      "note": "斜杠拼盘=聚合泛称"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "stamina_transit_bundle",
+      "name_cn": "体力/耐久/交通",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "体力/耐久/交通"
+      ],
+      "note": "斜杠拼盘=聚合泛称"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "timecard_bundle",
+      "name_cn": "点卡时间/耐久/药品/任务物品",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "点卡时间/耐久/药品/任务物品"
+      ],
+      "note": "斜杠拼盘=聚合泛称"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "timecard_mana_bundle",
+      "name_cn": "点卡时间/蓝药/耐久/飞行",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "点卡时间/蓝药/耐久/飞行"
+      ],
+      "note": "斜杠拼盘=聚合泛称（与上一条是不同副本的开销组合）"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "item_exp_bundle",
+      "name_cn": "道具/经验",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "道具/经验"
+      ],
+      "note": "斜杠拼盘=聚合泛称"
+    },
+    {
+      "game_code": "poe2",
+      "code": "chaos",
+      "name_cn": "混沌石",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "混沌石",
+        "chaos"
+      ],
+      "note": "PoE2 基准通货"
+    },
+    {
+      "game_code": "poe2",
+      "code": "divine",
+      "name_cn": "神圣石",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "神圣石",
+        "divine"
+      ],
+      "note": "PoE2 高阶通货"
+    },
+    {
+      "game_code": "poe2",
+      "code": "chaos_equivalent",
+      "name_cn": "混沌石等值通货",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "混沌石等值通货"
+      ],
+      "note": "按混沌石折算的通货合计"
+    },
+    {
+      "game_code": "poe2",
+      "code": "crafting_currency",
+      "name_cn": "制作通货",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "制作通货"
+      ],
+      "note": "PoE 的通货本身是可交易品，但**本项是类别泛称**（不指明哪一种通货）→ 按铁律 3 不宣称可定价；要折钱请落到 chaos / divine 这类具体编号上"
+    },
+    {
+      "game_code": "poe2",
+      "code": "map_drop",
+      "name_cn": "地图掉落",
+      "category": "aggregate",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "地图掉落"
+      ],
+      "note": "地图内掉落物可交易，但本项是泛称 → 按铁律 3 不宣称可定价；具体定价按实际掉落的物品录入"
+    },
+    {
+      "game_code": "poe2",
+      "code": "ritual_tribute",
+      "name_cn": "Ritual tribute",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "Ritual tribute"
+      ],
+      "note": "Ritual 机制内资源，不可交易"
+    },
+    {
+      "game_code": "poe2",
+      "code": "wisps",
+      "name_cn": "Wisps",
+      "category": "resource",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "Wisps"
+      ],
+      "note": "Wildwood 机制资源，不可交易"
+    },
+    {
+      "game_code": "poe2",
+      "code": "sacred_bloom",
+      "name_cn": "Sacred Bloom",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "Sacred Bloom"
+      ],
+      "note": "是否可交易待核实"
+    },
+    {
+      "game_code": "poe2",
+      "code": "locust_footprints",
+      "name_cn": "Locust Footprints",
+      "category": "cosmetic",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "Locust Footprints"
+      ],
+      "note": "外观（MTX），账号绑定不可交易"
+    },
+    {
+      "game_code": "poe2",
+      "code": "locust_swarm_finisher",
+      "name_cn": "Locust Swarm Rare Finisher Effect",
+      "category": "cosmetic",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "Locust Swarm Rare Finisher Effect"
+      ],
+      "note": "外观（MTX），账号绑定不可交易"
+    },
+    {
+      "game_code": "poe2",
+      "code": "wildwood_guardian_pet",
+      "name_cn": "Wildwood Guardian Pet",
+      "category": "cosmetic",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "Wildwood Guardian Pet"
+      ],
+      "note": "外观宠物（MTX），账号绑定不可交易"
+    },
+    {
+      "game_code": "poe2",
+      "code": "wildwood_affliction_effect",
+      "name_cn": "Wildwood Affliction 升级特效",
+      "category": "cosmetic",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "Wildwood Affliction 升级特效"
+      ],
+      "note": "外观（MTX），账号绑定不可交易"
+    },
+    {
+      "game_code": "poe2",
+      "code": "forbidden_totem_decor",
+      "name_cn": "Forbidden Rites Totem 装饰部件",
+      "category": "cosmetic",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "Forbidden Rites Totem 装饰部件"
+      ],
+      "note": "外观装饰（MTX），账号绑定不可交易"
+    },
+    {
+      "game_code": "ms",
+      "code": "meso",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "meso"
+      ],
+      "note": "冒险岛基准通货（与 dnf 的「金币」同名但不同游戏，各自登记）"
+    },
+    {
+      "game_code": "aion2",
+      "code": "kinah",
+      "name_cn": "基纳",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "基纳",
+        "kinah"
+      ],
+      "note": "永恒之塔2 基准通货"
+    },
+    {
+      "game_code": "tli",
+      "code": "ember",
+      "name_cn": "初火源质",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "初火源质",
+        "ember",
+        "余烬"
+      ],
+      "note": "火炬之光基准通货（别名「余烬」为常见中文译名）"
+    },
+    {
+      "game_code": "wow",
+      "code": "gold",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "gold"
+      ],
+      "note": "魔兽世界基准通货（怀旧服/正式服通用）；游戏内拍卖行为官方交易渠道"
+    },
+    {
+      "game_code": "wow",
+      "code": "wowtoken",
+      "name_cn": "时光徽章",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "时光徽章",
+        "WoW Token"
+      ],
+      "note": "官方可人民币购入并售出换金币，价格随官方定价浮动；成交价以游戏内为准"
+    },
+    {
+      "game_code": "nh",
+      "code": "coin",
+      "name_cn": "铜钱",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "铜钱",
+        "coin"
+      ],
+      "note": "逆水寒基准通货（黄金服/畅玩服开放玩家间自由交易）"
+    },
+    {
+      "game_code": "nh",
+      "code": "wuxing_stone",
+      "name_cn": "五行石",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "五行石"
+      ],
+      "note": "强化通用材料，可交易；成交价随服务器浮动，请实地核实"
+    },
+    {
+      "game_code": "jx3",
+      "code": "gold",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "gold"
+      ],
+      "note": "剑网3 游戏内基准通货（无界跨端版交易行可交易）"
+    },
+    {
+      "game_code": "jx3",
+      "code": "tongbao",
+      "name_cn": "通宝",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "通宝"
+      ],
+      "note": "剑网3 人民币通货，通宝交易所可购入/售出，价格随官方定价"
+    },
+    {
+      "game_code": "d4",
+      "code": "gold",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "gold"
+      ],
+      "note": "暗黑破坏神4 基准通货（S6 起开放更自由的玩家间交易）"
+    },
+    {
+      "game_code": "d4",
+      "code": "fiend_rose",
+      "name_cn": "亡者之息",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "亡者之息",
+        "Fiend Rose"
+      ],
+      "note": "暗黑4 赛季 crafting 材料，可交易；成交价随赛季与服务器浮动，请实地核实"
+    },
+    {
+      "game_code": "dhxy2",
+      "code": "dhb",
+      "name_cn": "大话币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "大话币",
+        "银两",
+        "金钱",
+        "dhb"
+      ],
+      "note": "大话西游2 基准通货（官方藏宝阁可寄售大话币，无公示期）"
+    },
+    {
+      "game_code": "dhxy2",
+      "code": "shigong",
+      "name_cn": "师贡",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "师贡",
+        "师门贡献"
+      ],
+      "note": "师门贡献，官方日常产出之一，非交易品 → 不参与折汇"
+    },
+    {
+      "game_code": "dhxy2",
+      "code": "huoli",
+      "name_cn": "活力",
+      "category": "resource",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "活力",
+        "活力值"
+      ],
+      "note": "活力值（任务消耗资源），不是商品"
+    },
+    {
+      "game_code": "tx3",
+      "code": "gold",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "金",
+        "gold"
+      ],
+      "note": "天下3 基准通货（官方藏宝阁/寄售行可交易，支持跨服购物）"
+    },
+    {
+      "game_code": "tx3",
+      "code": "junzi",
+      "name_cn": "军资",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "军资"
+      ],
+      "note": "军资（积分/贡献类），官方日常产出之一，非通货 → 不参与折汇"
+    },
+    {
+      "game_code": "tx3",
+      "code": "xiangyin",
+      "name_cn": "饷银",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "饷银"
+      ],
+      "note": "官方日常活跃宝箱产出之一；是否可交易待核实 → 暂不参与折汇"
+    },
+    {
+      "game_code": "aion2g",
+      "code": "kina",
+      "name_cn": "基纳（Kina）",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "基纳",
+        "kina",
+        "Kina"
+      ],
+      "note": "永恒之塔2 全球版产出货币（NC 官方全球版用词为 Kina，与国服 aion2 的 kinah 分属两个产品，不可混用）；Market 与装备强化均以其计价"
+    },
+    {
+      "game_code": "aion2g",
+      "code": "quna",
+      "name_cn": "Quna",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": false,
+      "aliases": [
+        "Quna",
+        "quua"
+      ],
+      "note": "付费货币：人民币购买，或在 Kina↔Quna 交易所向玩家买入。★ 官方未提供 Quna→人民币的通道 → priceable=false，不参与折汇"
+    },
+    {
+      "game_code": "aion2g",
+      "code": "abyss_point",
+      "name_cn": "深渊点数",
+      "category": "score",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "深渊点数",
+        "Abyss Point",
+        "AP"
+      ],
+      "note": "阵营战/深渊体系积分，非通货 → 不参与折汇"
+    },
+    {
+      "game_code": "aion2g",
+      "code": "material",
+      "name_cn": "可交易材料",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "材料",
+        "制作材料",
+        "采集材料"
+      ],
+      "note": "★ 官方市场规则：Market 只收材料/未装备装备/消耗品，已装备即绑定 → 材料是主要可上架来源。⚠️ 上架与买入均需有效会员"
+    },
+    {
+      "game_code": "msg",
+      "code": "meso",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "meso"
+      ],
+      "note": "冒险岛国际服(GMS) 基准通货；GMS 无官方人民币出口通道，meso 按引擎口径可折汇（价格以玩家间第三方市场为准，不鼓励违规 RMT）；与 ms 怀旧服 meso 同名但分属不同游戏，各自登记"
+    },
+    {
+      "game_code": "mscw",
+      "code": "meso",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "meso"
+      ],
+      "note": "冒险岛经典世界(CW) 基准通货；CW 为 pre-Big Bang 重制（2026-10-21 上线），首发仅 4 职业、Lv10 一转；无官方人民币出口。与 ms/msg 的 meso 同名但分属不同游戏，各自登记"
+    },
+    {
+      "game_code": "dnf",
+      "code": "oath_core",
+      "name_cn": "誓约核心",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "誓约核心"
+      ],
+      "note": "千海天版本誓约系统核心组件（2026-04-22 官方版本公告，dnf.qq.com / 17173 转官方公众号）。官方未证实可交易性 → priceable=false，待官方或用户台账证实后再开"
+    },
+    {
+      "game_code": "dnf",
+      "code": "star_essence_stone",
+      "name_cn": "星蕴石",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "星蕴石"
+      ],
+      "note": "千海天版本誓约系统核心养成材料，可调适/升级（2026-04-22 官方版本公告）。官方未证实可交易性 → priceable=false"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "wuse_lingchen",
+      "name_cn": "五色灵尘",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "五色灵尘"
+      ],
+      "note": "官方公告道具：2026 暑假活动「寻迹千年知了王」奖励列表含「高级魔兽要诀、五色灵尘」（xyq.163.com 2026-06-23 维护公告）。官网未证实可交易性 → priceable=false"
+    },
+    {
+      "game_code": "mhxy",
+      "code": "shenmi_jingshi",
+      "name_cn": "神秘晶石",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "神秘晶石"
+      ],
+      "note": "2026 暑假活动×仙剑联动「迷宫伏妖寻宝藏」产出，可消耗 1 个兑换情缘晶币（xyq.163.com 2026-06-23 维护公告）。可交易性未证实 → priceable=false"
+    },
+    {
+      "game_code": "nh",
+      "code": "chengtian_yufu",
+      "name_cn": "承天玉笏",
+      "category": "material",
+      "is_currency": false,
+      "priceable": true,
+      "aliases": [
+        "承天玉笏"
+      ],
+      "note": "历战登峰玩法产出，官方原文「非绑承天玉笏」（n.163.com 2026-09-24 战山河更新公告）→ 非绑即可交易，priceable=true（本批唯一有官方交易性证据的新项）"
+    },
+    {
+      "game_code": "tx3",
+      "code": "dishiming_zuan",
+      "name_cn": "帝释溟钻",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "帝释溟钻"
+      ],
+      "note": "加护/炼护消耗材料，「大荒丰稷·帝释溟匣」活动提升其掉率（tx3.163.com 2026-10-07 更新公告）。可交易性未证实 → priceable=false"
+    },
+    {
+      "game_code": "tx3",
+      "code": "taichu_yuanshi",
+      "name_cn": "太初原石",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "太初原石"
+      ],
+      "note": "官方活动奖励道具，tx3.163.com 公告多次出现（如 2026-09-30 丰收返假礼包「太初原石*15」）。可交易性未证实 → priceable=false"
+    },
+    {
+      "game_code": "dhxy2",
+      "code": "weijianxuanbao",
+      "name_cn": "未鉴定玄宝",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "未鉴定玄宝"
+      ],
+      "note": "《月光宝盒》资料片玄宝系统核心物，消耗银两鉴定出 1-3 技能玄宝（dh2.163.com 2026-02-25 官宣 + 资料片专题）。可交易性未证实 → priceable=false"
+    },
+    {
+      "game_code": "dhxy2",
+      "code": "suiyuchen",
+      "name_cn": "碎玉尘",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "碎玉尘"
+      ],
+      "note": "玄宝分解产出、重铸/锁定的核心消耗，官方原文「碎玉尘(禁交易)」（dh2.163.com 资料片专题）→ 官方明示不可交易"
+    },
+    {
+      "game_code": "wow",
+      "code": "trader_tender",
+      "name_cn": "商贩标币",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "商贩标币"
+      ],
+      "note": "至暗之夜数字礼包含「商贩标币 1000 / 2000」，可在商栈使用（wow.blizzard.cn 官网）。可交易性未证实 → priceable=false"
+    },
+    {
+      "game_code": "tli",
+      "code": "sulie_yuanjing",
+      "name_cn": "碎裂原晶",
+      "category": "material",
+      "is_currency": false,
+      "priceable": false,
+      "aliases": [
+        "碎裂原晶"
+      ],
+      "note": "SS14「塔罗斯的困兽」预约礼包奖励，新赛季开启后可兑换（torchlight.xd.com / TapTap 官方动态，2026-10）。可交易性未证实 → priceable=false"
+    },
+    {
+      "game_code": "wowf",
+      "code": "gold",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "gold"
+      ],
+      "note": "魔兽世界:无限 基准通货（按魔兽系列惯例 gold；官方未单列币种说明，待 2026-11-05 上线后以官方公告为准）。折汇需用户自行录入汇率"
+    },
+    {
+      "game_code": "ro3",
+      "code": "zeny",
+      "name_cn": "Zeny",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "Zeny",
+        "zeny"
+      ],
+      "note": "仙境传说3 基准通货（按 RO 系列惯例 zeny；官方未单列币种说明，待官方确认）。官方明示自由交易/自由摆摊；折汇需用户自行录入汇率"
+    },
+    {
+      "game_code": "bdo",
+      "code": "silver",
+      "name_cn": "银币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "银币",
+        "silver",
+        "Silver"
+      ],
+      "note": "黑色沙漠 基准通货（按系列惯例 silver；官方未单列国服币种说明，待官方确认）。生活/贸易玩法为官方明示；折汇需用户自行录入汇率"
+    },
+    {
+      "game_code": "la",
+      "code": "gold",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "gold"
+      ],
+      "note": "命运方舟 基准通货（按系列惯例 gold；官方未单列币种说明，待官方确认）。搬砖路径无官方直源=ai_unverified；折汇需用户自行录入汇率"
+    },
+    {
+      "game_code": "cs2",
+      "code": "skin",
+      "name_cn": "皮肤/饰品",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "皮肤/饰品",
+        "skin"
+      ],
+      "note": "CS2 可交易皮肤/武器箱；★ Steam 钱包余额不能提现，换现金须走第三方（v4.90.1 修正口径）"
+    },
+    {
+      "game_code": "wf",
+      "code": "plat",
+      "name_cn": "白金",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "白金",
+        "plat"
+      ],
+      "note": "游戏内流通货币（warframe.market 询价）（v4.90.0 随搬砖图鉴新增游戏登记）"
+    },
+    {
+      "game_code": "yy16",
+      "code": "baoqian",
+      "name_cn": "宝钱",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "宝钱",
+        "baoqian"
+      ],
+      "note": "销金窟流通货币（v4.90.0 随搬砖图鉴新增游戏登记）"
+    },
+    {
+      "game_code": "dnd",
+      "code": "gold",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "gold"
+      ],
+      "note": "游戏内流通货币（装备自由交易）（v4.90.0 随搬砖图鉴新增游戏登记）"
+    },
+    {
+      "game_code": "tlbb",
+      "code": "gold",
+      "name_cn": "金币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "金币",
+        "gold"
+      ],
+      "note": "游戏内流通货币（摆摊/藏宝阁）（v4.90.0 随搬砖图鉴新增游戏登记）"
+    },
+    {
+      "game_code": "eve",
+      "code": "isk",
+      "name_cn": "ISK",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "ISK",
+        "isk"
+      ],
+      "note": "EVE 晨曦（端游国服）主流通货 ISK，与月卡 PLEX 挂钩"
+    },
+    {
+      "game_code": "df",
+      "code": "hafu",
+      "name_cn": "哈夫币",
+      "category": "currency",
+      "is_currency": true,
+      "priceable": true,
+      "aliases": [
+        "哈夫币",
+        "hafu",
+        "哈弗币"
+      ],
+      "note": "三角洲行动「烽火地带」主流通货；★ 交易行只到哈夫币，换人民币须走第三方（v4.90.1 新增）"
+    }
+  ]
+}

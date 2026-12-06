@@ -1,0 +1,34 @@
+-- ══════════ 币种口径（0017）══════════
+-- 对应任务 T-TASK-11。**无表结构变更**，只登记值域扩展。
+--
+-- 为什么没有 schema 变更也要写一条 migration：
+--   本项目的规矩是「值域变了就登记一条」，这样打开 schema_migrations
+--   就能看出数据口径在哪个版本动过，不用去翻代码历史。
+--
+-- ★ T-TASK-11 到底动了什么（三处静默断链，都是"数据在库里但界面是空的、不报错"）：
+--
+--   ① rewards_json 新增 `currency_code` 字段
+--      data/tasks/*.json 里产出项只写自由文本 `unit`（"silver"/"gold"/"梦幻币"/"chaos"），
+--      而汇率台账 exchange_rates.currency_code 与物品字典 items.code 用的是规范编号
+--      （items 表里梦幻币是 mhbar，不是"梦幻币"）。
+--      两者没有映射 → 收益永远只能显示数量、折不成钱。
+--      现在：产出项若是该游戏的基准通货，就带上 currency_code（= items.code = games.base_currency）。
+--
+--   ② outputs_json（即 FillResult）新增 `currency` 字段
+--      记账时把通货编号一起落库，历史记录才能事后折汇。
+--      老记录没有该字段 → 解析为 None，属正常（earnings::parse_outputs 已做兼容）。
+--
+--   ③ NetProceeds 新增 `has_rate` 字段
+--      ipc/finance.rs 原来在台账没有汇率时用 `unwrap_or(0.003)` 兜底。
+--      那个 0.003 是 0004_cost_health.sql 注释里的举例（100万金币=30元），
+--      示例值被抄成了生产兜底值 → 用户没录汇率却看到一个"算出来"的金额。
+--      现在：没汇率就 has_rate=false，三个金额全 0，由界面显示「未录入汇率」。
+--
+-- ⚠️ 兼容性：以上三个字段在 Rust 侧都是 `Option` / 带 #[serde(default)]，
+--    新代码读旧数据、旧代码读新数据都不会失败。所以这里不需要 UPDATE 语句。
+--    老库无需回填 —— 缺 currency 的老记录会被列进「没有通货编号」那一类，
+--    界面照实说明，而不是显示成 0 元。
+
+-- 占位语句：保持 migration 可执行且幂等。
+-- （SQLite 不接受空语句批，用一条自解释的 SELECT 收尾）
+SELECT '0017_currency_alignment: 值域登记，无结构变更' AS migration_note;
