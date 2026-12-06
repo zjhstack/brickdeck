@@ -18,7 +18,7 @@ BrickDeck 与单机自动化工具是**两个完全独立的产品**：独立仓
 
 **本仓库不得出现任何输入模拟代码，也不得出现任何指向单机工具的路径、进程名或 IPC 端点。**
 
-姊妹应用 [CheckDeck](https://github.com/zjh1004540986/checkdeck)（搬砖打卡本）同为独立仓库，与本项目数据互不干扰。
+姊妹应用 [CheckDeck](https://github.com/zjhstack/checkdeck)（搬砖打卡本）同为独立仓库，与本项目数据互不干扰。
 
 ## 六条红线（速记）
 
